@@ -34,14 +34,14 @@ HEADER_TEMPLATE = """# FamiTracker text export 0.4.2
 # Song information
 TITLE           "{title}"
 AUTHOR          "{author}"
-COPYRIGHT       ""
+COPYRIGHT       "{copyright}"
 
 # Song comment
 COMMENT         ""
 # Global settings
 MACHINE         0
 FRAMERATE       0
-EXPANSION       0
+EXPANSION       {expansion}
 VIBRATO         1
 SPLIT           32
 
@@ -232,6 +232,8 @@ class FtSong:
         self.speed = speed
         self.tempo = tempo
         self.num_channels = num_channels
+        self.copyright_str = ""
+        self.expansion_str = "0"
         self._macros = []
         self._insts = []
         self._patterns = []
@@ -348,6 +350,8 @@ class FtSong:
         content = HEADER_TEMPLATE.format(
             title=self.title,
             author=self.author,
+            copyright=self.copyright_str,
+            expansion=self.expansion_str,
             rows=self.rows,
             speed=self.speed,
             tempo=self.tempo,
@@ -505,6 +509,8 @@ def load_ftc(filepath):
     speed = int(song_kv.get("speed", 6))
     tempo = int(song_kv.get("tempo", 150))
     declared_columns = int(song_kv.get("columns", 0))
+    copyright_str = song_kv.get("copyright", "")
+    expansion_str = song_kv.get("expansion", "0")
 
     # 推断通道数: 优先用 song 段声明的 columns，否则从模式数据检测
     max_ch = declared_columns if declared_columns > 0 else 5
@@ -522,6 +528,8 @@ def load_ftc(filepath):
                                 pass
 
     s = FtSong(title, author, rows, speed, tempo, num_channels=max_ch)
+    s.copyright_str = copyright_str
+    s.expansion_str = expansion_str
 
     # --- [dpcm] (可选) ---
     dpcm_data = []  # [(name, hex_string), ...]
@@ -770,6 +778,10 @@ if __name__ == "__main__":
                 song_info["title"] = s.split('"')[1] if '"' in s else "Untitled"
             elif s.startswith("AUTHOR"):
                 song_info["author"] = s.split('"')[1] if '"' in s else "Unknown"
+            elif s.startswith("COPYRIGHT"):
+                song_info["copyright"] = s.split('"')[1] if '"' in s else ""
+            elif s.startswith("EXPANSION"):
+                song_info["expansion"] = s.split()[1] if len(s.split()) > 1 else "0"
             elif s.startswith("DPCMDEF"):
                 parts = s.split('"')
                 cur_dpcm_name = parts[1] if len(parts) > 1 else "Sample"
@@ -842,6 +854,10 @@ if __name__ == "__main__":
         ftc.append(f"tempo = {song_tempo}")
         if num_channels != 5:
             ftc.append(f"columns = {num_channels}")
+        if song_info.get("copyright", ""):
+            ftc.append(f'copyright = {song_info["copyright"]}')
+        if song_info.get("expansion", "0") != "0":
+            ftc.append(f'expansion = {song_info["expansion"]}')
         ftc.append("")
 
         # 动态通道名: sq1,sq2,tri,noise,dpcm,exp5,exp6,...
