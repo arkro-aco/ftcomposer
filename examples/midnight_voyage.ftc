@@ -1,0 +1,132 @@
+# Midnight Voyage — A minor, 16 sections with loops
+# Structure: Intro→Verse→PreChorus→Chorus(×2)→Verse(reprise)→PreChorus→Chorus→Bridge→Solo→FinalChorus→Outro
+
+[song]
+title = Midnight Voyage
+author = Claude
+rows = 32
+speed = 6
+tempo = 150
+
+[instruments]
+lead  = vol:1,3,6,10,13,14,15,15,15,15,14,13,12,11,10,9  duty:2
+pad   = vol:1,2,4,7,9,11,12,12,12,11,10,8,6,4,2,1       duty:1
+bass  = vol:15,15,15,14,14,13,13,12,12,12,11,11,11,10,10,10
+drums = vol:15,13,9,5,2,1,0  loop:0
+
+[beats]
+standard = 0:D-#,0E  1:3-#,09  2:D-#,0B  3:5-#,04
+sparse   = 0:D-#,0D  2:D-#,09
+intense  = 0:D-#,0E  1:3-#,0A  2:D-#,0E  3:3-#,0A
+solo_drm = 0:D-#,0C  1:0-#,04  2:3-#,08  3:0-#,04
+
+# ===== SECTION 1: INTRO (Am drone, atmospheric) =====
+[pattern Intro]
+sq1 = A-4(0,32) vol=8
+sq2 = C-5(0,32) vol=6
+tri = A-2(0,32) vol=13
+noise = beat(sparse)
+
+# ===== SECTION 2: INTRO BUILD (drums enter, arpeggios hint) =====
+[pattern IntroBuild]
+sq1 = A-4(0) C-5(8) E-5(16) A-5(24) vol=10
+sq2 = C-5(0) E-5(8) A-5(16) C-6(24) vol=8
+tri = A-2(0) E-2(8) A-2(16) E-2(24) vol=14
+noise = D-#(0,D) . 3-#(8,6) . D-#(16,B) . 3-#(24,6)
+
+# ===== SECTION 3: VERSE A (Am - F - C - G, melody enters) =====
+[pattern VerseA]
+sq1 = A-4(0) C-5(4) E-5(6) A-4(8)  F-4(12) A-4(14) C-5(16) F-4(20)  E-4(22) G-4(24)  C-5(28) E-5(30) vol=12
+sq2 = E-4(0) A-4(4) C-5(6) E-4(8)  C-4(12) F-4(14) A-4(16) C-4(20)  C-4(22) E-4(24)  G-4(28) C-5(30) vol=10
+tri = A-2(0) . A-2(8) .  F-2(12) . C-2(18) .  G-2(22) . C-3(28) . vol=14
+noise = beat(standard)
+
+# ===== SECTION 4: VERSE B (Am - Dm - Em - Am, minor cadence) =====
+[pattern VerseB]
+sq1 = E-5(0) D-5(4) C-5(8) A-4(12)  F-5(16) E-5(18) D-5(20) F-4(24)  E-4(26) G-4(28) G#4(29) A-4(30) vol=12
+sq2 = C-5(0) A-4(4) E-4(8) C-4(12)  D-5(16) C-5(18) A-4(20) D-4(24)  C-4(26) E-4(28) D-4(29) C-4(30) vol=10
+tri = E-2(0) . A-2(6) .  D-2(12) . E-2(20) .  A-1(26) A-1(28) A-1(30) vol=14
+noise = beat(standard)
+
+# ===== SECTION 5: PRE-CHORUS (tension builds, climbing) =====
+[pattern PreChorus]
+sq1 = F-4(0) G-4(4) A-4(8) C-5(12)  F-5(16) G-5(18) A-5(20) C-6(22)  D-6(24) E-6(26) F-6(28) E-6(30) vol=13
+sq2 = C-4(0) D-4(4) E-4(8) A-4(12)  C-5(16) D-5(18) E-5(20) A-5(22)  F-5(24) G-5(26) A-5(28) G-5(30) vol=11
+tri = F-2(0) G-2(8) A-2(16) C-3(24) vol=14
+noise = D-#(0,E) 3-#(2,7) 0-#(4,4) 3-#(6,7)  D-#(8,D) 3-#(10,7) 0-#(12,4) 3-#(14,7)  D-#(16,E) 3-#(18,8) 0-#(20,4) 3-#(22,8)  D-#(24,D) 0-#(26,5) 3-#(28,9) D-#(30,D)
+
+# ===== SECTION 6: CHORUS A (F - C - G - Am, bright release) =====
+[pattern ChorusA]
+sq1 = F-5(0) F-5(1) A-5(2) C-6(4) A-5(6) F-5(8)  C-6(12) C-6(14) E-6(16) G-6(18) E-6(20)  A-5(24) C-6(26) E-6(28) A-6(30) vol=14
+sq2 = A-4(0) C-5(2) F-5(4) C-5(6) A-4(8)  E-5(12) G-5(14) C-6(16) G-5(18) E-5(20)  C-5(24) E-5(26) A-5(28) C-6(30) vol=12
+tri = F-2(0) . C-3(8) .  G-2(16) . A-2(24) . vol=14
+noise = beat(intense)
+
+# ===== SECTION 7: CHORUS B (variation, wider intervals) =====
+[pattern ChorusB]
+sq1 = A-5(0) G-5(2) F-5(4) C-6(6) A-5(8)  G-5(12) F-5(14) E-5(16) C-6(18) G-5(20)  F-5(24) E-5(26) D-5(28) C-5(30) vol=14
+sq2 = C-5(0) E-5(2) A-4(4) F-5(6) C-5(8)  E-5(12) C-5(14) G-5(16) E-5(18) C-5(20)  A-4(24) C-5(26) F-5(28) E-5(30) vol=12
+tri = F-2(0) C-3(8) G-2(16) E-2(24) vol=14
+noise = beat(intense)
+
+# ===== SECTION 8: BRIDGE (C major, calm before solo) =====
+[pattern Bridge]
+sq1 = C-5(0,16)  G-5(16) E-5(20) C-5(24) D-5(28) E-5(30) vol=11
+sq2 = E-4(0,16)  C-5(16) G-4(20) E-4(24) G-4(28) C-5(30) vol=9
+tri = C-3(0) G-2(8) C-3(16) G-2(24) vol=13
+noise = D-#(0,C) . 3-#(8,5) .  D-#(16,A) . 0-#(24,3) .  D-#(28,8)
+
+# ===== SECTION 9: SOLO A (Am, instrumental showcase) =====
+[pattern SoloA]
+sq1 = A-4(0) C-5(2) E-5(3) A-5(4) C-6(6) E-6(7) D-6(8) C-6(10) A-5(12) G-5(14) F-5(16) E-5(18) D-5(20) C-5(22) A-4(24) E-5(26) F-5(28) E-5(30) vol=13
+sq2 = E-4(0,8)  C-5(8,4)  A-4(12,8)  F-5(20,4)  E-5(24,8) vol=11
+tri = A-2(0) E-2(8) A-2(16) E-2(24) vol=14
+noise = beat(solo_drm)
+
+# ===== SECTION 10: SOLO B (climbing to climax) =====
+[pattern SoloB]
+sq1 = A-5(0) B-5(1) C-6(2) D-6(4) E-6(6) F-6(8)  E-6(10) D-6(12) C-6(14) A-5(16)  G-5(18) F-5(20) E-5(22) F-5(24)  G-5(26) A-5(28) B-5(30) C-6(31) vol=14
+sq2 = C-5(0,4)  A-5(4,4)  F-5(8,4)  D-6(12,4)  E-6(16,4)  C-6(20,4)  A-5(24,4)  F-5(28,4) vol=12
+tri = A-2(0) C-3(4) D-3(8) F-3(12)  E-3(16) C-3(20) A-2(24) F-2(28) vol=14
+noise = D-#(0,E) 3-#(2,9) 0-#(4,5) 3-#(6,9)  D-#(8,E) 3-#(10,A) 0-#(12,5) 3-#(14,A)  D-#(16,E) 0-#(18,6) 3-#(20,A) 0-#(22,6)  D-#(24,D) 3-#(26,A) 0-#(28,6) 3-#(30,B) D-#(31,E)
+
+# ===== SECTION 11: FINAL CHORUS (biggest, full energy) =====
+[pattern FinalChorus]
+sq1 = F-6(0) F-6(1) A-6(2) C-7(4) A-6(6) F-6(8)  C-7(12) C-7(14) E-7(16) G-7(18) E-7(20)  A-6(24) C-7(26) E-7(28) A-7(30) vol=15
+sq2 = A-5(0) C-6(2) F-6(4) C-6(6) A-5(8)  E-6(12) G-6(14) C-7(16) G-6(18) E-6(20)  C-6(24) E-6(26) A-6(28) C-7(30) vol=13
+tri = F-2(0) C-3(8) G-2(16) A-2(24) vol=15
+noise = D-#(0,E) 3-#(1,A) 0-#(2,6) 3-#(3,A)  D-#(4,E) 3-#(5,A) 0-#(6,6) 3-#(7,A)  D-#(8,E) 3-#(9,A) 0-#(10,6) 3-#(11,A)  D-#(12,E) 3-#(13,A) 0-#(14,6) 3-#(15,A)  D-#(16,E) 0-#(17,6) 3-#(18,A) 0-#(19,6)  D-#(20,D) 3-#(21,A) 0-#(22,6) 3-#(23,A)  D-#(24,E) 3-#(25,B) 0-#(26,6) 3-#(27,B)  D-#(28,D) 0-#(29,6) 3-#(30,B) D-#(31,E)
+
+# ===== SECTION 12: OUTRO A (winding down) =====
+[pattern OutroA]
+sq1 = A-5(0) C-6(8) A-5(16) E-5(24)  D-5(28) C-5(30) vol=11
+sq2 = E-5(0) A-5(8) E-5(16) C-5(24)  A-4(28) G-4(30) vol=9
+tri = A-2(0) E-2(8) C-3(16) A-2(24)  E-2(28) A-2(30) vol=13
+noise = D-#(0,C) . 3-#(8,6) .  D-#(16,A) . 0-#(24,3) . 3-#(28,4)
+
+# ===== SECTION 13: OUTRO B (final cadence, Am resolution) =====
+[pattern OutroB]
+sq1 = A-4(0,20)  C-5(20) E-5(24) A-4(28)  vol=9
+sq2 = C-4(0,20)  E-4(20) A-4(24) C-4(28)  vol=7
+tri = A-2(0,32) vol=12
+noise = D-#(0,A) . . .  D-#(16,7) . . .  D-#(24,4)
+
+# ===== ORDER: 13 unique patterns × repeats = 16 sections =====
+[order]
+Intro        * 1
+IntroBuild   * 1
+VerseA       * 1
+VerseB       * 1
+PreChorus    * 1
+ChorusA      * 2
+ChorusB      * 1
+VerseA       * 1
+PreChorus    * 1
+ChorusA      * 1
+ChorusB      * 1
+Bridge       * 1
+SoloA        * 1
+SoloB        * 1
+FinalChorus  * 1
+OutroA       * 1
+OutroB       * 1

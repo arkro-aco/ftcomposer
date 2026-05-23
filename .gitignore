@@ -1,0 +1,5 @@
+music/
+*.wav
+*_verify.txt
+__pycache__/
+*.pyc

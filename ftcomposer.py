@@ -1,0 +1,1077 @@
+"""
+FamiTracker txt 生成器 —— 只写音乐事件，其余自动填充。
+
+用法:
+    from ftcomposer import FtSong
+
+    s = FtSong("Demo", rows=32, speed=6, tempo=150)
+    s.add_instruments("string", "bass", "drums")
+
+    # 引子: 四声道长音 + 鼓点
+    intro = s.add_pattern(speed_effect="F09")
+    intro.sq1.hold("D-4", 0, 32, vol=10)
+    intro.sq2.hold("F-4", 0, 32, vol=8)
+    intro.tri.hold("D-2", 0, 32, vol=15)
+    intro.noise.beats({0:"D-# 0E", 2:"D-# 0B", 1:"7-# 04", 3:"5-# 04"})
+
+    # 主旋律
+    theme = s.add_pattern(speed_effect="F06")
+    theme.sq1.notes("D-4 F-4 G-4 A-4 C-5 A-4 G-4 F-4", vol=12, step=4)
+    theme.sq2.notes("F-4 D-4 E-4 F-4 A-4 F-4 E-4 D-4", vol=10, step=4)
+    theme.tri.notes("D-2 . A-1 . G-2 . A-1 D-2", vol=15, step=4)
+    theme.noise.beats({0:"D-# 0E", 2:"D-# 0B", 1:"3-# 09", 3:"5-# 04"})
+
+    s.order("00 00 00 00 00", "01 01 01 01 00")
+    s.export("output.txt")
+"""
+
+# ============================================================
+# 默认模板
+# ============================================================
+
+HEADER_TEMPLATE = """# FamiTracker text export 0.4.2
+
+# Song information
+TITLE           "{title}"
+AUTHOR          "{author}"
+COPYRIGHT       ""
+
+# Song comment
+COMMENT         ""
+# Global settings
+MACHINE         0
+FRAMERATE       0
+EXPANSION       0
+VIBRATO         1
+SPLIT           32
+
+# Macros
+{macros}
+# Instruments
+{instruments}
+{dpcm}
+{keydpcm}
+# Tracks
+TRACK  {rows}  {speed} {tempo} "{title}"
+COLUMNS : {columns}
+
+{order}
+{patterns}
+# End of export
+"""
+
+# ============================================================
+# 预置音色
+# ============================================================
+
+# 预置音色: 返回 (macro_line, inst_line) 元组
+def _preset_string(name, values, loop=-1, release=-1):
+    l = str(loop).rjust(4) if loop is not None else "  -1"
+    r = str(release).rjust(4) if release is not None else "  -1"
+    return f"MACRO       0    {{idx}} {l} {r}   0 : {' '.join(str(v) for v in values)}"
+
+def _preset_inst(name):
+    return 'INST2A03   {inst_idx}     {idx}  -1  -1  -1  -1 "{name}"'
+
+PRESETS = {
+    "string":       (_preset_string("string", [2,4,8,12,14,15,15,15,15,14,12,10,7,4,2,0]), _preset_inst("String")),
+    "soft_string":  (_preset_string("soft", [3,7,10,12,12,12,12,12,10,7,3,0]), _preset_inst("Harmony")),
+    "bass":         (_preset_string("bass", [15,15,15,15,14,14,13,13,12,12,11,11,10,10,10,10]), _preset_inst("Bass")),
+    "drums":        (_preset_string("drums", [15,13,9,5,2,1,0], loop=0), _preset_inst("Drums")),
+    "arp_dm":       ("MACRO       1    {idx}    0   -1   0 : 0 3 7", None),
+}
+
+# ============================================================
+# 辅助函数
+# ============================================================
+
+def _token(cell):
+    """格式化一个声道单元格，None 表示静默"""
+    return cell if cell is not None else "... .. . ..."
+
+
+def _note_row(channels, num_ch=5):
+    """生成一行 ROW 数据，channels 是每声道 cell 列表"""
+    parts = [_token(channels[i]) if i < len(channels) else _token(None) for i in range(num_ch)]
+    return f" : {' : '.join(parts)}"
+
+
+def _parse_note_list(text, inst_idx=0, vol=None, step=None):
+    """
+    解析简写音符字符串，返回 [(row, cell_str), ...] 列表。
+    例如: "D-4 . . F-4 G-4 A-4 . C-5"  (用空格分隔，. 表示跳过)
+    step 默认为 4 (每拍占 4 行，适用于 rows=32, speed=6)
+    """
+    if step is None:
+        step = 4
+    tokens = text.split()
+    result = []
+    for i, t in enumerate(tokens):
+        if t == ".":
+            continue
+        row = i * step
+        vol_str = f"{vol:X}" if vol is not None else "."
+        cell = f"{t} {inst_idx:X} {vol_str} ..."
+        result.append((row, cell))
+    return result
+
+
+# ============================================================
+# 核心类
+# ============================================================
+
+class Channel:
+    """单声道数据，存储 (row, cell_string) 事件"""
+    def __init__(self):
+        self._events = {}  # row -> cell_str
+
+    def put(self, row, note, inst=0, vol=None, fx=None):
+        """在指定行放置一个音符"""
+        v = f"{vol:X}" if vol is not None else "."
+        self._events[row] = f"{note} {inst:X} {v} {fx if fx else '...'}"
+
+    def hold(self, note, start_row, length, inst=0, vol=None):
+        """长音: 只在起始行写音符，后续自动延续"""
+        self.put(start_row, note, inst=inst, vol=vol)
+        # 无需处理后续行, 输出时会自动填 ...
+
+    def notes(self, text, inst=0, vol=None, step=4):
+        """简写方式批量放置音符: "D-4 F-4 . G-4" """
+        for row, cell in _parse_note_list(text, inst, vol, step):
+            self._events[row] = cell
+
+    def sequence(self, pairs, inst=0, vol=None):
+        """
+        手动方式批量放置: [(row, note), ...]
+        例如: [(0,"D-4"), (8,"F-4"), (16,"G-4")]
+        """
+        for row, note in pairs:
+            self.put(row, note, inst=inst, vol=vol)
+
+    def beats(self, beat_map, rows=32, inst_idx=3):
+        """
+        按节拍放置打击乐。
+        beat_map 值可以是 "D-#,0E" (逗号) 或 "D-# 0E" (空格) 格式
+        """
+        rows_per_beat = rows // len(beat_map) if beat_map else 8
+        for beat, cell in beat_map.items():
+            row = beat * rows_per_beat
+            if not cell or cell == ".":
+                continue
+            # 支持 "D-#,0E" 和 "D-# 0E" 两种格式
+            sep = "," if "," in cell else " "
+            parts = cell.replace(",", " ").split()
+            if len(parts) >= 2:
+                note, vol = parts[0], parts[1]
+                self.put(row, note, inst=inst_idx, vol=int(vol, 16))
+            else:
+                self._events[row] = cell
+
+    def __getitem__(self, row):
+        return self._events.get(row)
+
+
+class Pattern:
+    """一个 Pattern = N 个声道 × M 行"""
+    def __init__(self, name, rows, speed_effect=None, num_channels=5):
+        self.name = name
+        self.rows = rows
+        self.speed_effect = speed_effect
+        self.num_channels = num_channels
+        self.sq1 = Channel()
+        self.sq2 = Channel()
+        self.tri = Channel()
+        self.noise = Channel()
+        self.dpcm = Channel()
+        self._ext = [Channel() for _ in range(max(0, num_channels - 5))]
+
+    def _all_channels(self):
+        return [self.sq1, self.sq2, self.tri, self.noise, self.dpcm] + self._ext
+
+    def get_ch(self, name):
+        """根据名称获取声道 Channel 对象"""
+        if name == "sq1": return self.sq1
+        if name == "sq2": return self.sq2
+        if name == "tri": return self.tri
+        if name == "noise": return self.noise
+        if name == "dpcm": return self.dpcm
+        if name.startswith("exp"):
+            try:
+                idx = int(name[3:]) - 5
+                if 0 <= idx < len(self._ext):
+                    return self._ext[idx]
+            except ValueError:
+                pass
+        return None
+
+    def generate_rows(self):
+        """生成完整的 ROW 行列表"""
+        lines = []
+        all_ch = self._all_channels()
+        for r in range(self.rows):
+            sq1_cell = self.sq1[r]
+            if r == 0 and self.speed_effect:
+                if sq1_cell and sq1_cell != "... .. . ...":
+                    parts = sq1_cell.split()
+                    parts[3] = self.speed_effect
+                    sq1_cell = " ".join(parts)
+                else:
+                    sq1_cell = f"... .. . {self.speed_effect}"
+            cells = [sq1_cell] + [c[r] for c in all_ch[1:]]
+            lines.append(_note_row(cells, self.num_channels))
+        return lines
+
+
+class FtSong:
+    """FamiTracker 歌曲构建器"""
+    def __init__(self, title="Untitled", author="Unknown",
+                 rows=32, speed=6, tempo=150, num_channels=5):
+        self.title = title
+        self.author = author
+        self.rows = rows
+        self.speed = speed
+        self.tempo = tempo
+        self.num_channels = num_channels
+        self._macros = []
+        self._insts = []
+        self._patterns = []
+        self._order = []
+        self._inst_counter = {}
+        self._macro_count = {0: 0, 1: 0, 4: 0}  # 按 type 独立编号
+        self._dpcm_lines = []   # DPCM 采样数据行
+        self._keydpcm_lines = [] # KEYDPCM 映射行
+
+    # ---------- 音色 ----------
+    def add_instruments(self, *names):
+        """添加预置音色"""
+        mc = self._macro_count
+        for i, name in enumerate(names):
+            p = PRESETS.get(name)
+            if p is None:
+                raise ValueError(f"Unknown preset: {name}. Available: {list(PRESETS.keys())}")
+            macro_template, inst_template = p
+            vol_idx = mc[0]
+            mc[0] += 1
+            self._macros.append(macro_template.format(idx=vol_idx))
+            if inst_template:
+                self._insts.append(
+                    inst_template.format(idx=vol_idx, inst_idx=i, name=name.capitalize())
+                )
+
+    def add_macro(self, text):
+        """手动添加 MACRO 行"""
+        self._macros.append(text)
+
+    def add_inst(self, text):
+        """手动添加 INST 行"""
+        self._insts.append(text)
+
+    # ---------- Pattern ----------
+    def add_pattern(self, name=None, speed_effect=None):
+        """创建一个新 Pattern"""
+        idx = len(self._patterns)
+        name = name or f"Pattern {idx:02X}"
+        p = Pattern(name, self.rows, speed_effect, self.num_channels)
+        self._patterns.append(p)
+        return p
+
+    # ---------- 重复 ORDER ----------
+    def order_repeat(self, *entries):
+        """
+        设置带循环的 ORDER。支持两种格式:
+            s.order_repeat(("Intro",1), ("Theme",2))              # 所有声道相同
+            s.order_repeat(("Intro:Intro:Intro:Intro:00", 2))     # 每声道独立
+        """
+        name_to_idx = {p.name: i for i, p in enumerate(self._patterns)}
+        order_idx = 0
+        for entry in entries:
+            if isinstance(entry, str):
+                name, count = entry, 1
+            else:
+                name, count = entry[0], entry[1] if len(entry) > 1 else 1
+            # 解析 per-channel 格式 "A:B:C:D:E" → [A, B, C, D, E]
+            if ":" in name:
+                parts = name.split(":")
+                if len(parts) >= 4:
+                    pats = []
+                    for pn in parts:
+                        try:
+                            pi = int(pn, 16)
+                        except ValueError:
+                            pi = name_to_idx.get(pn.strip(), 0)
+                        pats.append(pi)
+                    # 补齐 5 声道
+                    while len(pats) < 4:
+                        pats.append(0)
+                    if len(pats) < 5:
+                        pats.append(0)
+                    # 补齐到 num_channels 个 pat_idx
+                    while len(pats) < self.num_channels:
+                        pats.append(0)
+                    pats = pats[:self.num_channels]
+                    for _ in range(count):
+                        if order_idx >= 255:
+                            break
+                        self._order.append(" ".join(f"{x:02X}" for x in pats))
+                        order_idx += 1
+                    continue
+            # 简单格式：所有声道同一个 pattern
+            if name not in name_to_idx:
+                raise ValueError(f"Unknown pattern: {name}")
+            pat_idx = name_to_idx[name]
+            pats = [pat_idx] * self.num_channels
+            for _ in range(count):
+                if order_idx >= 255:
+                    break
+                self._order.append(" ".join(f"{x:02X}" for x in pats))
+                order_idx += 1
+
+    def auto_order(self):
+        """自动生成 ORDER，每个 pattern 独立索引"""
+        for i in range(len(self._patterns)):
+            pats = [i] * self.num_channels
+            self._order.append(" ".join(f"{x:02X}" for x in pats))
+
+    # ---------- 导出 ----------
+    def export(self, filepath):
+        """导出为 FamiTracker txt 文件"""
+        order_lines = "\n".join(
+            f"ORDER {i:02X} : {o}" for i, o in enumerate(self._order))
+
+        pattern_lines = []
+        for i, p in enumerate(self._patterns):
+            pattern_lines.append(f"PATTERN {i:02X}")
+            for r, row in enumerate(p.generate_rows()):
+                pattern_lines.append(f"ROW {r:02X}{row}")
+            pattern_lines.append("")
+
+        content = HEADER_TEMPLATE.format(
+            title=self.title,
+            author=self.author,
+            rows=self.rows,
+            speed=self.speed,
+            tempo=self.tempo,
+            columns=" ".join(["1"] * self.num_channels),
+            macros="\n".join(self._macros),
+            instruments="\n".join(self._insts),
+            dpcm="\n".join(self._dpcm_lines),
+            keydpcm="\n".join(self._keydpcm_lines),
+            order=order_lines,
+            patterns="\n".join(pattern_lines),
+        )
+
+        with open(filepath, "w", encoding="utf-8") as f:
+            f.write(content)
+
+        return filepath
+
+
+# ============================================================
+# .ftc 格式解析器
+# ============================================================
+
+def _parse_note_seq(text, default_vol=None):
+    """
+    解析 .ftc 格式的音符序列，支持:
+        D-4(0)          → row 0, default volume
+        D-4(0,C)        → row 0, volume C (单字符hex = vol)
+        D-4(0,32)       → row 0, hold 32 rows (数字>9 = length)
+        D-4(0,32,C)     → row 0, hold 32 rows, vol C
+        vol=12          → 行尾设置默认音量
+    返回 [(row, cell_str), ...] 列表。
+    """
+    tokens = text.split()
+    result = []
+    cursor = 0
+    beat_step = None
+    vol = default_vol
+
+    for t in tokens:
+        if t.startswith("vol="):
+            vol = int(t[4:])
+            continue
+        if t == ".":
+            if beat_step is None:
+                beat_step = 4
+            cursor += beat_step
+            continue
+        if t in ("---", "==="):
+            result.append((cursor, f"{t} .. . ..."))
+            continue
+        if "(" not in t:
+            continue
+
+        name, rest = t.split("(", 1)
+        rest = rest.rstrip(")")
+        parts = rest.split(",")
+        row = int(parts[0])
+        length = None
+        note_vol = vol  # 使用默认音量
+
+        if len(parts) >= 2:
+            p1 = parts[1].strip()
+            if len(p1) == 1 and p1 in "0123456789ABCDEFabcdef":
+                # 单字符hex → 音量
+                note_vol = int(p1, 16)
+            elif p1.isdigit():
+                length = int(p1)
+            if len(parts) >= 3:
+                length = int(parts[1])
+                note_vol = int(parts[2], 16) if len(parts[2]) == 1 else int(parts[2])
+
+        if beat_step is None and len(result) >= 1:
+            beat_step = row - result[-1][0]
+        cursor = row
+
+        v = f"{note_vol:X}" if note_vol is not None else "."
+        cell = f"{name} 0 {v} ..."
+        result.append((row, cell))
+
+    return result
+
+
+def _parse_beat_def(text):
+    """解析节拍定义: '0:D-#,0E 1:3-#,09 2:D-#,0B 3:5-#,04'"""
+    result = {}
+    for pair in text.split():
+        if ":" not in pair:
+            continue
+        beat_str, rest = pair.split(":", 1)
+        beat = int(beat_str)
+        result[beat] = rest
+    return result
+
+
+def _parse_ftc_section(filepath):
+    """解析 .ftc 文件，返回各 section 的字典"""
+    with open(filepath, "r", encoding="utf-8") as f:
+        lines = f.readlines()
+
+    sections = {}
+    current_section = None
+    current_lines = []
+
+    for line in lines:
+        line = line.strip()
+        if not line or line.startswith("#"):
+            continue
+        if line.startswith("[") and line.endswith("]"):
+            if current_section:
+                sections[current_section] = current_lines
+            current_section = line[1:-1].strip()
+            current_lines = []
+        elif current_section:
+            current_lines.append(line)
+
+    if current_section:
+        sections[current_section] = current_lines
+
+    return sections
+
+
+def _is_channel_name(name):
+    """判断是否是声道名 (sq1, sq2, tri, noise, dpcm, exp5, exp6, ...)"""
+    if name in ("sq1", "sq2", "tri", "noise", "dpcm"):
+        return True
+    if name.startswith("exp") and name[3:].isdigit():
+        return True
+    return False
+
+
+def load_ftc(filepath):
+    """
+    加载 .ftc 源文件，返回 (FtSong, output_path) 元组。
+    输出路径为同目录下同名 .txt。
+    """
+    import os
+
+    sec = _parse_ftc_section(filepath)
+    base = os.path.splitext(filepath)[0]
+    out_path = base + ".txt"
+    beats = {}
+    patterns_data = []
+
+    # --- [song] ---
+    song_lines = sec.get("song", [])
+    song_kv = {}
+    for line in song_lines:
+        if "=" in line:
+            k, v = line.split("=", 1)
+            song_kv[k.strip()] = v.strip().strip('"')
+
+    title = song_kv.get("title", "Untitled")
+    author = song_kv.get("author", "Unknown")
+    rows = int(song_kv.get("rows", 32))
+    speed = int(song_kv.get("speed", 6))
+    tempo = int(song_kv.get("tempo", 150))
+    declared_columns = int(song_kv.get("columns", 0))
+
+    # 推断通道数: 优先用 song 段声明的 columns，否则从模式数据检测
+    max_ch = declared_columns if declared_columns > 0 else 5
+    if declared_columns == 0:
+        for sec_name, sec_lines in sec.items():
+            if sec_name.startswith("pattern "):
+                for line in sec_lines:
+                    if "=" in line:
+                        k = line.split("=", 1)[0].strip()
+                        if k.startswith("exp"):
+                            try:
+                                ch_idx = int(k[3:])
+                                max_ch = max(max_ch, ch_idx + 1)
+                            except ValueError:
+                                pass
+
+    s = FtSong(title, author, rows, speed, tempo, num_channels=max_ch)
+
+    # --- [dpcm] (可选) ---
+    dpcm_data = []  # [(name, hex_string), ...]
+    for line in sec.get("dpcm", []):
+        if "=" in line:
+            k, v = line.split("=", 1)
+            dpcm_data.append((k.strip(), v.strip()))
+
+    # --- [keydpcm] (可选) ---
+    keydpcm_data = []  # [(inst_name, octave, semitone, sample_name, pitch, loop), ...]
+    for line in sec.get("keydpcm", []):
+        if "=" in line:
+            inst_name, mappings = line.split("=", 1)
+            inst_name = inst_name.strip()
+            for m in mappings.strip().split():
+                # 格式: oct,semi=sample,pitch,loop
+                if "=" in m:
+                    key_part, samp_part = m.split("=", 1)
+                    oct_semi = key_part.split(",")
+                    samp_params = samp_part.split(",")
+                    if len(oct_semi) >= 2 and len(samp_params) >= 3:
+                        octave = int(oct_semi[0])
+                        semitone = int(oct_semi[1])
+                        samp_name = samp_params[0]
+                        pitch = int(samp_params[1])
+                        loop = int(samp_params[2])
+                        keydpcm_data.append((inst_name, octave, semitone, samp_name, pitch, loop))
+
+    # --- [arpeggios] (可选) ---
+    arpeggios = {}
+    for line in sec.get("arpeggios", []):
+        if "=" in line:
+            k, v = line.split("=", 1)
+            arp_vals = [int(x.strip()) for x in v.strip().split(",")]
+            arpeggios[k.strip()] = arp_vals
+
+    # --- [instruments] ---
+    inst_names = []
+    for line in sec.get("instruments", []):
+        if "=" not in line:
+            continue
+        k, v = line.split("=", 1)
+        name = k.strip()
+        inst_names.append(name)
+        val_str = v.strip()
+
+        vol_vals = None
+        arp_vals = None
+        duty_vals = None
+        loop_val = -1
+        release_val = -1
+
+        for part in val_str.split():
+            if part.startswith("vol:"):
+                vol_vals = [int(x) for x in part[4:].split(",")]
+            elif part.startswith("arp:"):
+                arp_name = part[4:]
+                if arp_name in arpeggios:
+                    arp_vals = arpeggios[arp_name]
+                elif "," in arp_name:
+                    arp_vals = [int(x) for x in arp_name.split(",")]
+            elif part.startswith("duty:"):
+                duty_vals = [int(x) for x in part[5:].split(",")]
+            elif part.startswith("loop:"):
+                loop_val = int(part[5:])
+            elif part.startswith("release:"):
+                release_val = int(part[8:])
+
+        # DPCM 乐器：无包络，保留占位
+        if vol_vals is None and arp_vals is None and duty_vals is None:
+            s.add_inst(
+                f'INST2A03   {len(inst_names)-1}     -1  -1  -1  -1  -1 "{name.capitalize()}"'
+            )
+            continue
+
+        if vol_vals is None:
+            # 无音量包络但有 arp/duty：自动加简单音量
+            vol_vals = [15]
+
+        # 按 type 独立编号
+        mc = s._macro_count
+        vol_env = mc[0]
+        mc[0] += 1
+
+        # 生成音量 macro (type 0)
+        s.add_macro(_preset_string(name, vol_vals, loop=loop_val, release=release_val).format(idx=vol_env))
+
+        # 生成琶音 macro (type 1)
+        arp_env = -1
+        if arp_vals:
+            arp_env = mc[1]
+            mc[1] += 1
+            arp_loop = 0 if len(arp_vals) > 2 else -1
+            s.add_macro(f"MACRO       1    {arp_env}  {arp_loop:4}  -1   0 : {' '.join(str(x) for x in arp_vals)}")
+
+        # 生成占空比 macro (type 4)
+        duty_env = -1
+        if duty_vals is not None:
+            duty_env = mc[4]
+            mc[4] += 1
+            s.add_macro(f"MACRO       4    {duty_env}  -1  -1   0 : {' '.join(str(x) for x in duty_vals)}")
+
+        s.add_inst(
+            f'INST2A03   {len(inst_names)-1}     {vol_env}  {arp_env:4}  -1  -1  {duty_env:4} "{name.capitalize()}"'
+        )
+
+    # --- [beats] ---
+    for line in sec.get("beats", []):
+        if "=" in line:
+            k, v = line.split("=", 1)
+            beats[k.strip()] = _parse_beat_def(v.strip())
+
+    # --- [pattern ...] ---
+    for sec_name, sec_lines in sec.items():
+        if not sec_name.startswith("pattern "):
+            continue
+        pat_name = sec_name[8:].strip()
+        speed_effect = None
+        channel_data = {}   # "sq1" -> note_text
+        channel_insts = {}  # "sq1" -> inst_index_or_name
+
+        for line in sec_lines:
+            if "=" in line:
+                k, v = line.split("=", 1)
+                k, v = k.strip(), v.strip()
+                if k == "speed":
+                    speed_effect = v
+                elif _is_channel_name(k):
+                    channel_data[k] = v
+                elif k.endswith("_inst") and _is_channel_name(k[:-5]):
+                    ch = k.replace("_inst", "")
+                    channel_insts[ch] = v
+
+        p = s.add_pattern(pat_name, speed_effect=speed_effect)
+        patterns_data.append((pat_name, p))
+
+        # 构建乐器名→索引映射
+        inst_name_to_idx = {n.lower(): i for i, n in enumerate(inst_names)}
+
+        # 声道默认乐器
+        CH_DEFAULT = {"sq1": 0, "sq2": 1, "tri": 2, "noise": 3, "dpcm": 4}
+
+        for ch_name, data in channel_data.items():
+            ch = p.get_ch(ch_name)
+            if ch is None:
+                continue
+            # 确定本声道乐器
+            inst_decl = channel_insts.get(ch_name, None)
+            if inst_decl is not None:
+                if inst_decl.isdigit() or (inst_decl.startswith("-") and inst_decl[1:].isdigit()):
+                    def_inst = int(inst_decl)
+                else:
+                    def_inst = inst_name_to_idx.get(inst_decl.lower(), CH_DEFAULT.get(ch_name, 0))
+            else:
+                def_inst = CH_DEFAULT.get(ch_name, 0)
+
+            if data.startswith("beat("):
+                beat_name = data[5:].rstrip(")")
+                if beat_name in beats:
+                    ch.beats(beats[beat_name], rows=rows, inst_idx=def_inst)
+            else:
+                for row, cell in _parse_note_seq(data):
+                    parts = cell.split()
+                    if len(parts) >= 2:
+                        parts[1] = f"{def_inst:X}"
+                        cell = " ".join(parts)
+                    ch._events[row] = cell
+
+    # --- [order] ---
+    if "order" in sec:
+        entries = []
+        for line in sec["order"]:
+            line = line.strip()
+            if not line:
+                continue
+            if "*" in line:
+                name_part, count = line.rsplit("*", 1)
+                name_part = name_part.strip()
+                count = int(count.strip())
+                entries.append((name_part, count))
+            else:
+                entries.append((line, 1))
+        s.order_repeat(*entries)
+    else:
+        s.auto_order()
+
+    # 生成 DPCM 采样数据
+    if dpcm_data:
+        s._dpcm_lines.append("# DPCM samples")
+        for i, (name, hex_str) in enumerate(dpcm_data):
+            hex_bytes = [x.strip() for x in hex_str.split() if x.strip()]
+            s._dpcm_lines.append(f'DPCMDEF  {i:4} {len(hex_bytes):6} "{name}"')
+            s._dpcm_lines.append(f"DPCM : {' '.join(hex_bytes)}")
+        s._dpcm_lines.append("")
+
+    # 生成 KEYDPCM 映射
+    if keydpcm_data:
+        inst_name_to_idx = {n.lower(): i for i, n in enumerate(inst_names)}
+        sample_names = [name for name, _ in dpcm_data]
+        sample_name_to_idx = {n.lower(): i for i, n in enumerate(sample_names)}
+        for inst_name, octave, semitone, samp_name, pitch, loop in keydpcm_data:
+            inst_idx = inst_name_to_idx.get(inst_name.lower(), 0)
+            samp_idx = sample_name_to_idx.get(samp_name.lower(), 0)
+            s._keydpcm_lines.append(
+                f"KEYDPCM  {inst_idx:4} {octave:4} {semitone:4}     {samp_idx}  {pitch:4} {loop:4}     0  -1"
+            )
+
+    return s, out_path
+
+
+# ============================================================
+# CLI 入口
+# ============================================================
+if __name__ == "__main__":
+    import sys, os
+
+    if len(sys.argv) > 1 and sys.argv[1] == "-r":
+        # 反向转换: FamiTracker txt → .ftc
+        from collections import defaultdict
+        ft_path = sys.argv[2]
+        out_ftc = os.path.splitext(ft_path)[0] + ".ftc"
+
+        with open(ft_path, "r", encoding="utf-8") as f:
+            txt = f.read()
+
+        # 提取各段
+        lines = txt.split("\n")
+        song_info = {}
+        macros = []
+        insts = []
+        song_name = "Unknown"
+        song_rows, song_speed, song_tempo = 32, 6, 150
+        orders = []
+        patterns_raw = {}  # pat_idx -> list of row strings
+        dpcm_samples = {}  # name -> hex_string
+        keydpcm_entries = []  # [(inst_idx, oct, semi, sample_name, pitch, loop)]
+        cur_pat = None
+        cur_dpcm_name = None
+        cur_dpcm_data = []
+
+        for line in lines:
+            s = line.strip()
+            if not s or s.startswith("#") or s.startswith("COMMENT"):
+                continue
+            if s.startswith("TITLE"):
+                song_info["title"] = s.split('"')[1] if '"' in s else "Untitled"
+            elif s.startswith("AUTHOR"):
+                song_info["author"] = s.split('"')[1] if '"' in s else "Unknown"
+            elif s.startswith("DPCMDEF"):
+                parts = s.split('"')
+                cur_dpcm_name = parts[1] if len(parts) > 1 else "Sample"
+                cur_dpcm_data = []
+            elif s.startswith("DPCM :") or s.startswith("DPCM:"):
+                cur_dpcm_data.extend(s.split(":")[1].strip().split())
+                dpcm_samples[cur_dpcm_name] = " ".join(cur_dpcm_data)
+            elif s.startswith("KEYDPCM"):
+                parts = s.split()
+                if len(parts) >= 8:
+                    inst_idx = int(parts[1])
+                    octave = int(parts[2])
+                    semitone = int(parts[3])
+                    sample_idx = int(parts[4])
+                    pitch = int(parts[5])
+                    loop = int(parts[6])
+                    keydpcm_entries.append((inst_idx, octave, semitone, sample_idx, pitch, loop))
+            elif s.startswith("MACRO"):
+                macros.append(s)
+            elif s.startswith("INST2A03"):
+                insts.append(s)
+            elif s.startswith("TRACK"):
+                parts = s.split()
+                if len(parts) >= 4:
+                    song_rows = int(parts[1])
+                    song_speed = int(parts[2])
+                    song_tempo = int(parts[3])
+                    song_name = parts[4].strip('"') if len(parts) > 4 else "Unknown"
+            elif s.startswith("ORDER"):
+                orders.append(s)
+            elif s.startswith("PATTERN"):
+                cur_pat = s[8:].strip()
+                patterns_raw[cur_pat] = []
+            elif s.startswith("ROW") and cur_pat is not None:
+                patterns_raw[cur_pat].append(s)
+
+        # 解析 ORDER: 每个 pat_idx 对应的 pattern 引用
+        order_entries = []
+        for o in orders:
+            parts = o.split(":")
+            if len(parts) >= 2:
+                refs = parts[1].strip().split()
+                # Sq1 的引用决定播放哪个 pattern
+                pat_ref = refs[0] if refs else "00"
+                order_entries.append(pat_ref)
+
+        # 将 pattern 合并（同名引用只保留第一次出现，后续标为重复）
+        seen = {}
+        order_pats = []
+        for entry in order_entries:
+            if entry not in seen:
+                seen[entry] = entry
+                order_pats.append(entry)
+
+        # 从 COLUMNS 行解析通道数（必须在生成 .ftc 之前）
+        num_channels = 5
+        for s in lines:
+            if s.startswith("COLUMNS"):
+                parts = s.split(":")[1].strip().split() if ":" in s else []
+                num_channels = len(parts)
+                break
+
+        # 生成 .ftc
+        ftc = []
+        ftc.append(f"[song]")
+        ftc.append(f'title = {song_info.get("title", "Unknown")}')
+        ftc.append(f'author = {song_info.get("author", "Unknown")}')
+        ftc.append(f"rows = {song_rows}")
+        ftc.append(f"speed = {song_speed}")
+        ftc.append(f"tempo = {song_tempo}")
+        if num_channels != 5:
+            ftc.append(f"columns = {num_channels}")
+        ftc.append("")
+
+        # 动态通道名: sq1,sq2,tri,noise,dpcm,exp5,exp6,...
+        BASE_NAMES = ["sq1", "sq2", "tri", "noise", "dpcm"]
+        CH_NAMES = BASE_NAMES[:num_channels]
+        for i in range(5, num_channels):
+            CH_NAMES.append(f"exp{i}")
+
+        def parse_row_channels(row_line, num_ch=num_channels):
+            """解析 ROW 行，返回 num_ch 个声道的 (note, inst, vol, fx) 元组"""
+            parts = row_line.split(":")
+            if len(parts) < num_ch + 1:
+                return [None] * num_ch
+            result = []
+            for i in range(num_ch):
+                tokens = parts[i + 1].strip().split()
+                if not tokens or tokens[0] == "...":
+                    result.append(None)
+                else:
+                    note = tokens[0] if len(tokens) > 0 else "..."
+                    inst = int(tokens[1], 16) if len(tokens) > 1 and tokens[1] != ".." else None
+                    vol  = int(tokens[2], 16) if len(tokens) > 2 and tokens[2] != "." else None
+                    fx   = tokens[3] if len(tokens) > 3 and tokens[3] != "..." else None
+                    result.append((note, inst, vol, fx))
+            return result
+
+        # 处理 instruments: 解析 MACRO + INST2A03 → .ftc 格式
+        # MACRO 索引是 (type, per_type_idx) 二维的
+        macro_data = {}  # (type, idx) -> {vals, loop}
+        for m in macros:
+            parts = m.split()
+            if len(parts) < 6:
+                continue
+            m_type = int(parts[1])
+            m_idx = int(parts[2])
+            m_loop = int(parts[3])
+            colon_idx = m.find(":")
+            if colon_idx < 0:
+                continue
+            vals = [int(x) for x in m[colon_idx+1:].strip().split()]
+            macro_data[(m_type, m_idx)] = {"vals": vals, "loop": m_loop}
+
+        inst_macros = {}  # inst_idx -> {vol_idx, arp_idx, duty_idx, name}
+        for inst_line in insts:
+            parts = inst_line.split()
+            name = inst_line.split('"')[1] if '"' in inst_line else "Inst"
+            idx = int(parts[1], 16)
+            vol_idx  = int(parts[2]) if parts[2] != "-1" else -1
+            arp_idx  = int(parts[3]) if len(parts) > 3 and parts[3] != "-1" else -1
+            duty_idx = int(parts[6]) if len(parts) > 6 and parts[6] != "-1" else -1
+            inst_macros[idx] = {"vol": vol_idx, "arp": arp_idx, "duty": duty_idx, "name": name}
+
+        # 构建 inst_idx → name 列表（用于 _inst 声明）
+        inst_names = [""] * (max(inst_macros.keys()) + 1) if inst_macros else []
+        for idx, im in inst_macros.items():
+            inst_names[idx] = im["name"]
+
+        ftc.append("[instruments]")
+        for idx in sorted(inst_macros.keys()):
+            im = inst_macros[idx]
+            parts_list = []
+            # 音量包络 (type 0)
+            md = macro_data.get((0, im["vol"]))
+            if md:
+                parts_list.append(f"vol:{','.join(str(x) for x in md['vals'])}")
+                if md["loop"] >= 0:
+                    parts_list.append(f"loop:{md['loop']}")
+            # 琶音 (type 1)
+            md = macro_data.get((1, im["arp"]))
+            if md:
+                parts_list.append(f"arp:{','.join(str(x) for x in md['vals'])}")
+            # 占空比 (type 4)
+            md = macro_data.get((4, im["duty"]))
+            if md:
+                parts_list.append(f"duty:{','.join(str(x) for x in md['vals'])}")
+            ftc.append(f'{im["name"].lower()} = {" ".join(parts_list)}')
+        ftc.append("")
+
+        # 输出 [dpcm] 段
+        if dpcm_samples:
+            ftc.append("[dpcm]")
+            for name, data in dpcm_samples.items():
+                ftc.append(f"{name.lower().replace(' ', '_')} = {data}")
+            ftc.append("")
+
+        # 输出 [keydpcm] 段
+        if keydpcm_entries:
+            ftc.append("[keydpcm]")
+            idx_to_name = {idx: im["name"] for idx, im in inst_macros.items()}
+            sample_names = list(dpcm_samples.keys())
+            for inst_idx, octave, semitone, sample_idx, pitch, loop in keydpcm_entries:
+                inst_name = idx_to_name.get(inst_idx, f"inst{inst_idx}")
+                samp_name = sample_names[sample_idx] if sample_idx < len(sample_names) else f"sample{sample_idx}"
+                ftc.append(f'{inst_name.lower().replace(" ", "_")} = {octave},{semitone}={samp_name.lower().replace(" ", "_")},{pitch},{loop}')
+            ftc.append("")
+
+        # 处理每个 pattern: 收集 inst 信息
+        for pat_idx in order_pats:
+            if pat_idx not in patterns_raw:
+                continue
+            rows = patterns_raw[pat_idx]
+            pat_name = f"Pattern {pat_idx}"
+            speed_eff = None
+            ch_events = {ch: [] for ch in CH_NAMES}
+
+            for r, row_line in enumerate(rows):
+                ch_data = parse_row_channels(row_line)
+                for ci, ch_name in enumerate(CH_NAMES):
+                    data = ch_data[ci]
+                    if data is None:
+                        continue
+                    note, inst, vol, fx = data
+                    if note == "---":
+                        ch_events[ch_name].append((r, inst, "---"))
+                        continue
+                    if note == "===":
+                        ch_events[ch_name].append((r, inst, "==="))
+                        continue
+                    if note == "..." or note is None:
+                        continue
+                    if ci == 0 and fx and fx.startswith("F"):
+                        if speed_eff is None:
+                            speed_eff = fx
+                    if vol is not None:
+                        ch_events[ch_name].append((r, inst, f"{note}({r},{vol:X})"))
+                    else:
+                        ch_events[ch_name].append((r, inst, f"{note}({r})"))
+
+            ftc.append(f"[pattern {pat_name}]")
+            if speed_eff:
+                ftc.append(f"speed = {speed_eff}")
+
+            # 每个声道: 找主要乐器，输出 _inst 声明
+            CH_DEF_INSTS = {"sq1": 0, "sq2": 1, "tri": 2, "noise": 3, "dpcm": 4}
+            for ch_name in CH_NAMES:
+                events = ch_events[ch_name]
+                if not events:
+                    continue
+                # 统计最常用乐器
+                inst_counts = {}
+                for _, inst, _ in events:
+                    if inst is not None:
+                        inst_counts[inst] = inst_counts.get(inst, 0) + 1
+                if inst_counts:
+                    primary_inst = max(inst_counts, key=inst_counts.get)
+                    def_inst = CH_DEF_INSTS.get(ch_name, 0)
+                    if primary_inst != def_inst and primary_inst < len(inst_names):
+                        ftc.append(f"{ch_name}_inst = {inst_names[primary_inst].lower()}")
+                # 生成音符序列
+                note_strs = []
+                prev_row = -1
+                for row, inst, note_str in events:
+                    if prev_row >= 0 and row - prev_row > 4:
+                        note_strs.append(".")
+                    note_strs.append(note_str)
+                    prev_row = row
+                ftc.append(f"{ch_name} = {' '.join(note_strs)}")
+            ftc.append("")
+
+        # ORDER: 保留原始每声道引用
+        ftc.append("[order]")
+        prev_ref = None
+        repeat_count = 0
+        for i, entry in enumerate(order_entries):
+            if i < len(orders) and orders[i]:
+                parts = orders[i].split(":")
+                if len(parts) >= 2:
+                    refs = parts[1].strip().split()
+                    ch_refs = [f"Pattern {r}" if r in seen else r for r in refs]
+                    while len(ch_refs) < num_channels:
+                        ch_refs.append("00")
+                    cur_ref = ":".join(ch_refs[:num_channels])
+                else:
+                    cur_ref = entry
+            else:
+                cur_ref = entry
+
+            if cur_ref == prev_ref:
+                repeat_count += 1
+            else:
+                if prev_ref is not None:
+                    ftc.append(f"{prev_ref} * {repeat_count}")
+                prev_ref = cur_ref
+                repeat_count = 1
+        if prev_ref is not None:
+            ftc.append(f"{prev_ref} * {repeat_count}")
+
+        with open(out_ftc, "w", encoding="utf-8") as f:
+            f.write("\n".join(ftc))
+        print(f"Done → {out_ftc}")
+
+    elif len(sys.argv) > 1:
+        # 从 .ftc 文件加载
+        ftc_path = sys.argv[1]
+        song, out_path = load_ftc(ftc_path)
+        song.export(out_path)
+        print(f"Done → {out_path}")
+    else:
+        # 运行内置 demo
+        s = FtSong("D Minor Demo", "Claude", rows=32, speed=6, tempo=150)
+        s.add_instruments("string", "soft_string", "bass", "drums")
+
+        p00 = s.add_pattern("Intro", speed_effect="F09")
+        p00.sq1.hold("D-4", 0, 32, inst=0, vol=10)
+        p00.sq2.hold("F-4", 0, 32, inst=1, vol=8)
+        p00.tri.hold("D-2", 0, 32, inst=2, vol=15)
+        p00.noise.beats({0: "D-# 0E", 1: "7-# 04", 2: "D-# 0B", 3: "5-# 04"},
+                         rows=32, inst_idx=3)
+
+        p01 = s.add_pattern("Theme", speed_effect="F07")
+        p01.sq1.notes("D-4 F-4 G-4 A-4 C-5 A-4 G-4 F-4", inst=0, vol=12, step=4)
+        p01.sq2.notes("F-4 D-4 E-4 F-4 A-4 F-4 E-4 D-4", inst=1, vol=10, step=4)
+        p01.tri.notes("D-2 . A-1 . G-2 . A-1 D-2", inst=2, vol=15, step=4)
+        p01.noise.beats({0: "D-# 0E", 1: "3-# 09", 2: "D-# 0B", 3: "5-# 04"},
+                         rows=32, inst_idx=3)
+
+        p02 = s.add_pattern("Climax", speed_effect="F05")
+        p02.sq1.notes("D-5 F-5 G-5 A-5 D-6 C-6 A-5 F-5", inst=0, vol=14, step=4)
+        p02.sq2.notes("F-5 D-5 E-5 F-5 A-5 F-5 E-5 D-5", inst=1, vol=12, step=4)
+        p02.tri.notes("D-3 D-2 G-2 A-2 D-2 A-1 D-2 D-2", inst=2, vol=15, step=4)
+        p02.noise.beats({0: "D-# 0E", 1: "3-# 09", 2: "D-# 0E", 3: "3-# 09"},
+                         rows=32, inst_idx=3)
+
+        p03 = s.add_pattern("Outro", speed_effect="F08")
+        p03.sq1.notes("D-5 . A#4 . A-4 . G-4 F-4", inst=0, vol=10, step=4)
+        p03.sq2.notes("F-5 . D-5 . C-5 . A#4 A-4", inst=1, vol=8, step=4)
+        p03.tri.notes("D-2 . . . . . . .", inst=2, vol=15, step=4)
+        p03.noise.beats({0: "D-# 0D", 1: ".", 2: "D-# 09", 3: "."},
+                         rows=32, inst_idx=3)
+
+        s.order_repeat(("Intro",1), ("Theme",2), ("Climax",2), ("Outro",1))
+        s.export("demo_output.txt")
+        print("Done → demo_output.txt")
