@@ -32,7 +32,7 @@ FamiTracker txt 生成器 —— 只写音乐事件，其余自动填充。
 HEADER_TEMPLATE = """# FamiTracker text export 0.4.2
 
 # Song information
-TITLE           "{title}"
+TITLE           "{project_title}"
 AUTHOR          "{author}"
 COPYRIGHT       "{copyright}"
 
@@ -47,12 +47,12 @@ SPLIT           32
 
 # Macros
 {macros}
-# Instruments
-{instruments}
 {dpcm}
-{keydpcm}
+# Instruments
+{instruments}{keydpcm}{extra}
+
 # Tracks
-TRACK  {rows}  {speed} {tempo} "{title}"
+TRACK {rows:4} {speed:4} {tempo:4} "{title}"
 COLUMNS : {columns}
 
 {order}
@@ -65,10 +65,12 @@ COLUMNS : {columns}
 # ============================================================
 
 # 预置音色: 返回 (macro_line, inst_line) 元组
+def _fmt_macro(mtype, idx, loop, release, arp, values):
+    """FamiStudio 兼容的 MACRO 格式"""
+    return f"MACRO{mtype:8} {idx:4} {loop:4} {release:4} {arp:4} : {' '.join(str(v) for v in values)}"
+
 def _preset_string(name, values, loop=-1, release=-1):
-    l = str(loop).rjust(4) if loop is not None else "  -1"
-    r = str(release).rjust(4) if release is not None else "  -1"
-    return f"MACRO       0    {{idx}} {l} {r}   0 : {' '.join(str(v) for v in values)}"
+    return _fmt_macro(0, "{idx}", loop, release, 0, values)
 
 def _preset_inst(name):
     return 'INST2A03   {inst_idx}     {idx}  -1  -1  -1  -1 "{name}"'
@@ -78,7 +80,7 @@ PRESETS = {
     "soft_string":  (_preset_string("soft", [3,7,10,12,12,12,12,12,10,7,3,0]), _preset_inst("Harmony")),
     "bass":         (_preset_string("bass", [15,15,15,15,14,14,13,13,12,12,11,11,10,10,10,10]), _preset_inst("Bass")),
     "drums":        (_preset_string("drums", [15,13,9,5,2,1,0], loop=0), _preset_inst("Drums")),
-    "arp_dm":       ("MACRO       1    {idx}    0   -1   0 : 0 3 7", None),
+    "arp_dm":       (_fmt_macro(1, "{idx}", 0, -1, 0, [0, 3, 7]), None),
 }
 
 # ============================================================
@@ -227,6 +229,7 @@ class FtSong:
     def __init__(self, title="Untitled", author="Unknown",
                  rows=32, speed=6, tempo=150, num_channels=5):
         self.title = title
+        self.project_title = title
         self.author = author
         self.rows = rows
         self.speed = speed
@@ -242,6 +245,7 @@ class FtSong:
         self._macro_count = {0: 0, 1: 0, 4: 0}  # 按 type 独立编号
         self._dpcm_lines = []   # DPCM 采样数据行
         self._keydpcm_lines = [] # KEYDPCM 映射行
+        self._extra_lines = []   # N163CHANNELS 等额外行
 
     # ---------- 音色 ----------
     def add_instruments(self, *names):
@@ -348,7 +352,8 @@ class FtSong:
             pattern_lines.append("")
 
         content = HEADER_TEMPLATE.format(
-            title=self.title,
+            title=self.title,  # TRACK 行歌名
+            project_title=self.project_title,  # TITLE 行项目名
             author=self.author,
             copyright=self.copyright_str,
             expansion=self.expansion_str,
@@ -358,8 +363,9 @@ class FtSong:
             columns=" ".join(["1"] * self.num_channels),
             macros="\n".join(self._macros),
             instruments="\n".join(self._insts),
-            dpcm="\n".join(self._dpcm_lines),
-            keydpcm="\n".join(self._keydpcm_lines),
+            extra=("\n" + "\n".join(self._extra_lines)) if self._extra_lines else "",
+            dpcm=("\n" + "\n".join(self._dpcm_lines)) if self._dpcm_lines else "",
+            keydpcm=("\n" + "\n".join(self._keydpcm_lines)) if self._keydpcm_lines else "",
             order=order_lines,
             patterns="\n".join(pattern_lines),
         )
@@ -504,6 +510,7 @@ def load_ftc(filepath):
             song_kv[k.strip()] = v.strip().strip('"')
 
     title = song_kv.get("title", "Untitled")
+    project_title = song_kv.get("project_title", title)
     author = song_kv.get("author", "Unknown")
     rows = int(song_kv.get("rows", 32))
     speed = int(song_kv.get("speed", 6))
@@ -528,8 +535,19 @@ def load_ftc(filepath):
                                 pass
 
     s = FtSong(title, author, rows, speed, tempo, num_channels=max_ch)
+    s.project_title = project_title
     s.copyright_str = copyright_str
     s.expansion_str = expansion_str
+
+    # 检查 [raw] 段：如果存在，后续跳过 MACRO/INST 生成，直接使用原始行
+    raw_lines = sec.get("raw", [])
+    use_raw = len(raw_lines) > 0
+    if use_raw:
+        s._macros = [l for l in raw_lines if l.startswith("MACRO")]
+        s._insts = [l for l in raw_lines if l.startswith("INST")]
+        inst_names = [l.split('"')[1] if '"' in l else f"Inst{i}" for i, l in enumerate(s._insts)]
+        # N163CHANNELS 等全局设置放在 instruments 之后
+        s._extra_lines = [l for l in raw_lines if l.startswith("N163CHANNELS")]
 
     # --- [dpcm] (可选) ---
     dpcm_data = []  # [(name, hex_string), ...]
@@ -567,74 +585,66 @@ def load_ftc(filepath):
             arpeggios[k.strip()] = arp_vals
 
     # --- [instruments] ---
-    inst_names = []
-    for line in sec.get("instruments", []):
-        if "=" not in line:
-            continue
-        k, v = line.split("=", 1)
-        name = k.strip()
-        inst_names.append(name)
-        val_str = v.strip()
+    if not use_raw:
+        inst_names = []
+        for line in sec.get("instruments", []):
+            if "=" not in line:
+                continue
+            k, v = line.split("=", 1)
+            name = k.strip()
+            inst_names.append(name)
+            val_str = v.strip()
 
-        vol_vals = None
-        arp_vals = None
-        duty_vals = None
-        loop_val = -1
-        release_val = -1
+            vol_vals = None
+            arp_vals = None
+            duty_vals = None
+            loop_val = -1
+            release_val = -1
 
-        for part in val_str.split():
-            if part.startswith("vol:"):
-                vol_vals = [int(x) for x in part[4:].split(",")]
-            elif part.startswith("arp:"):
-                arp_name = part[4:]
-                if arp_name in arpeggios:
-                    arp_vals = arpeggios[arp_name]
-                elif "," in arp_name:
-                    arp_vals = [int(x) for x in arp_name.split(",")]
-            elif part.startswith("duty:"):
-                duty_vals = [int(x) for x in part[5:].split(",")]
-            elif part.startswith("loop:"):
-                loop_val = int(part[5:])
-            elif part.startswith("release:"):
-                release_val = int(part[8:])
+            for part in val_str.split():
+                if part.startswith("vol:"):
+                    vol_vals = [int(x) for x in part[4:].split(",")]
+                elif part.startswith("arp:"):
+                    arp_name = part[4:]
+                    if arp_name in arpeggios:
+                        arp_vals = arpeggios[arp_name]
+                    elif "," in arp_name:
+                        arp_vals = [int(x) for x in arp_name.split(",")]
+                elif part.startswith("duty:"):
+                    duty_vals = [int(x) for x in part[5:].split(",")]
+                elif part.startswith("loop:"):
+                    loop_val = int(part[5:])
+                elif part.startswith("release:"):
+                    release_val = int(part[8:])
 
-        # DPCM 乐器：无包络，保留占位
-        if vol_vals is None and arp_vals is None and duty_vals is None:
+            # DPCM 乐器：无包络，保留占位
+            if vol_vals is None and arp_vals is None and duty_vals is None:
+                s.add_inst(
+                    f'INST2A03   {len(inst_names)-1}     -1  -1  -1  -1  -1 "{name.capitalize()}"'
+                )
+                continue
+
+            if vol_vals is None:
+                vol_vals = [15]
+
+            mc = s._macro_count
+            vol_env = mc[0]; mc[0] += 1
+            s.add_macro(_preset_string(name, vol_vals, loop=loop_val, release=release_val).format(idx=vol_env))
+
+            arp_env = -1
+            if arp_vals:
+                arp_env = mc[1]; mc[1] += 1
+                arp_loop = 0 if len(arp_vals) > 2 else -1
+                s.add_macro(_fmt_macro(1, arp_env, arp_loop, -1, 0, arp_vals))
+
+            duty_env = -1
+            if duty_vals is not None:
+                duty_env = mc[4]; mc[4] += 1
+                s.add_macro(_fmt_macro(4, duty_env, -1, -1, 0, duty_vals))
+
             s.add_inst(
-                f'INST2A03   {len(inst_names)-1}     -1  -1  -1  -1  -1 "{name.capitalize()}"'
+                f'INST2A03   {len(inst_names)-1}     {vol_env}  {arp_env:4}  -1  -1  {duty_env:4} "{name.capitalize()}"'
             )
-            continue
-
-        if vol_vals is None:
-            # 无音量包络但有 arp/duty：自动加简单音量
-            vol_vals = [15]
-
-        # 按 type 独立编号
-        mc = s._macro_count
-        vol_env = mc[0]
-        mc[0] += 1
-
-        # 生成音量 macro (type 0)
-        s.add_macro(_preset_string(name, vol_vals, loop=loop_val, release=release_val).format(idx=vol_env))
-
-        # 生成琶音 macro (type 1)
-        arp_env = -1
-        if arp_vals:
-            arp_env = mc[1]
-            mc[1] += 1
-            arp_loop = 0 if len(arp_vals) > 2 else -1
-            s.add_macro(f"MACRO       1    {arp_env}  {arp_loop:4}  -1   0 : {' '.join(str(x) for x in arp_vals)}")
-
-        # 生成占空比 macro (type 4)
-        duty_env = -1
-        if duty_vals is not None:
-            duty_env = mc[4]
-            mc[4] += 1
-            s.add_macro(f"MACRO       4    {duty_env}  -1  -1   0 : {' '.join(str(x) for x in duty_vals)}")
-
-        s.add_inst(
-            f'INST2A03   {len(inst_names)-1}     {vol_env}  {arp_env:4}  -1  -1  {duty_env:4} "{name.capitalize()}"'
-        )
 
     # --- [beats] ---
     for line in sec.get("beats", []):
@@ -716,12 +726,12 @@ def load_ftc(filepath):
     else:
         s.auto_order()
 
-    # 生成 DPCM 采样数据
+    # 生成 DPCM 采样数据（仅当有数据时）
     if dpcm_data:
         s._dpcm_lines.append("# DPCM samples")
         for i, (name, hex_str) in enumerate(dpcm_data):
             hex_bytes = [x.strip() for x in hex_str.split() if x.strip()]
-            s._dpcm_lines.append(f'DPCMDEF  {i:4} {len(hex_bytes):6} "{name}"')
+            s._dpcm_lines.append(f'DPCMDEF{i:4}{len(hex_bytes):6} "{name}"')
             s._dpcm_lines.append(f"DPCM : {' '.join(hex_bytes)}")
         s._dpcm_lines.append("")
 
@@ -775,7 +785,8 @@ if __name__ == "__main__":
             if not s or s.startswith("#") or s.startswith("COMMENT"):
                 continue
             if s.startswith("TITLE"):
-                song_info["title"] = s.split('"')[1] if '"' in s else "Untitled"
+                # TITLE 可能只是项目名，实际歌名从 TRACK 取得
+                song_info["project_title"] = s.split('"')[1] if '"' in s else "Untitled"
             elif s.startswith("AUTHOR"):
                 song_info["author"] = s.split('"')[1] if '"' in s else "Unknown"
             elif s.startswith("COPYRIGHT"):
@@ -801,15 +812,17 @@ if __name__ == "__main__":
                     keydpcm_entries.append((inst_idx, octave, semitone, sample_idx, pitch, loop))
             elif s.startswith("MACRO"):
                 macros.append(s)
-            elif s.startswith("INST2A03"):
+            elif s.startswith("INST"):
                 insts.append(s)
+            elif s.startswith("N163CHANNELS"):
+                insts.append(s)  # 存入 raw 段保留
             elif s.startswith("TRACK"):
                 parts = s.split()
                 if len(parts) >= 4:
                     song_rows = int(parts[1])
                     song_speed = int(parts[2])
                     song_tempo = int(parts[3])
-                    song_name = parts[4].strip('"') if len(parts) > 4 else "Unknown"
+                    song_name = s.split('"')[1] if '"' in s else "Unknown"
             elif s.startswith("ORDER"):
                 orders.append(s)
             elif s.startswith("PATTERN"):
@@ -847,7 +860,11 @@ if __name__ == "__main__":
         # 生成 .ftc
         ftc = []
         ftc.append(f"[song]")
-        ftc.append(f'title = {song_info.get("title", "Unknown")}')
+        ftc.append(f'title = {song_name}')
+        # 原始 TITLE（项目名）如果和歌名不同，单独保存
+        project_title = song_info.get("project_title", "")
+        if project_title and project_title != song_name:
+            ftc.append(f'project_title = {project_title}')
         ftc.append(f'author = {song_info.get("author", "Unknown")}')
         ftc.append(f"rows = {song_rows}")
         ftc.append(f"speed = {song_speed}")
@@ -902,12 +919,21 @@ if __name__ == "__main__":
 
         inst_macros = {}  # inst_idx -> {vol_idx, arp_idx, duty_idx, name}
         for inst_line in insts:
-            parts = inst_line.split()
-            name = inst_line.split('"')[1] if '"' in inst_line else "Inst"
-            idx = int(parts[1], 16)
-            vol_idx  = int(parts[2]) if parts[2] != "-1" else -1
-            arp_idx  = int(parts[3]) if len(parts) > 3 and parts[3] != "-1" else -1
-            duty_idx = int(parts[6]) if len(parts) > 6 and parts[6] != "-1" else -1
+            # 用引号分隔名称和数字字段
+            quote_parts = inst_line.split('"')
+            name = quote_parts[1] if len(quote_parts) > 1 else "Inst"
+            # 数字字段在引号之前
+            nums = quote_parts[0].strip().split()
+            idx = int(nums[1], 16) if len(nums) > 1 else 0
+            # INST2A03: INST_TYPE IDX VOL ARP PIT HIP DUTY (7 fields before name)
+            # INSTVRC7: INST_TYPE IDX PATCH REGS[8] (10 fields before name)
+            # 统一用相对位置: vol=2, arp=3, duty=6 (对 INST2A03 有效)
+            # 对 INSTVRC7/INSTN163 等, vol/arp/duty 可能为 -1
+            vol_idx = -1; arp_idx = -1; duty_idx = -1
+            if nums[0] == "INST2A03":
+                vol_idx  = int(nums[2]) if len(nums) > 2 and nums[2] != "-1" else -1
+                arp_idx  = int(nums[3]) if len(nums) > 3 and nums[3] != "-1" else -1
+                duty_idx = int(nums[6]) if len(nums) > 6 and nums[6] != "-1" else -1
             inst_macros[idx] = {"vol": vol_idx, "arp": arp_idx, "duty": duty_idx, "name": name}
 
         # 构建 inst_idx → name 列表（用于 _inst 声明）
@@ -937,10 +963,19 @@ if __name__ == "__main__":
         ftc.append("")
 
         # 输出 [dpcm] 段
+        # 保存原始 MACRO/INST 行保证 round-trip 一致
+        if macros or insts:
+            ftc.append("[raw]")
+            for m in macros:
+                ftc.append(m)
+            for i in insts:
+                ftc.append(i)
+            ftc.append("")
+
         if dpcm_samples:
             ftc.append("[dpcm]")
             for name, data in dpcm_samples.items():
-                ftc.append(f"{name.lower().replace(' ', '_')} = {data}")
+                ftc.append(f"{name} = {data}")
             ftc.append("")
 
         # 输出 [keydpcm] 段
@@ -951,7 +986,7 @@ if __name__ == "__main__":
             for inst_idx, octave, semitone, sample_idx, pitch, loop in keydpcm_entries:
                 inst_name = idx_to_name.get(inst_idx, f"inst{inst_idx}")
                 samp_name = sample_names[sample_idx] if sample_idx < len(sample_names) else f"sample{sample_idx}"
-                ftc.append(f'{inst_name.lower().replace(" ", "_")} = {octave},{semitone}={samp_name.lower().replace(" ", "_")},{pitch},{loop}')
+                ftc.append(f'{inst_name} = {octave},{semitone}={samp_name},{pitch},{loop}')
             ftc.append("")
 
         # 处理每个 pattern: 收集 inst 信息
