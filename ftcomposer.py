@@ -434,9 +434,8 @@ def _parse_note_seq(text, default_vol=None):
     """
     解析 .ftc 格式的音符序列，支持:
         D-4(0)          → row 0, default volume
-        D-4(0,C)        → row 0, volume C (单字符hex = vol)
-        D-4(0,32)       → row 0, hold 32 rows (数字>9 = length)
-        D-4(0,32,C)     → row 0, hold 32 rows, vol C
+        D-4(0,C)        → row 0, volume C
+        D-4(0,C,F=XX,YY) → row 0, vol C, effects XX,YY
         vol=12          → 行尾设置默认音量
     返回 [(row, cell_str), ...] 列表。
     """
@@ -463,28 +462,34 @@ def _parse_note_seq(text, default_vol=None):
 
         name, rest = t.split("(", 1)
         rest = rest.rstrip(")")
-        parts = rest.split(",")
-        row = int(parts[0])
-        length = None
-        note_vol = vol  # 使用默认音量
+        # 先处理 F= 效果部分
+        fx_str = ""
+        if ",F=" in rest:
+            fi = rest.index(",F=")
+            fx_str = rest[fi+3:]  # 逗号分隔的效果值
+            rest = rest[:fi]
+        elif rest.startswith("F="):
+            fi = rest.index("F=")
+            fx_str = rest[fi+2:]
+            rest = rest[:fi].rstrip(",")
+
+        parts = rest.split(",") if rest else []
+        row = int(parts[0]) if parts else 0
+        note_vol = vol
 
         if len(parts) >= 2:
             p1 = parts[1].strip()
-            if len(p1) == 1 and p1 in "0123456789ABCDEFabcdef":
-                # 单字符hex → 音量
+            if p1 and len(p1) == 1 and p1 in "0123456789ABCDEFabcdef":
                 note_vol = int(p1, 16)
-            elif p1.isdigit():
-                length = int(p1)
-            if len(parts) >= 3:
-                length = int(parts[1])
-                note_vol = int(parts[2], 16) if len(parts[2]) == 1 else int(parts[2])
 
         if beat_step is None and len(result) >= 1:
             beat_step = row - result[-1][0]
         cursor = row
 
         v = f"{note_vol:X}" if note_vol is not None else "."
-        cell = f"{name} 0 {v} ..."
+        # 构建效果部分
+        fx_tokens = fx_str.split(",") if fx_str else ["..."]
+        cell = f"{name} 0 {v} {' '.join(fx_tokens)}"
         result.append((row, cell))
 
     return result
@@ -1106,7 +1111,7 @@ if __name__ == "__main__":
             CH_NAMES.append(f"exp{i}")
 
         def parse_row_channels(row_line, num_ch=num_channels):
-            """解析 ROW 行，返回 num_ch 个声道的 (note, inst, vol, fx) 元组"""
+            """解析 ROW 行，返回 num_ch 个声道的 (note, inst, vol, fx_list) 元组"""
             parts = row_line.split(":")
             if len(parts) < num_ch + 1:
                 return [None] * num_ch
@@ -1119,8 +1124,9 @@ if __name__ == "__main__":
                     note = tokens[0] if len(tokens) > 0 else "..."
                     inst = int(tokens[1], 16) if len(tokens) > 1 and tokens[1] != ".." else None
                     vol  = int(tokens[2], 16) if len(tokens) > 2 and tokens[2] != "." else None
-                    fx   = tokens[3] if len(tokens) > 3 and tokens[3] != "..." else None
-                    result.append((note, inst, vol, fx))
+                    # 所有效果（位置 3 及之后）
+                    fx_list = tokens[3:] if len(tokens) > 3 else []
+                    result.append((note, inst, vol, fx_list))
             return result
 
         # 处理 instruments: 解析 MACRO + INST2A03 → .ftc 格式
@@ -1248,16 +1254,20 @@ if __name__ == "__main__":
                     for ci, ch_name in enumerate(CH_NAMES):
                         data = ch_data[ci]
                         if data is None: continue
-                        note, inst, vol, fx = data
+                        note, inst, vol, fx_list = data
                         if note == "---": ch_events[ch_name].append((r, inst, "---")); continue
                         if note == "===": ch_events[ch_name].append((r, inst, "===")); continue
                         if note == "..." or note is None: continue
-                        if ci == 0 and fx and fx.startswith("F") and speed_eff is None:
-                            speed_eff = fx
-                        if vol is not None:
-                            ch_events[ch_name].append((r, inst, f"{note}({r},{vol:X})"))
-                        else:
-                            ch_events[ch_name].append((r, inst, f"{note}({r})"))
+                        if ci == 0 and fx_list and fx_list[0].startswith("F") and speed_eff is None:
+                            speed_eff = fx_list[0]
+                        base = f"{note}({r}"
+                        if vol is not None: base += f",{vol:X}"
+                        # 非默认效果加 F=suffix
+                        non_def = [f for f in fx_list if f != "..."]
+                        if non_def:
+                            base += f",F={','.join(fx_list)}"
+                        base += ")"
+                        ch_events[ch_name].append((r, inst, base))
 
                 # 多曲时加 track 前缀确保 pattern 名唯一
                 prefix = f"{track_name}:" if len(all_tracks) > 1 else ""
