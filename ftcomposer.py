@@ -235,6 +235,7 @@ class FtSong:
         self.speed = speed
         self.tempo = tempo
         self.num_channels = num_channels
+        self.columns_values = " ".join(["1"] * num_channels)
         self.copyright_str = ""
         self.expansion_str = "0"
         self._macros = []
@@ -354,7 +355,7 @@ class FtSong:
             rows=self.rows,
             speed=self.speed,
             tempo=self.tempo,
-            columns=" ".join(["1"] * self.num_channels),
+            columns=self.columns_values,
             macros="\n".join(self._macros),
             instruments="\n".join(self._insts),
             extra=("\n" + "\n".join(self._extra_lines)) if self._extra_lines else "",
@@ -374,7 +375,7 @@ class FtSong:
                 for row_idx, row in enumerate(p.generate_rows()):
                     plines.append(f"ROW {row_idx:02X}{row}")
                 plines.append("")
-            return f'TRACK {r:4} {s:4} {t:4} "{name}"\nCOLUMNS : {" ".join(["1"] * self.num_channels)}\n\n{olines}\n\n' + "\n".join(plines)
+            return f'TRACK {r:4} {s:4} {t:4} "{name}"\nCOLUMNS : {self.columns_values}\n\n{olines}\n\n' + "\n".join(plines)
 
         if self._tracks:
             # 多曲模式：每曲用独立的 orders + patterns
@@ -386,7 +387,7 @@ class FtSong:
                     [f"ORDER {i:02X} : {o}" for i, o in enumerate(t_orders)]))
             # 找到 "# Tracks" 行，替换为所有 track blocks
             content = shared_header.replace(
-                f'TRACK {self.rows:4} {self.speed:4} {self.tempo:4} "{self.title}"\nCOLUMNS : {" ".join(["1"] * self.num_channels)}\n\n',
+                f'TRACK {self.rows:4} {self.speed:4} {self.tempo:4} "{self.title}"\nCOLUMNS : {self.columns_values}\n\n',
                 "\n".join(track_blocks) + "\n"
             )
             # 移除多余的 order/patterns 占位
@@ -551,7 +552,10 @@ def load_ftc(filepath):
     rows = int(song_kv.get("rows", 32))
     speed = int(song_kv.get("speed", 6))
     tempo = int(song_kv.get("tempo", 150))
-    declared_columns = int(song_kv.get("columns", 0))
+    columns_val = song_kv.get("columns", "5")
+    columns_parts = columns_val.split()
+    declared_columns = int(columns_parts[0])
+    columns_values = " ".join(columns_parts[1:]) if len(columns_parts) > 1 else " ".join(["1"] * declared_columns)
     copyright_str = song_kv.get("copyright", "")
     expansion_str = song_kv.get("expansion", "0")
 
@@ -571,6 +575,7 @@ def load_ftc(filepath):
                                 pass
 
     s = FtSong(title, author, rows, speed, tempo, num_channels=max_ch)
+    s.columns_values = columns_values
     s.project_title = project_title
     s.copyright_str = copyright_str
     s.expansion_str = expansion_str
@@ -580,10 +585,10 @@ def load_ftc(filepath):
     use_raw = len(raw_lines) > 0
     if use_raw:
         s._macros = [l for l in raw_lines if l.startswith("MACRO")]
-        s._insts = [l for l in raw_lines if l.startswith("INST")]
-        inst_names = [l.split('"')[1] if '"' in l else f"Inst{i}" for i, l in enumerate(s._insts)]
-        # N163CHANNELS 等全局设置放在 instruments 之后
+        s._insts = [l for l in raw_lines if l.startswith("INST") or l.startswith("KEYDPCM")]
+        inst_names = [l.split('"')[1] if '"' in l else f"Inst{i}" for i, l in enumerate(s._insts) if l.startswith("INST")]
         s._extra_lines = [l for l in raw_lines if l.startswith("N163CHANNELS")]
+        s._keydpcm_lines = []  # KEYDPCM 已在 insts 中, 不重复输出
 
     # --- [dpcm] (可选) ---
     dpcm_data = []  # [(name, hex_string), ...]
@@ -905,8 +910,8 @@ def load_ftc(filepath):
             tt = int(tkv.get("tempo", tempo))
             s._tracks.append((track_name, tr, ts, tt))
 
-    # 生成 KEYDPCM 映射
-    if keydpcm_data:
+    # 生成 KEYDPCM 映射 (有 raw 则跳过, 已在 raw_keydpcm 中)
+    if keydpcm_data and not use_raw:
         inst_name_to_idx = {n.lower(): i for i, n in enumerate(inst_names)}
         sample_names = [name for name, _ in dpcm_data]
         sample_name_to_idx = {n.lower(): i for i, n in enumerate(sample_names)}
@@ -975,6 +980,7 @@ if __name__ == "__main__":
                 cur_dpcm_data.extend(s.split(":")[1].strip().split())
                 dpcm_samples[cur_dpcm_name] = " ".join(cur_dpcm_data)
             elif s.startswith("KEYDPCM"):
+                insts.append(s)  # 存入 raw 保留原始位置
                 parts = s.split()
                 if len(parts) >= 8:
                     inst_idx = int(parts[1])
@@ -1039,12 +1045,14 @@ if __name__ == "__main__":
                 seen[entry] = entry
                 order_pats.append(entry)
 
-        # 从 COLUMNS 行解析通道数（必须在生成 .ftc 之前）
+        # 从 COLUMNS 行解析通道数和效果列数
         num_channels = 5
+        columns_values = "1 1 1 1 1"
         for s in lines:
             if s.startswith("COLUMNS"):
                 parts = s.split(":")[1].strip().split() if ":" in s else []
                 num_channels = len(parts)
+                columns_values = " ".join(parts)
                 break
 
         # 生成 .ftc
@@ -1059,8 +1067,8 @@ if __name__ == "__main__":
         ftc.append(f"rows = {song_rows}")
         ftc.append(f"speed = {song_speed}")
         ftc.append(f"tempo = {song_tempo}")
-        if num_channels != 5:
-            ftc.append(f"columns = {num_channels}")
+        if num_channels != 5 or columns_values != "1 1 1 1 1":
+            ftc.append(f"columns = {num_channels} {columns_values}")
         if song_info.get("copyright", ""):
             ftc.append(f'copyright = {song_info["copyright"]}')
         if song_info.get("expansion", "0") != "0":
