@@ -52,7 +52,7 @@ SPLIT           32
 {instruments}{keydpcm}{extra}
 
 # Tracks
-TRACK {rows:4} {speed:4} {tempo:4} "{title}"
+TRACK{rows:4}{speed:4}{tempo:4} "{title}"
 COLUMNS : {columns}
 
 {order}
@@ -375,7 +375,7 @@ class FtSong:
                 for row_idx, row in enumerate(p.generate_rows()):
                     plines.append(f"ROW {row_idx:02X}{row}")
                 plines.append("")
-            return f'TRACK {r:4} {s:4} {t:4} "{name}"\nCOLUMNS : {self.columns_values}\n\n{olines}\n\n' + "\n".join(plines)
+            return f'TRACK{r:4}{s:4}{t:4} "{name}"\nCOLUMNS : {self.columns_values}\n\n{olines}\n\n' + "\n".join(plines)
 
         if self._tracks:
             # 多曲模式：每曲用独立的 orders + patterns
@@ -387,7 +387,7 @@ class FtSong:
                     [f"ORDER {i:02X} : {o}" for i, o in enumerate(t_orders)]))
             # 找到 "# Tracks" 行，替换为所有 track blocks
             content = shared_header.replace(
-                f'TRACK {self.rows:4} {self.speed:4} {self.tempo:4} "{self.title}"\nCOLUMNS : {self.columns_values}\n\n',
+                f'TRACK{self.rows:4}{self.speed:4}{self.tempo:4} "{self.title}"\nCOLUMNS : {self.columns_values}\n\n',
                 "\n".join(track_blocks) + "\n"
             )
             # 移除多余的 order/patterns 占位
