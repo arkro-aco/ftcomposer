@@ -10,7 +10,7 @@ COMMENT         ""
 # Global settings
 MACHINE         0
 FRAMERATE       0
-EXPANSION       64
+EXPANSION       0
 VIBRATO         1
 SPLIT           32
 

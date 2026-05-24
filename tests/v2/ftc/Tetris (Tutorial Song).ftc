@@ -41,7 +41,7 @@ tempo = 150
 sq1_inst = lead
 sq1 = E-4(0) B-3(28) C-4(42) D-4(56) C-4(84) B-3(98)
 sq2_inst = lead
-sq2 = G#3(28) ---(42) A-3(84) G#3(98)
+sq2 = ...(0,8) G#3(28) ---(42) A-3(84) G#3(98)
 tri_inst = bass
 tri = E-3(0) E-4(14) E-3(28) E-4(42) E-3(56) E-4(70) E-3(84) E-4(98)
 noise_inst = drum
@@ -55,7 +55,8 @@ sq2 = E-3(0) ---(28)
 tri_inst = bass
 tri = A-2(0) A-3(14) A-2(28) A-3(42) A-2(56) A-3(70) A-2(84) A-3(98)
 noise_inst = drum
-noise = ---(0) D-#(14) ---(28) D-#(42) ---(56) D-#(70) D-#(77) ---(84) D-#(98)
+noise = ---(0) D-#(14) ---(28) D-#(42) ---(56) D-#(70) D-#(77) ---(84) D-#(98) ...(111,F=B00,...,...)
+dpcm = ...(111,F=B00,...,...)
 
 [pattern Tetris:Pattern 02]
 sq1_inst = lead
@@ -67,9 +68,10 @@ tri = G#2(0) G#3(14) G#2(28) G#3(42) G#2(56) G#3(70) G#2(84) G#3(98)
 
 [pattern Tetris:Pattern 03]
 sq1_inst = lead
-sq1 = C-4(0) A-3(28) A-3(56) ---(84)
+sq1 = C-4(0) A-3(28) A-3(56) ---(84) ...(111,F=B00,...,...)
+sq2 = ...(111,F=B00,...,...)
 tri_inst = bass
-tri = A-2(0) A-3(14) A-2(28) A-3(42) A-2(56) A-3(70) A-2(84) A-3(98)
+tri = A-2(0) A-3(14) A-2(28) A-3(42) A-2(56) A-3(70) A-2(84) A-3(98) ...(111,F=B00,...,...)
 
 [order Tetris]
 Tetris:Pattern 00:Tetris:Pattern 00:Tetris:Pattern 00:Tetris:Pattern 00:Tetris:Pattern 00 * 1
@@ -86,7 +88,7 @@ tempo = 150
 sq1_inst = lead
 sq1 = E-4(0) B-3(28) C-4(42) D-4(56) C-4(84) B-3(98)
 sq2_inst = lead
-sq2 = G#3(28) ---(42) A-3(84) G#3(98)
+sq2 = ...(0,8) G#3(28) ---(42) A-3(84) G#3(98)
 tri_inst = bass
 tri = E-3(0) E-4(14) E-3(28) E-4(42) E-3(56) E-4(70) E-3(84) E-4(98)
 dpcm_inst = dpcm instrument
@@ -99,8 +101,9 @@ sq2_inst = lead
 sq2 = E-3(0) ---(28)
 tri_inst = bass
 tri = A-2(0) A-3(14) A-2(28) A-3(42) A-2(56) A-3(70) A-2(84) A-3(98)
+noise = ...(111,F=B00,...,...)
 dpcm_inst = dpcm instrument
-dpcm = C-3(0) D-3(14) C-3(28) D-3(42) C-3(56) D-3(70) D-3(77) C-3(84) D-3(98)
+dpcm = C-3(0) D-3(14) C-3(28) D-3(42) C-3(56) D-3(70) D-3(77) C-3(84) D-3(98) ...(111,F=B00,...,...)
 
 [pattern Tetris DPCM:Pattern 02]
 sq1_inst = lead
@@ -112,9 +115,10 @@ tri = G#2(0) G#3(14) G#2(28) G#3(42) G#2(56) G#3(70) G#2(84) G#3(98)
 
 [pattern Tetris DPCM:Pattern 03]
 sq1_inst = lead
-sq1 = C-4(0) A-3(28) A-3(56) ---(84)
+sq1 = C-4(0) A-3(28) A-3(56) ---(84) ...(111,F=B00,...,...)
+sq2 = ...(111,F=B00,...,...)
 tri_inst = bass
-tri = A-2(0) A-3(14) A-2(28) A-3(42) A-2(56) A-3(70) A-2(84) A-3(98)
+tri = A-2(0) A-3(14) A-2(28) A-3(42) A-2(56) A-3(70) A-2(84) A-3(98) ...(111,F=B00,...,...)
 
 [order Tetris DPCM]
 Tetris DPCM:Pattern 00:Tetris DPCM:Pattern 00:Tetris DPCM:Pattern 00:Tetris DPCM:Pattern 00:Tetris DPCM:Pattern 00 * 1

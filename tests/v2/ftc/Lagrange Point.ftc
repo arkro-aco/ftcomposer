@@ -98,17 +98,21 @@ tempo = 150
 exp5_inst = intro bass (theme of isis)
 exp5 = C-5(0,C,F=P81,...,...) ===(1) A#4(14) ===(15) F-4(28) ===(29) D-4(42) ===(43) C-5(56) ===(57) A#4(70) ===(71) F-4(84) ===(85) D-4(98) ===(99)
 exp6_inst = intro bass (theme of isis)
-exp6 = C-5(12,A) ===(13) A#4(26) ===(27) F-4(40) ===(41) D-4(54) ===(55) C-5(68) ===(69) A#4(82) ===(83) F-4(96) ===(97) D-4(110) ===(111)
+exp6 = C-5(12,A) ===(13) A#4(26) ===(27) F-4(40) ===(41) D-4(54) ===(55) C-5(68) ===(69) A#4(82) ===(83) F-4(96) ===(97) D-4(110) ===(111,F=P80,...,...)
 exp7_inst = reed organ
 exp7 = G-7(0,8) ===(1) F-7(14) ===(15) C-7(28) ===(29) A-6(42) ===(43) G-7(56) ===(57) F-7(70) ===(71) C-7(84) ===(85) A-6(98) ===(99)
 exp8_inst = intro bass (theme of isis)
-exp8 = C-5(18,A) ===(19) A#4(32) ===(33) F-4(46) ===(47) D-4(60) ===(61) C-5(74) ===(75) A#4(88) ===(89) F-4(102) ===(103)
+exp8 = ...(0,F=P82,...,...) C-5(18,A) ===(19) A#4(32) ===(33) F-4(46) ===(47) D-4(60) ===(61) C-5(74) ===(75) A#4(88) ===(89) F-4(102) ===(103)
 exp9_inst = intro bass (theme of isis)
-exp9 = C-5(35,A) ===(36) A#4(49) ===(50) F-4(63) ===(64) D-4(77) ===(78) C-5(91) ===(92) A#4(105) ===(106)
+exp9 = ...(0,F=P7F,...,...) C-5(35,A) ===(36) A#4(49) ===(50) F-4(63) ===(64) D-4(77) ===(78) C-5(91) ===(92) A#4(105) ===(106)
 exp10_inst = snare square
 exp10 = G-1(0,A) ===(91)
 
 [pattern Theme of Isis (Opening):Pattern 01]
+sq1 = ...(111,F=B28,...,...)
+sq2 = ...(111,F=B28,...,...)
+tri = ...(111,F=B28,...,...)
+noise = ...(111,F=B28,...,...)
 dpcm_inst = dpcm instrument
 dpcm = C-1(0) ---(7)
 exp5_inst = intro bass (theme of isis)
@@ -146,7 +150,7 @@ dpcm = C-1(0) ---(7) C-1(14) ---(21)
 exp5_inst = intro bass (theme of isis)
 exp5 = C-5(0,A) ===(1) A#4(14) ===(15) F-4(28) ===(29) ---(41) C-4(42) ===(43) C-5(56,B) ===(57) A#4(70) ===(71) F-4(84,C) ===(85) ---(97) C-4(98) ===(99)
 exp6_inst = intro bass (theme of isis)
-exp6 = C-5(12,8) ===(13) A#4(26) ===(27) F-4(40) ===(41) C-4(54) ===(55) C-5(68,9) ===(69) A#4(82) ===(83) F-4(96,A) ===(97) C-4(110) ===(111)
+exp6 = C-5(12,8) ===(13) A#4(26) ===(27) F-4(40) ===(41) C-4(54) ===(55) C-5(68,9) ===(69) A#4(82) ===(83) F-4(96,A) ===(97) C-4(110) ===(111,F=P80,...,...)
 exp7_inst = reed organ
 exp7 = G-7(0,6) ===(1) F-7(14) ===(15) C-7(28) ===(29) G-6(42) ===(43) G-7(56,7) ===(57) F-7(70) ===(71) C-7(84,8) ===(85) G-6(98) ===(99)
 exp8_inst = intro bass (theme of isis)
@@ -158,7 +162,7 @@ exp10 = G#1(0,9) ===(91)
 
 [pattern Theme of Isis (Opening):Pattern 04]
 dpcm_inst = dpcm instrument
-dpcm = C-1(0) ---(7) C-1(14) ---(21)
+dpcm = C-1(0) ---(7) C-1(14) ---(21) ...(111,F=B28,...,...)
 exp5_inst = intro bass (theme of isis)
 exp5 = C-5(0,B) ===(1) A#4(14) ===(15) F-4(28) ===(29) ---(41) D-4(42) ===(43) C-5(56) ===(57) A#4(70) ===(71) F-4(84) ===(85) ---(97) D-4(98) ===(99)
 exp6_inst = intro bass (theme of isis)
@@ -194,9 +198,9 @@ exp6 = C-5(2,5) ===(3) G-4(16) ===(17) E-4(30) ===(31) C-4(44) ===(45) C-5(58) =
 exp7_inst = guitar lead (aqueduct)
 exp7 = F-5(0) ===(98)
 exp8_inst = guitar lead (aqueduct)
-exp8 = ---(4) D-5(19)
+exp8 = ...(0,F=P7F,...,...) ---(4) D-5(19)
 exp9_inst = guitar lead (aqueduct)
-exp9 = D-5(2,8,F=P81,...,...) ===(100)
+exp9 = ...(0,B) D-5(2,8,F=P81,...,...) ===(100)
 exp10_inst = brass
 exp10 = A-1(0) ===(30) A-1(56) ===(86)
 
@@ -204,7 +208,7 @@ exp10 = A-1(0) ===(30) A-1(56) ===(86)
 exp5_inst = intro bass (theme of isis)
 exp5 = E-5(0,7) ===(1) C-5(14) ===(15) G-4(28) ===(29) E-4(42) ===(43) E-5(56) ===(57) C-5(70) ===(71) G-4(84) ===(85) E-4(98) ===(99)
 exp6_inst = intro bass (theme of isis)
-exp6 = C-5(2) ===(3) G#4(16) ===(17) E-4(30) ===(31) C-4(44) ===(45) C-5(58) ===(59) G#4(72) ===(73) E-4(86) ===(87) C-4(100) ===(101)
+exp6 = C-5(2) ===(3) G#4(16) ===(17) E-4(30) ===(31) C-4(44) ===(45) C-5(58) ===(59) G#4(72) ===(73) E-4(86) ===(87) C-4(100) ===(101) ...(111,F=B28,...,...)
 exp7_inst = guitar lead (aqueduct)
 exp7 = C-5(0) ===(98)
 exp8_inst = reed organ lead (theme of isis)
@@ -216,7 +220,7 @@ exp10 = A#1(0) ===(30) A#1(56) ===(86)
 
 [pattern Theme of Isis (Opening):Pattern 08]
 exp5_inst = intro bass (theme of isis)
-exp5 = E-5(0) ===(1) C-5(14) ===(15) G#4(28) ===(29) E-4(42) ===(43) E-5(56) ===(57) C-5(70) ===(71) G#4(84) ===(85) E-4(98) ===(99)
+exp5 = E-5(0) ===(1) C-5(14) ===(15) G#4(28) ===(29) E-4(42) ===(43) E-5(56) ===(57) C-5(70) ===(71) G#4(84) ===(85) E-4(98) ===(99) ...(111,F=B28,...,...)
 exp7_inst = guitar lead (aqueduct)
 exp7 = A-5(0,B) ===(49) A#5(56) ===(105)
 exp8_inst = reed organ lead (theme of isis)
@@ -224,7 +228,7 @@ exp8 = ===(16) F-5(19,i=15)
 exp9_inst = guitar lead (aqueduct)
 exp9 = F-5(2) ===(100)
 exp10_inst = brass
-exp10 = A-1(0,B) ===(30) G#2(57) A-2(70,F=P80,...,...) ===(85)
+exp10 = A-1(0,B) ===(30) G#2(57) ...(58,F=P7F,...,...) ...(59,F=P7E,...,...) ...(60,F=P7D,...,...) ...(62,F=P7C,...,...) ...(64,F=P7B,...,...) ...(66,F=P7A,...,...) ...(68,F=P79,...,...) A-2(70,F=P80,...,...) ===(85)
 
 [pattern Theme of Isis (Opening):Pattern 09]
 exp7_inst = guitar lead (aqueduct)
@@ -234,7 +238,7 @@ exp8 = ===(5) C-5(19,i=15)
 exp9_inst = guitar lead (aqueduct)
 exp9 = C-5(2) ===(100)
 exp10_inst = brass
-exp10 = A#1(0) ===(30) A-2(57) A#2(70,F=P80,...,...) ===(85)
+exp10 = A#1(0) ===(30) A-2(57) ...(58,F=P7F,...,...) ...(59,F=P7E,...,...) ...(60,F=P7D,...,...) ...(62,F=P7C,...,...) ...(64,F=P7B,...,...) ...(66,F=P7A,...,...) ...(68,F=P79,...,...) A#2(70,F=P80,...,...) ===(85)
 
 [pattern Theme of Isis (Opening):Pattern 0A]
 exp7_inst = reed organ lead (theme of isis)
@@ -244,7 +248,7 @@ exp8 = ===(5) D-5(19,i=15)
 exp9_inst = guitar lead (aqueduct)
 exp9 = D-5(0,9)
 exp10_inst = brass
-exp10 = A-1(0,8) ===(30) G#2(57) A-2(70,F=P80,...,...) ===(85)
+exp10 = A-1(0,8) ===(30) G#2(57) ...(58,F=P7F,...,...) ...(59,F=P7E,...,...) ...(60,F=P7D,...,...) ...(62,F=P7C,...,...) ...(64,F=P7B,...,...) ...(66,F=P7A,...,...) ...(68,F=P79,...,...) A-2(70,F=P80,...,...) ===(85)
 
 [pattern Theme of Isis (Opening):Pattern 0B]
 exp7_inst = bell lead (aqueduct)
@@ -254,7 +258,7 @@ exp8 = ===(5) A-5(19,B,i=15) ===(68) A#5(75,i=15)
 exp9_inst = reed organ lead (theme of isis)
 exp9 = ===(84)
 exp10_inst = brass
-exp10 = A#1(0) ===(30) A-2(57) A#2(70,F=P80,...,...) ===(85)
+exp10 = A#1(0) ===(30) A-2(57) ...(58,F=P7F,...,...) ...(59,F=P7E,...,...) ...(60,F=P7D,...,...) ...(62,F=P7C,...,...) ...(64,F=P7B,...,...) ...(66,F=P7A,...,...) ...(68,F=P79,...,...) A#2(70,F=P80,...,...) ===(85) ...(111,F=B28,...,...)
 
 [pattern Theme of Isis (Opening):Pattern 0C]
 exp7_inst = bell lead (aqueduct)
@@ -266,7 +270,7 @@ exp9 = D#5(0)
 
 [pattern Theme of Isis (Opening):Pattern 0D]
 exp7_inst = bell lead (aqueduct)
-exp7 = C-5(0) ---(35) F#5(42,F=PA4,...,...) G-5(55,F=P80,...,...)
+exp7 = C-5(0) ---(35) F#5(42,F=PA4,...,...) ...(43,F=P98,...,...) ...(44,F=P8C,...,...) ...(45,F=P80,...,...) ...(47,F=P74,...,...) ...(49,F=P68,...,...) ...(51,F=P5C,...,...) ...(53,F=P50,...,...) G-5(55,F=P80,...,...)
 exp8_inst = reed organ lead (theme of isis)
 exp8 = ===(103)
 exp9_inst = reed organ lead (theme of isis)
@@ -291,9 +295,9 @@ exp9 = F-5(0) ===(35) D#5(42) ===(55) D-5(71) ===(83) A#4(98) ===(110)
 exp7_inst = bell lead (aqueduct)
 exp7 = D#5(0) ---(12) D-5(14) ---(26) C-5(42) ---(54) A#4(70) ---(82) G-4(84) ---(96) F-4(98) ---(110)
 exp8_inst = bell lead (aqueduct)
-exp8 = A#4(7) ===(19) C-5(21) F#5(63,F=PA3,...,...) G-5(76,F=P7F,...,...)
+exp8 = A#4(7) ===(19) C-5(21) F#5(63,F=PA3,...,...) ...(64,F=P97,...,...) ...(65,F=P8B,...,...) ...(66,F=P7F,...,...) ...(68,F=P73,...,...) ...(70,F=P67,...,...) ...(72,F=P5B,...,...) ...(74,F=P4F,...,...) G-5(76,F=P7F,...,...)
 exp9_inst = brass
-exp9 = C-5(0) ===(35) F#5(42,F=PA4,...,...) G-5(55,F=P80,...,...)
+exp9 = C-5(0) ===(35) F#5(42,F=PA4,...,...) ...(43,F=P98,...,...) ...(44,F=P8C,...,...) ...(45,F=P80,...,...) ...(47,F=P74,...,...) ...(49,F=P68,...,...) ...(51,F=P5C,...,...) ...(53,F=P50,...,...) G-5(55,F=P80,...,...)
 
 [pattern Theme of Isis (Opening):Pattern 11]
 exp7_inst = bell lead (aqueduct)
@@ -311,7 +315,7 @@ exp9 = D-5(0,9) ===(12) C-5(14) ===(26) A#4(28) ===(40) C-5(42) ===(54) A#4(56) 
 
 [pattern Theme of Isis (Opening):Pattern 13]
 exp7_inst = bell lead (aqueduct)
-exp7 = G#4(0,F=P92,...,...) A-4(13,F=P80,...,...) ---(91)
+exp7 = G#4(0,F=P92,...,...) ...(1,F=P8C,...,...) ...(2,F=P86,...,...) ...(3,F=P80,...,...) ...(5,F=P7A,...,...) ...(7,F=P74,...,...) ...(9,F=P6E,...,...) ...(11,F=P68,...,...) A-4(13,F=P80,...,...) ---(91)
 exp8_inst = bell lead (aqueduct)
 exp8 = ---(16) D#5(21) ---(33) D-5(35) ---(47) C-5(63) ---(75) A#4(91) ---(103) G-4(105)
 exp9_inst = brass
@@ -334,11 +338,11 @@ exp9 = ===(79)
 
 [pattern Theme of Isis (Opening):Pattern 16]
 exp7_inst = bell lead (aqueduct)
-exp7 = A-5(0,F=PB0,...,...) A#5(14,F=P80,...,...) ---(87)
+exp7 = A-5(0,F=PB0,...,...) ...(1,F=PA0,...,...) ...(2,F=P90,...,...) ...(4,F=P80,...,...) ...(6,F=P70,...,...) ...(8,F=P60,...,...) ...(10,F=P50,...,...) ...(12,F=P40,...,...) A#5(14,F=P80,...,...) ---(87)
 exp8_inst = bell lead (aqueduct)
-exp8 = G#4(21,F=P91,...,...) A-4(34,F=P7F,...,...)
+exp8 = G#4(21,F=P91,...,...) ...(22,F=P8B,...,...) ...(23,F=P85,...,...) ...(24,F=P7F,...,...) ...(26,F=P79,...,...) ...(28,F=P73,...,...) ...(30,F=P6D,...,...) ...(32,F=P67,...,...) A-4(34,F=P7F,...,...)
 exp9_inst = brass
-exp9 = G#4(0,8) A-4(13,F=P80,...,...) ===(91)
+exp9 = G#4(0,8) ...(1,F=P7C,...,...) ...(2,F=P78,...,...) ...(3,F=P74,...,...) ...(5,F=P70,...,...) ...(7,F=P6C,...,...) ...(9,F=P68,...,...) ...(11,F=P64,...,...) A-4(13,F=P80,...,...) ===(91)
 
 [pattern Theme of Isis (Opening):Pattern 17]
 exp7_inst = bell lead (aqueduct)
@@ -358,11 +362,11 @@ exp9 = C-5(0) ===(35) G-5(42) ===(54) F-5(70) ===(82) C-5(84) ===(107)
 
 [pattern Theme of Isis (Opening):Pattern 19]
 exp7_inst = bell lead (aqueduct)
-exp7 = D#4(0) ---(35) B-4(42,F=PA4,...,...) C-5(55,F=P80,...,...)
+exp7 = D#4(0) ---(35) B-4(42,F=PA4,...,...) ...(43,F=P9B,...,...) ...(44,F=P92,...,...) ...(45,F=P89,...,...) ...(47,F=P80,...,...) ...(49,F=P77,...,...) ...(51,F=P6E,...,...) ...(53,F=P65,...,...) C-5(55,F=P80,...,...)
 exp8_inst = bell lead (aqueduct)
-exp8 = ---(16) A-5(21,F=PAF,...,...) A#5(35,F=P7F,...,...) ---(108)
+exp8 = ---(16) A-5(21,F=PAF,...,...) ...(22,F=P9F,...,...) ...(23,F=P8F,...,...) ...(25,F=P7F,...,...) ...(27,F=P6F,...,...) ...(29,F=P5F,...,...) ...(31,F=P4F,...,...) ...(33,F=P3F,...,...) A#5(35,F=P7F,...,...) ---(108)
 exp9_inst = brass
-exp9 = A-5(0,F=PB0,...,...) A#5(14,F=P80,...,...) ===(87)
+exp9 = A-5(0,F=PB0,...,...) ...(1,F=PA0,...,...) ...(2,F=P90,...,...) ...(4,F=P80,...,...) ...(6,F=P70,...,...) ...(8,F=P60,...,...) ...(10,F=P50,...,...) ...(12,F=P40,...,...) A#5(14,F=P80,...,...) ===(87)
 
 [pattern Theme of Isis (Opening):Pattern 1A]
 exp7 = ---(77)
@@ -383,20 +387,20 @@ exp9 = D-5(0) ===(35) A#4(42) ===(54) F-4(56) ===(68) D#4(70) ===(93) D-4(98) ==
 exp7_inst = bell lead (aqueduct)
 exp7 = D-5(0) ---(46) E-5(56) ---(102)
 exp8_inst = bell lead (aqueduct)
-exp8 = ---(2) F-4(7) ---(19) D#4(21) ---(56) B-4(63,F=PA4,...,...) C-5(76,F=P80,...,...)
+exp8 = ---(2) F-4(7) ---(19) D#4(21) ---(56) B-4(63,F=PA4,...,...) ...(64,F=P9B,...,...) ...(65,F=P92,...,...) ...(66,F=P89,...,...) ...(68,F=P80,...,...) ...(70,F=P77,...,...) ...(72,F=P6E,...,...) ...(74,F=P65,...,...) C-5(76,F=P80,...,...)
 exp9_inst = brass
-exp9 = C-4(0) ===(35) G-4(42,F=PA4,...,...) G#4(55,F=P80,...,...)
+exp9 = C-4(0) ===(35) G-4(42,F=PA4,...,...) ...(43,F=P9B,...,...) ...(44,F=P92,...,...) ...(45,F=P89,...,...) ...(47,F=P80,...,...) ...(49,F=P77,...,...) ...(51,F=P6E,...,...) ...(53,F=P65,...,...) G#4(55,F=P80,...,...)
 
 [pattern Theme of Isis (Opening):Pattern 1D]
 exp7_inst = bell lead (aqueduct)
-exp7 = F#5(0,F=PA1,...,...) G-5(13,F=P80,...,...) ---(91)
+exp7 = F#5(0,F=PA1,...,...) ...(1,F=P96,...,...) ...(2,F=P8B,...,...) ...(3,F=P80,...,...) ...(5,F=P75,...,...) ...(7,F=P6A,...,...) ...(9,F=P5F,...,...) ...(11,F=P54,...,...) G-5(13,F=P80,...,...) ---(91)
 exp8 = ---(99)
 exp9_inst = reed organ lead (theme of isis)
 exp9 = ===(77)
 
 [pattern Theme of Isis (Opening):Pattern 1E]
 exp7_inst = bell lead (aqueduct)
-exp7 = F-5(0) ---(91)
+exp7 = F-5(0) ...(56,F=443,...,...) ---(91)
 exp8_inst = bell lead (aqueduct)
 exp8 = C-5(21,C)
 exp9_inst = brass
@@ -404,7 +408,7 @@ exp9 = G-4(0) ===(91)
 
 [pattern Theme of Isis (Opening):Pattern 1F]
 exp7_inst = bell lead (aqueduct)
-exp7 = E-5(0,F=400,...,...) ---(91)
+exp7 = E-5(0,F=400,...,...) ...(56,F=443,...,...) ---(91)
 exp8_inst = bell lead (aqueduct)
 exp8 = ---(0) D-5(21) ---(67) E-5(77)
 exp9_inst = brass
@@ -414,25 +418,25 @@ exp9 = A-4(0) ===(46) C-5(56) ===(102)
 exp7_inst = bell lead (aqueduct)
 exp7 = A-5(0,F=400,...,...) ---(35) B-5(42) ---(77) C-6(84) ---(107)
 exp8_inst = bell lead (aqueduct)
-exp8 = ---(11) F#5(21,F=PA0,...,...) G-5(34,F=P7F,...,...)
+exp8 = ---(11) F#5(21,F=PA0,...,...) ...(22,F=P95,...,...) ...(23,F=P8A,...,...) ...(24,F=P7F,...,...) ...(26,F=P74,...,...) ...(28,F=P69,...,...) ...(30,F=P5E,...,...) ...(32,F=P53,...,...) G-5(34,F=P7F,...,...)
 exp9_inst = brass
-exp9 = B-4(0,F=PA1,...,...) C-5(13,F=P80,...,...) ===(91)
+exp9 = B-4(0,F=PA1,...,...) ...(1,F=P96,...,...) ...(2,F=P8B,...,...) ...(3,F=P80,...,...) ...(5,F=P75,...,...) ...(7,F=P6A,...,...) ...(9,F=P5F,...,...) ...(11,F=P54,...,...) C-5(13,F=P80,...,...) ===(91)
 
 [pattern Theme of Isis (Opening):Pattern 21]
 exp7_inst = bell lead (aqueduct)
-exp7 = E-6(0) ---(91)
+exp7 = E-6(0) ...(56,F=443,...,...) ---(91)
 exp8_inst = bell lead (aqueduct)
-exp8 = ---(0) F-5(21)
+exp8 = ---(0) F-5(21) ...(77,F=443,...,...)
 exp9_inst = brass
-exp9 = A#4(0) ===(91)
+exp9 = A#4(0) ...(56,F=443,...,...) ===(91)
 
 [pattern Theme of Isis (Opening):Pattern 22]
 exp7_inst = bell lead (aqueduct)
-exp7 = D-6(0,F=400,...,...) ---(91)
+exp7 = D-6(0,F=400,...,...) ...(56,F=443,...,...) ---(91)
 exp8_inst = bell lead (aqueduct)
-exp8 = ---(0) E-5(21,F=400,...,...)
+exp8 = ---(0) E-5(21,F=400,...,...) ...(77,F=443,...,...)
 exp9_inst = brass
-exp9 = A-4(0,F=400,...,...) ===(91)
+exp9 = A-4(0,F=400,...,...) ...(56,F=443,...,...) ===(91)
 
 [pattern Theme of Isis (Opening):Pattern 23]
 exp7_inst = bell lead (aqueduct)
@@ -444,22 +448,22 @@ exp9 = E-5(0,F=400,...,...) ===(35) G-5(42) ===(77) A-5(84) ===(107)
 
 [pattern Theme of Isis (Opening):Pattern 24]
 exp7_inst = bell lead (aqueduct)
-exp7 = ---(63) A-5(84,F=400,...,...) ---(96) B-5(98) ---(110)
+exp7 = ...(28,F=443,...,...) ---(63) A-5(84,F=400,...,...) ---(96) B-5(98) ---(110)
 exp8_inst = bell lead (aqueduct)
-exp8 = ---(16) E-6(21)
+exp8 = ---(16) E-6(21) ...(77,F=443,...,...)
 exp9_inst = brass
-exp9 = G#5(0) ===(91)
+exp9 = G#5(0) ...(56,F=443,...,...) ===(91)
 
 [pattern Theme of Isis (Opening):Pattern 25]
 exp7_inst = bell lead (aqueduct)
 exp7 = C-6(0) ---(12) C-6(14) ---(26) A#5(42) ---(54) G#5(84)
 exp8_inst = bell lead (aqueduct)
-exp8 = ---(0) D-6(21,F=400,...,...)
+exp8 = ---(0) D-6(21,F=400,...,...) ...(77,F=443,...,...)
 exp9_inst = brass
-exp9 = G#5(0,F=400,...,...) ===(91)
+exp9 = G#5(0,F=400,...,...) ...(56,F=443,...,...) ===(91)
 
 [pattern Theme of Isis (Opening):Pattern 26]
-exp7 = ---(86)
+exp7 = ...(28,F=443,...,...) ---(86)
 exp8_inst = bell lead (aqueduct)
 exp8 = ---(0) C-6(21,B,F=400,...,...) ---(56) B-5(63) ---(98) A-5(105)
 exp9_inst = brass
@@ -469,21 +473,21 @@ exp9 = G-5(0,9,F=400,...,...) ===(35) E-5(42) ===(77) C-5(84)
 exp7_inst = bell lead (aqueduct)
 exp7 = C-6(0,B,F=400,...,...) ---(35) B-5(42) ---(77) A-5(84)
 exp8_inst = bell lead (aqueduct)
-exp8 = ---(84) A-5(105,F=400,...,...)
+exp8 = ...(49,F=443,...,...) ---(84) A-5(105,F=400,...,...)
 exp9_inst = reed organ lead (theme of isis)
-exp9 = ===(63) C-5(84,F=400,...,...,i=13) ===(96) D-5(98,i=13) ===(110)
+exp9 = ...(28,F=443,...,...) ===(63) C-5(84,F=400,...,...,i=13) ===(96) D-5(98,i=13) ===(110)
 
 [pattern Theme of Isis (Opening):Pattern 28]
-exp7 = ---(86)
+exp7 = ...(28,F=443,...,...) ---(86) ...(111,F=B28,...,...)
 exp8_inst = bell lead (aqueduct)
 exp8 = ---(5) B-5(7) ---(19) C-6(21) ---(33) C-6(35) ---(47) A#5(63) ---(75) G#5(105)
 exp9_inst = brass
 exp9 = E-5(0) ===(12) E-5(14) ===(26) D-5(42) ===(54) C-5(84)
 
 [pattern Theme of Isis (Opening):Pattern 29]
-exp8 = ---(107)
+exp8 = ...(49,F=443,...,...) ---(107)
 exp9_inst = reed organ lead (theme of isis)
-exp9 = ===(86)
+exp9 = ...(28,F=443,...,...) ===(86)
 
 [pattern Theme of Isis (Opening):Pattern 2A]
 exp8_inst = bell lead (aqueduct)
@@ -493,16 +497,16 @@ exp9 = G-5(0,8,F=400,...,...) ===(28) E-5(42) ===(70) C-5(84)
 
 [pattern Theme of Isis (Opening):Pattern 2B]
 exp8_inst = bell lead (aqueduct)
-exp8 = ---(84) A-5(105,F=400,...,...)
+exp8 = ...(49,F=443,...,...) ---(84) A-5(105,F=400,...,...)
 exp9_inst = reed organ lead (theme of isis)
-exp9 = ===(86)
+exp9 = ...(28,F=443,...,...) ===(86) ...(111,F=B28,...,...)
 
 [pattern Theme of Isis (Opening):Pattern 2C]
 exp8_inst = bell lead (aqueduct)
 exp8 = ---(5) B-5(7) ---(19) C-6(21) ---(33) C-6(35) ---(47) A#5(63) ---(75) G#5(105)
 
 [pattern Theme of Isis (Opening):Pattern 2D]
-exp8 = ---(107)
+exp8 = ...(49,F=443,...,...) ---(107) ...(111,F=B28,...,...)
 
 [order Theme of Isis (Opening)]
 Theme of Isis (Opening):Pattern 00:Theme of Isis (Opening):Pattern 00:Theme of Isis (Opening):Pattern 00:Theme of Isis (Opening):Pattern 00:Theme of Isis (Opening):Pattern 00:Theme of Isis (Opening):Pattern 00:Theme of Isis (Opening):Pattern 00:Theme of Isis (Opening):Pattern 00:Theme of Isis (Opening):Pattern 00:Theme of Isis (Opening):Pattern 00:Theme of Isis (Opening):Pattern 00 * 1
@@ -568,7 +572,7 @@ dpcm = C-1(0) ---(6) C-1(39) ---(45) C-1(65) ---(71)
 exp5_inst = 
 exp5 = F-4(0,A) ---(20) E-4(26) ---(34) A#4(52) ---(62) A-4(65) ---(70) F-5(92)
 exp6_inst = 
-exp6 = F-4(15,7) ---(35) E-4(41) ---(49) A#4(67) ---(77) A-4(80) ---(85)
+exp6 = ...(0,F=P7F,...,...) F-4(15,7) ---(35) E-4(41) ---(49) A#4(67) ---(77) A-4(80) ---(85)
 exp7_inst = 
 exp7 = A#3(0,8,F=P7F,...,...) ---(20) A-3(26) ---(34) F-4(52) ---(62) E-4(65) ---(70) A#4(92)
 exp8_inst = 
@@ -581,6 +585,7 @@ exp10 = G-2(0,B) ---(8) C-3(13) ---(21) D-3(26) ---(34) G-3(39) ---(47) F-3(52) 
 [pattern Aqueduct (Land 2 Map) [Aki Hata]:Pattern 01]
 sq1_inst = 
 sq1 = ---(0) C-3(13) ---(19) C-3(26) ---(32) E-3(52,i=06) ---(58) E-3(59,i=06) ---(65) C#7(78,i=01) ---(90) A#7(91,i=04) ---(97)
+sq2 = ...(103,F=B00,...,...)
 tri_inst = lo-tom triangle
 tri = G-4(78)
 noise_inst = hi-tom noise
@@ -622,6 +627,7 @@ exp10 = ---(1) A#2(13) ---(27) F#2(39) ---(43) F-2(46) ---(50) F-2(52) ---(60) F
 [pattern Aqueduct (Land 2 Map) [Aki Hata]:Pattern 03]
 sq1_inst = 
 sq1 = C-3(26) ---(32) A#7(59,i=04) ---(65) E-3(78,i=06) ---(84)
+tri = ...(103,F=B00,...,...)
 noise_inst = snare noise
 noise = 2-#(26) ---(32) B-#(59,i=03) ---(65) 2-#(78,i=05) ---(84)
 dpcm_inst = dpcm instrument
@@ -757,9 +763,10 @@ exp10 = G-2(0) ---(4) G-2(39) ---(43) D-2(46) ---(50) G-2(52) ---(60) G-2(65) --
 
 [pattern Aqueduct (Land 2 Map) [Aki Hata]:Pattern 0A]
 sq1_inst = 
-sq1 = A#7(13,i=04) ---(19) C#7(20,i=01) ---(38) E-3(39,i=06) ---(45) C-3(65) ---(71) C-3(78) ---(84) C-3(85) E-3(91,i=06) ---(97)
+sq1 = A#7(13,i=04) ---(19) C#7(20,i=01) ---(38) E-3(39,i=06) ---(45) C-3(65) ---(71) C-3(78) ---(84) C-3(85) E-3(91,i=06) ---(97) ...(103,F=B00,...,...)
 noise_inst = snare noise
-noise = B-#(13,i=03) ---(19) D-#(20,i=00) ---(38) 2-#(39,i=05) ---(45) 2-#(65) ---(71) 2-#(78) ---(84) 2-#(85) 2-#(91,i=05) ---(97)
+noise = B-#(13,i=03) ---(19) D-#(20,i=00) ---(38) 2-#(39,i=05) ---(45) 2-#(65) ---(71) 2-#(78) ---(84) 2-#(85) 2-#(91,i=05) ---(97) ...(103,F=B00,...,...)
+dpcm = ...(103,F=B00,...,...)
 exp5_inst = 
 exp5 = ---(4) G-5(13) ---(16) A-4(26) ---(29) A-5(39) ---(49) G-5(52) ---(55) A-4(65) ---(68) A-5(78) ---(81) G-5(91) ---(94)
 exp6_inst = 
@@ -838,7 +845,7 @@ exp7 = ===(7) ---(11) D-5(13,i=11) ===(33) ---(37) A-4(40,i=11)
 exp8_inst = reed organ lead (theme of isis)
 exp8 = ===(36) ---(47) A-4(52,8,i=0D) ===(62) ---(64) G-4(65,i=0D) ===(75) ---(77) E-4(78,i=0D) ===(88) ---(90) F-4(91,i=0D)
 exp9_inst = 
-exp9 = C-5(0,4) ---(3) C-5(13) ---(16) C-5(26) ---(29) D-5(39,A) ---(42) D-5(52,4) ---(55) A-5(65,A,i=0D) ===(95)
+exp9 = C-5(0,4) ---(3) C-5(13) ---(16) C-5(26) ---(29) D-5(39,A) ---(42) D-5(52,4) ---(55) A-5(65,A,i=0D) ===(95) ...(103,F=B00,...,...)
 exp10_inst = 
 exp10 = ---(26) D-3(39) ---(44) D#3(46) ---(51) D-3(52) ---(62) A#2(65) ---(75) G-2(78) ---(88) D-2(91)
 
@@ -871,9 +878,9 @@ exp6_inst =
 exp6 = ---(25) C#3(28,6) ---(33) C#3(34,7,F=QF1,...,...) G-3(40,8) ---(51) A-3(54) ---(57) A#3(67) ---(70) C-4(80) ---(83) D-4(93) ---(96)
 exp7_inst = 
 exp7 = ===(8) ---(11) C#2(13,5) ---(18) C#2(19,6,F=QF1,...,...) G-2(25,7) ---(36) A-2(39) ---(42) A#2(52) ---(55) C-3(65) ---(68) D-3(78) ---(81) G-3(91) ---(102)
-exp8 = ---(71)
+exp8 = ---(71) ...(103,F=B00,...,...)
 exp10_inst = 
-exp10 = C-3(39) ---(42) D-3(46) ---(49) G-2(59) ---(62) A-2(65) ---(68) D-2(85) ---(88) E-2(91) ---(94) F-2(98) ---(101)
+exp10 = C-3(39) ---(42) D-3(46) ---(49) G-2(59) ---(62) A-2(65) ---(68) D-2(85) ---(88) E-2(91) ---(94) F-2(98) ---(101) ...(103,F=B00,...,...)
 
 [pattern Aqueduct (Land 2 Map) [Aki Hata]:Pattern 13]
 exp5_inst = 
@@ -893,11 +900,11 @@ exp7 = ===(40) ---(47) G-3(52) ---(56) C-4(65) ---(69) D-4(78) ---(82) G-4(91) -
 
 [pattern Aqueduct (Land 2 Map) [Aki Hata]:Pattern 15]
 exp5_inst = 
-exp5 = G-5(0,5) ---(4) G-5(13) ---(17) G-5(26) ---(30) A-5(39,B) ---(43) A-5(52,5) ---(56) D-6(65,A,i=0D) ---(101)
+exp5 = G-5(0,5) ---(4) G-5(13) ---(17) G-5(26) ---(30) A-5(39,B) ---(43) A-5(52,5) ---(56) D-6(65,A,i=0D) ---(101) ...(103,F=B00,...,...)
 exp6_inst = 
-exp6 = G-5(2) ---(6) G-5(15,2) ---(19) G-5(28) ---(32) G-5(41) ---(45) A-5(54,8) ---(58) A-5(65,2) ---(69) D-6(78,7,i=0D)
+exp6 = G-5(2) ---(6) G-5(15,2) ---(19) G-5(28) ---(32) G-5(41) ---(45) A-5(54,8) ---(58) A-5(65,2) ---(69) D-6(78,7,i=0D) ...(103,F=B00,...,...)
 exp7_inst = 
-exp7 = G-4(0,1) ---(4) G-4(13) ---(17) G-4(26) ---(30) A-4(39,7) ---(43) A-4(52,1) ---(56) D-5(65,6,i=0D) ---(95)
+exp7 = G-4(0,1) ---(4) G-4(13) ---(17) G-4(26) ---(30) A-4(39,7) ---(43) A-4(52,1) ---(56) D-5(65,6,i=0D) ---(95) ...(103,F=B00,...,...)
 
 [order Aqueduct (Land 2 Map) [Aki Hata]]
 Aqueduct (Land 2 Map) [Aki Hata]:Pattern 00:Aqueduct (Land 2 Map) [Aki Hata]:Pattern 00:Aqueduct (Land 2 Map) [Aki Hata]:Pattern 00:Aqueduct (Land 2 Map) [Aki Hata]:Pattern 00:Aqueduct (Land 2 Map) [Aki Hata]:Pattern 00:Aqueduct (Land 2 Map) [Aki Hata]:Pattern 00:Aqueduct (Land 2 Map) [Aki Hata]:Pattern 00:Aqueduct (Land 2 Map) [Aki Hata]:Pattern 00:Aqueduct (Land 2 Map) [Aki Hata]:Pattern 00:Aqueduct (Land 2 Map) [Aki Hata]:Pattern 00:Aqueduct (Land 2 Map) [Aki Hata]:Pattern 00 * 1
