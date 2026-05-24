@@ -462,16 +462,26 @@ def _parse_note_seq(text, default_vol=None):
 
         name, rest = t.split("(", 1)
         rest = rest.rstrip(")")
-        # 先处理 F= 效果部分
-        fx_str = ""
-        if ",F=" in rest:
-            fi = rest.index(",F=")
-            fx_str = rest[fi+3:]  # 逗号分隔的效果值
-            rest = rest[:fi]
-        elif rest.startswith("F="):
-            fi = rest.index("F=")
-            fx_str = rest[fi+2:]
-            rest = rest[:fi].rstrip(",")
+        # 提取 F= 和 i= 后缀
+        fx_str = ""; inst_str = ""
+        for suffix in [",F=", "F=", ",i=", "i="]:
+            if suffix in rest:
+                si = rest.index(suffix)
+                val = rest[si + len(suffix):]
+                # 找到下一个逗号或 )  或后缀结束
+                end = len(val)
+                for sep in [",F=", ",i="]:
+                    if sep in val: end = min(end, val.index(sep))
+                val = val[:end]
+                if suffix in (",F=", "F="):
+                    fx_str = val
+                else:
+                    inst_str = val
+                rest = rest[:si] + rest[si+len(suffix)+len(val):]
+                # 清理逗号
+                rest = rest.rstrip(",")
+
+        if rest.endswith(","): rest = rest[:-1]
 
         parts = rest.split(",") if rest else []
         row = int(parts[0]) if parts else 0
@@ -487,9 +497,9 @@ def _parse_note_seq(text, default_vol=None):
         cursor = row
 
         v = f"{note_vol:X}" if note_vol is not None else "."
-        # 构建效果部分
+        inst = int(inst_str, 16) if inst_str else 0
         fx_tokens = fx_str.split(",") if fx_str else ["..."]
-        cell = f"{name} 0 {v} {' '.join(fx_tokens)}"
+        cell = f"{name} {inst:02X} {v} {' '.join(fx_tokens)}"
         result.append((row, cell))
 
     return result
@@ -806,7 +816,7 @@ def load_ftc(filepath):
                     else:
                         for row, cell in _parse_note_seq(data):
                             parts = cell.split()
-                            if len(parts) >= 2:
+                            if len(parts) >= 2 and parts[1] == "00":
                                 parts[1] = f"{def_inst:02X}"
                                 cell = " ".join(parts)
                             ch._events[row] = cell
@@ -1262,7 +1272,6 @@ if __name__ == "__main__":
                             speed_eff = fx_list[0]
                         base = f"{note}({r}"
                         if vol is not None: base += f",{vol:X}"
-                        # 非默认效果加 F=suffix
                         non_def = [f for f in fx_list if f != "..."]
                         if non_def:
                             base += f",F={','.join(fx_list)}"
@@ -1278,18 +1287,23 @@ if __name__ == "__main__":
                 for ch_name in CH_NAMES:
                     events = ch_events[ch_name]
                     if not events: continue
+                    # 计算主要乐器
                     inst_counts = {}
                     for _, inst, _ in events:
                         if inst is not None: inst_counts[inst] = inst_counts.get(inst, 0) + 1
-                    if inst_counts:
-                        primary_inst = max(inst_counts, key=inst_counts.get)
-                        def_inst = CH_DEF_INSTS.get(ch_name, 0)
-                        if primary_inst != def_inst and primary_inst < len(inst_names):
-                            ftc_list.append(f"{ch_name}_inst = {inst_names[primary_inst].lower()}")
+                    primary_inst = max(inst_counts, key=inst_counts.get) if inst_counts else None
+                    def_inst = CH_DEF_INSTS.get(ch_name, 0)
+                    if primary_inst is not None and primary_inst != def_inst and primary_inst < len(inst_names):
+                        ftc_list.append(f"{ch_name}_inst = {inst_names[primary_inst].lower()}")
+                    # 生成音符，不同乐器加 i= 覆写
                     note_strs = []
                     prev_row = -1
                     for row, inst, note_str in events:
                         if prev_row >= 0 and row - prev_row > 4: note_strs.append(".")
+                        if primary_inst is not None and inst is not None and inst != primary_inst:
+                            # 在 ) 前插入 ,i=XX
+                            if note_str.endswith(")"):
+                                note_str = note_str[:-1] + f",i={inst:02X})"
                         note_strs.append(note_str)
                         prev_row = row
                     ftc_list.append(f"{ch_name} = {' '.join(note_strs)}")
