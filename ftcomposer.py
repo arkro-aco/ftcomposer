@@ -1268,13 +1268,14 @@ if __name__ == "__main__":
                 for ch_name in CH_NAMES:
                     events = ch_events[ch_name]
                     if not events: continue
-                    first_inst = None
+                    inst_counts = {}
                     for _, inst, _ in events:
-                        if inst is not None: first_inst = inst; break
-                    if first_inst is not None:
+                        if inst is not None: inst_counts[inst] = inst_counts.get(inst, 0) + 1
+                    if inst_counts:
+                        primary_inst = max(inst_counts, key=inst_counts.get)
                         def_inst = CH_DEF_INSTS.get(ch_name, 0)
-                        if first_inst != def_inst and first_inst < len(inst_names):
-                            ftc_list.append(f"{ch_name}_inst = {inst_names[first_inst].lower()}")
+                        if primary_inst != def_inst and primary_inst < len(inst_names):
+                            ftc_list.append(f"{ch_name}_inst = {inst_names[primary_inst].lower()}")
                     note_strs = []
                     prev_row = -1
                     for row, inst, note_str in events:
