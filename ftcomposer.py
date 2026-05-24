@@ -292,11 +292,11 @@ class FtSong:
         self._insts.append(text)
 
     # ---------- Pattern ----------
-    def add_pattern(self, name=None, speed_effect=None):
+    def add_pattern(self, name=None, speed_effect=None, rows=None):
         """创建一个新 Pattern"""
         idx = len(self._patterns)
         name = name or f"Pattern {idx:02X}"
-        p = Pattern(name, self.rows, speed_effect, self.num_channels, self.fx_per_channel)
+        p = Pattern(name, rows or self.rows, speed_effect, self.num_channels, self.fx_per_channel)
         self._patterns.append(p)
         return p
 
@@ -792,7 +792,7 @@ def load_ftc(filepath):
                             channel_insts[k[:-5]] = v
 
                 pat_name = pname[8:].strip() if pname.startswith("pattern ") else pname
-                p = s.add_pattern(pat_name, speed_effect=speed_eff)
+                p = s.add_pattern(pat_name, speed_effect=speed_eff, rows=tr)
                 pat_idx = len(track_patterns)
                 pat_name_to_idx[pat_name] = pat_idx
                 track_patterns.append(p)
