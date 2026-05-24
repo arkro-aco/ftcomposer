@@ -718,8 +718,10 @@ def load_ftc(filepath):
                 if ":" in sname:
                     clean_name = "pattern " + sname.split(":", 1)[1].strip()
                 track_groups[cur_track]["patterns"][clean_name] = sec.get(sname, [])
-            elif sname == "order" and cur_track:
-                track_groups[cur_track]["order_lines"] = sec.get(sname, [])
+            elif sname.startswith("order") and cur_track:
+                # 匹配 [order TrackName] 或 [order]
+                if sname == "order" or sname == f"order {cur_track}":
+                    track_groups[cur_track]["order_lines"] = sec.get(sname, [])
 
         # 为每个 track 独立处理 patterns 和 order
         all_track_orders = []
@@ -778,10 +780,14 @@ def load_ftc(filepath):
             # 处理这个 track 的 order: 用 order_repeat 展开
             s._order = []  # 清空
             s._patterns = list(track_patterns)  # 复制，避免别名
+            # 去掉 ORDER 引用中的 track 前缀以匹配 pattern 名
+            track_prefix = f"{tname}:"
             entries = []
             for line in tg["order_lines"]:
                 line = line.strip()
                 if not line: continue
+                # 去掉 track 前缀
+                line = line.replace(track_prefix, "")
                 if "*" in line:
                     np, count = line.rsplit("*", 1)
                     entries.append((np.strip(), int(count.strip())))
@@ -1245,8 +1251,9 @@ if __name__ == "__main__":
                     ftc_list.append(f"{ch_name} = {' '.join(note_strs)}")
                 ftc_list.append("")
 
-            # ORDER
-            ftc_list.append("[order]")
+            # ORDER (多曲加前缀防冲突)
+            order_tag = f"order {track_name}" if len(all_tracks) > 1 else "order"
+            ftc_list.append(f"[{order_tag}]")
             prev_ref = None; repeat_count = 0
             for i, entry in enumerate(t_order_entries):
                 if i < len(track_orders) and track_orders[i]:
