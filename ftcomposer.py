@@ -87,14 +87,27 @@ PRESETS = {
 # 辅助函数
 # ============================================================
 
-def _token(cell):
-    """格式化一个声道单元格，None 表示静默"""
-    return cell if cell is not None else "... .. . ..."
+def _token(cell, fx_count=1):
+    """格式化一个声道单元格，None 表示静默。fx_count=效果列数"""
+    if cell is not None:
+        # 补齐效果列到 fx_count
+        tokens = cell.split()
+        while len(tokens) < 3 + fx_count:
+            tokens.append("...")
+        return " ".join(tokens)
+    # 静默：3 基本字段 + N 个 ...
+    return "... .. . " + " ".join(["..."] * fx_count)
 
 
-def _note_row(channels, num_ch=5):
+def _note_row(channels, num_ch=5, fx_per_ch=None):
     """生成一行 ROW 数据，channels 是每声道 cell 列表"""
-    parts = [_token(channels[i]) if i < len(channels) else _token(None) for i in range(num_ch)]
+    if fx_per_ch is None:
+        fx_per_ch = [1] * num_ch
+    parts = []
+    for i in range(num_ch):
+        cell = channels[i] if i < len(channels) else None
+        fx = fx_per_ch[i] if i < len(fx_per_ch) else 1
+        parts.append(_token(cell, fx))
     return f" : {' : '.join(parts)}"
 
 
@@ -175,11 +188,12 @@ class Channel:
 
 class Pattern:
     """一个 Pattern = N 个声道 × M 行"""
-    def __init__(self, name, rows, speed_effect=None, num_channels=5):
+    def __init__(self, name, rows, speed_effect=None, num_channels=5, fx_per_ch=None):
         self.name = name
         self.rows = rows
         self.speed_effect = speed_effect
         self.num_channels = num_channels
+        self.fx_per_ch = fx_per_ch or [1] * num_channels
         self.sq1 = Channel()
         self.sq2 = Channel()
         self.tri = Channel()
@@ -220,7 +234,7 @@ class Pattern:
                 else:
                     sq1_cell = f"... .. . {self.speed_effect}"
             cells = [sq1_cell] + [c[r] for c in all_ch[1:]]
-            lines.append(_note_row(cells, self.num_channels))
+            lines.append(_note_row(cells, self.num_channels, self.fx_per_ch))
         return lines
 
 
@@ -236,6 +250,7 @@ class FtSong:
         self.tempo = tempo
         self.num_channels = num_channels
         self.columns_values = " ".join(["1"] * num_channels)
+        self.fx_per_channel = [1] * num_channels
         self.copyright_str = ""
         self.expansion_str = "0"
         self._macros = []
@@ -281,7 +296,7 @@ class FtSong:
         """创建一个新 Pattern"""
         idx = len(self._patterns)
         name = name or f"Pattern {idx:02X}"
-        p = Pattern(name, self.rows, speed_effect, self.num_channels)
+        p = Pattern(name, self.rows, speed_effect, self.num_channels, self.fx_per_channel)
         self._patterns.append(p)
         return p
 
@@ -576,6 +591,7 @@ def load_ftc(filepath):
 
     s = FtSong(title, author, rows, speed, tempo, num_channels=max_ch)
     s.columns_values = columns_values
+    s.fx_per_channel = [int(x) for x in columns_values.split()]
     s.project_title = project_title
     s.copyright_str = copyright_str
     s.expansion_str = expansion_str
