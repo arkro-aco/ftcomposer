@@ -454,13 +454,39 @@ def _parse_note_seq(text, default_vol=None):
                 beat_step = 4
             cursor += beat_step
             continue
+        if t.startswith("...("):
+            # 静默行带音量/效果: ...(ROW) ...(ROW,VOL) ...(ROW,F=XX)
+            name, rest = t.split("(", 1)
+            rest = rest.rstrip(")")
+            parts = rest.split(",")
+            row = int(parts[0])
+            vol_char = "."; fx_str = ""
+            for p in parts[1:]:
+                if p.startswith("F="): fx_str = p[2:]
+                elif len(p) == 1 and p in "0123456789ABCDEFabcdef": vol_char = p
+            fx_tokens = fx_str.split(",") if fx_str else ["..."]
+            cell = f"... .. {vol_char} {' '.join(fx_tokens)}"
+            if beat_step is None and result:
+                beat_step = row - result[-1][0]
+            result.append((row, cell))
+            continue
         if t.startswith("---") or t.startswith("==="):
             if "(" in t:
                 name, rest = t.split("(", 1)
-                row = int(rest.rstrip(")"))
+                rest = rest.rstrip(")")
+                parts = rest.split(",")
+                row = int(parts[0])
+                vol_str = "."; fx_str = ""
+                for p in parts[1:]:
+                    if p.startswith("F="): fx_str = p[2:]
+                    elif len(p) == 1 and p in "0123456789ABCDEFabcdef": vol_str = p
+                fx_tokens = fx_str.split(",") if fx_str else ["..."]
+                v = vol_str
+                cell = f"{name} .. {v} {' '.join(fx_tokens)}"
             else:
                 name, row = t, cursor
-            result.append((row, f"{name} .. . ..."))
+                cell = f"{name} .. . ..."
+            result.append((row, cell))
             continue
         if "(" not in t:
             continue
@@ -1133,8 +1159,19 @@ if __name__ == "__main__":
             result = []
             for i in range(num_ch):
                 tokens = parts[i + 1].strip().split()
-                if not tokens or tokens[0] == "...":
+                if not tokens:
                     result.append(None)
+                elif tokens[0] == "...":
+                    fx_list = tokens[3:] if len(tokens) > 3 else []
+                    has_fx = any(f != "..." for f in fx_list)
+                    vol_token = tokens[2] if len(tokens) > 2 else "."
+                    has_vol = vol_token != "."
+                    if has_fx or has_vol:
+                        inst = int(tokens[1], 16) if len(tokens) > 1 and tokens[1] != ".." else None
+                        vol = int(vol_token, 16) if has_vol else None
+                        result.append(("...", inst, vol, fx_list))
+                    else:
+                        result.append(None)
                 else:
                     note = tokens[0] if len(tokens) > 0 else "..."
                     inst = int(tokens[1], 16) if len(tokens) > 1 and tokens[1] != ".." else None
@@ -1270,9 +1307,25 @@ if __name__ == "__main__":
                         data = ch_data[ci]
                         if data is None: continue
                         note, inst, vol, fx_list = data
-                        if note == "---": ch_events[ch_name].append((r, inst, f"---({r})")); continue
-                        if note == "===": ch_events[ch_name].append((r, inst, f"===({r})")); continue
-                        if note == "..." or note is None: continue
+                        if note is None: continue
+
+                        # 构建后缀参数: 音量 + 效果
+                        extras = []
+                        if vol is not None: extras.append(f"{vol:X}")
+                        non_def = [f for f in fx_list if f != "..."]
+                        if non_def: extras.append(f"F={','.join(fx_list)}")
+                        suffix = "," + ",".join(extras) if extras else ""
+
+                        if note == "---":
+                            ch_events[ch_name].append((r, inst, f"---({r}{suffix})"))
+                            continue
+                        if note == "===":
+                            ch_events[ch_name].append((r, inst, f"===({r}{suffix})"))
+                            continue
+                        if note == "...":
+                            if suffix:
+                                ch_events[ch_name].append((r, inst, f"...({r}{suffix})"))
+                            continue
                         if ci == 0 and fx_list and fx_list[0].startswith("F") and speed_eff is None:
                             speed_eff = fx_list[0]
                         base = f"{note}({r}"
