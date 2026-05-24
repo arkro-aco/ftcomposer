@@ -9,7 +9,7 @@ columns = 5 3 3 3 3 3
 copyright = 1990 Sunsoft
 
 [instruments]
-inst = 
+dpcm instrument = 
 leadduty0buzz = vol:14,11,10,9,9,1,5,4,3,2,1 loop:4
 leadduty0main = vol:4,6,9,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,4,1,5,4,3,2,1 loop:63
 leadduty0outro = vol:5,9,9,8
@@ -77,21 +77,21 @@ Sample 4 = DD 50 0A 5E 50 FF 00 FF FF 20 FF 02 00 00 00 0F FF FF D0 E0 0F AF FF 
 Sample 5 = AD D0 0A DA FF 00 1F F2 FF F0 00 00 00 FF FD 05 00 FF FF D0 02 FF 00 FD A0 FF 00 5F FF FF 00 15 10 FF 00 DF 50 FA 00 00 00 0F FF A2 50 2F FF FF 00 DF A0 5F A5 FD 00 0F FF FF F0 00 A0 FF 00 F5 F0 F5 00 00 00 0F FF 50 50 0E FF FF E0 0F E5 0D EA 2F F0 00 FF FF F0 50 A5 0F F0 0F A0 2E F1 00 00 00 FF FA 15 00 FF FF ED 00 FE 10 FE A1 FF 00 0F FF FF 01 0D 20 EF 00 AF F0 DF 00 00 00 0F FF A1 20 5F FF FD 00 5F E0 5E E5 1F F0 00 FF FF F0 10 D1 0F F0 0A FD 0E D0 00 00 0D FF F0 11 0A FF FF D0 0A FD 0A EE 52 FF 00 1F FF FF 20 02 22 FD 00 FF 25 AA 00 00 00 FD FF 21 02 DF FF F2 01 DE A2 DA D2 DF 50 0A FF FF F1 00 11 5F 20 2F E5 AA 50 00 00 02 FF FE 10 2E FF FF 10 2D D5 55 AD 5A F2 02 DF FF FF 00 01 1A E2 15 ED 5A A2 00 00 00 EF FF A2 05 DF FF D1 05 AD 55 AA D5 DA 50 5A FF FF D0 01 05 AD 12 AE AD A5 10 00 00 0F FF EA 21 2E FF FA 51 2A AD 5A AA DD 52 2A DE FF FA 21 01 2A A5 2D 5A D5 22 00 00 05 EF FE A2 25 EF EE D2 52 AA D5 AA DA D5 25 2D EF FF 51 10 15 25 2A D5 AD 52 10 00 00 AF EF D5 25 5D DE EA A5 55 55 5A AD AD 25 55 AF FE EA 22 22 52 52 AD 5A AA 50 10 00 15 EE FA AA 5A EE ED AA 55 55 55 AA DA D2 55 5D DF DD 52 22 25 25 2A D5 AA A2 20 10 02 AE EE DA AA DA EE D5 55 55 55 AA AD AA A5 5A DE FD AA 52 25 22 52 AD 5A A5 11 00 10 55 DA ED 55 AD DA EA D5 55 55 5A AA DA AA 55 AE EF AD 52 52 52 25 52 D5 55 51 01 01 12 AD AE AD AD AD DA AD 55 55 55 AA D5 AA A5 AD AE FA D5 25 25 22 55 55 55 52 22 10 11 55 AD AA DA DA ED AA D5 55 55 AA AD 5A AA 5A DD DA EA AA 52 52 2A 55 55 52 51 10 21 25 AA D5 AD AD DA DA AA D5 55 5A AA D5 AA AA AD DD AD AA 52 A5 25 25 55 52 A5 11 01 25 2A D5 5A DA DD AD AA AD 55 5A AA AD 5A AA AA ED DA D5 55 2A 52 52 55 55 25 22 22 12 55 55 5A AD AE DA DA AA D5 55 AA AD 55 AA AA DA DD AD 55 52 52 55 25 55 2A 51 21 11 25 55 55 AA DD AD AD AA AD 55 5A AA D5 5A AA AD AE DA D5 52 A5 25 52 55 52 52 51 11 12 A5 55 AA DA DA DA DA AA D5 55 AA AD 55 AA AA DD AD AA AA A5 52 55 25 55 25 22 25 11 2A AA AA AD AD AD AD AA D5 55 5A AA D5 5A AA DA DA DA AA AA 55 25 2A 55 2A 51 22 25 15 2A AA AD 5A ED AA DA AD 55 5A AA D5 55 AA AD AD AD AA AA 55 2A 52 A5 52 52 51 22 51 52 AA AA DA DA DA D5 AA D5 55 AA AD 55 5A AA DA DA D5 AA 55 52 55 2A 55 25 22 51 22 A5 52 AA D5 AD AD AD 5A AD 55 5A AA D5 5A AA D5 AD AD 55 55 52 A5 52 A5 2A 51 22 51 2A 55 2A AD AA DA DA D5 AA D5 5A AA AD 55 AA AD AD 5A D5 55 55 2A 55 25 52 52 51 22 52 A5 55 2D 5A DA DA AD 5A AD 55 AA AD 55 5A AA DA DA AD 55 55 2A 55 2A 55 25 25 12 25 2A 55 55 55 AD AD AA DA AA D5 5A AA D5 5A AA D5 AD AA D5 55 52 A5 52 A5 52 51 25 12 52 A5 55 55 AD AA DA D5 AA D5 55 AA D5 55 AA AD 5A DA AA D5 52 AA 55 2A 52 52 52 25 25 2A 55 55 AA DA D5 AD 5A AD 55 AA AD 55 5A AA DA AD AA AD 52 AA 55 2A 55 25 25 12 52 52 A5 55 5A D5 AD AA D5 AA D5 5A AA D5 5A AA D5 AD 5A AA AA AA 55 52 A5 2A 51 25 22 55 2A 55 5A AD AD 5A D5 AA AD 5A AA D5 55 AA AD 5A D5 AA AA AA A5 52 A5 52 52 52 25 25 52 A5 5A AD 5A DA AD 5A AD 55 AA AD 55 AA AA DA AD 5A AA AA A5 55 2A 55 25 22 52 52 55 2A AA AA DA AD AA D5 AA D5 5A AA D5 5A AA D5 AA D5 AA AA A5 55 2A A5 25 25 25 25 5A 55 A5
 
 [keydpcm]
-Inst = 2,3=Sample 2,8,0
-Inst = 2,5=Sample 1,9,0
-Inst = 2,7=Sample 1,10,0
-Inst = 2,8=Sample 2,10,0
-Inst = 2,9=Sample 5,10,0
-Inst = 2,10=Sample 4,12,0
-Inst = 3,0=Sample 1,12,0
-Inst = 3,3=Sample 3,13,0
-Inst = 3,5=Sample 2,13,0
-Inst = 3,6=Sample 3,14,0
-Inst = 3,7=Sample 1,14,0
-Inst = 3,8=Sample 2,14,0
-Inst = 3,9=Sample 5,14,0
-Inst = 3,10=Sample 4,15,0
-Inst = 4,0=Sample 1,15,0
+DPCM Instrument = 2,3=Sample 2,8,0
+DPCM Instrument = 2,5=Sample 1,9,0
+DPCM Instrument = 2,7=Sample 1,10,0
+DPCM Instrument = 2,8=Sample 2,10,0
+DPCM Instrument = 2,9=Sample 5,10,0
+DPCM Instrument = 2,10=Sample 4,12,0
+DPCM Instrument = 3,0=Sample 1,12,0
+DPCM Instrument = 3,3=Sample 3,13,0
+DPCM Instrument = 3,5=Sample 2,13,0
+DPCM Instrument = 3,6=Sample 3,14,0
+DPCM Instrument = 3,7=Sample 1,14,0
+DPCM Instrument = 3,8=Sample 2,14,0
+DPCM Instrument = 3,9=Sample 5,14,0
+DPCM Instrument = 3,10=Sample 4,15,0
+DPCM Instrument = 4,0=Sample 1,15,0
 
 [track "Title Screen"]
 rows = 160
@@ -113,7 +113,7 @@ tri_inst =
 tri = D#3(0) --- . D#3(10) --- . A-3(20) . --- D#3(30) --- . D#3(40) --- . D#3(50) --- . A-3(60) . --- D#3(70) --- . D#3(80) --- . D#3(90) --- . A-3(100) . --- D#3(110) --- . D#3(120) --- . D#3(130) --- . A-3(140) . --- D#3(150) ---
 noise_inst = noisetom1
 noise = C-#(0) . C-#(10) . 6-#(20) . C-#(30) . C-#(40) . C-#(50) . 6-#(60) . C-#(70) . C-#(80) . C-#(90) . 6-#(100) . C-#(110) . C-#(120) . C-#(130) . 6-#(140) . C-#(150)
-dpcm_inst = inst
+dpcm_inst = dpcm instrument
 dpcm = C-3(0) . C-3(10) . C-3(20) . C-3(30) . C-3(40) . C-3(50) . C-3(60) . C-3(70) . G-2(80) . G-2(90) . G-3(100) . F-2(110) . F-2(120) . F-3(130) . F-2(140) . F-3(150)
 
 [pattern Pattern 02]
@@ -123,9 +123,9 @@ sq2_inst = leadduty1main
 sq2 = C-3(0) . === . D#3(10) . === . C-3(20) . === . F-3(30) F#3(31) G-3(33) . F-3(50) . === . D#3(60) . === . A#3(80) . === . A-3(110) . ===
 tri_inst = 
 tri = D#3(0) --- . D#3(10) --- . A-3(20) . --- D#3(30) --- . D#3(40) --- . D#3(50) --- . A-3(60) . --- D#3(70) --- . C#4(80) . --- C#4(90) . --- F-3(100) . --- C#3(110) . --- C#4(120) --- C#4(125) --- . C#4(135) --- F-3(140) --- F-3(145) --- C#3(150) . ---
-noise_inst = 
+noise_inst = noisetom1
 noise = C-#(0) . C-#(10) . 6-#(20) . C-#(30) . C-#(40) . C-#(50) . 6-#(60) . C-#(70) . 6-#(80) . 6-#(90) . 6-#(100) . 6-#(110) . 6-#(120) . 6-#(125) . 6-#(135) . 6-#(140) . 6-#(145) . 6-#(150)
-dpcm_inst = inst
+dpcm_inst = dpcm instrument
 dpcm = C-3(0) . C-3(10) . C-3(20) . C-3(30) . C-3(40) . C-3(50) . C-3(60) . C-3(70) . D#2(80) . D#2(90) . D#3(100) . F-2(110) . F-2(120) . F-3(130) . F-2(140) . F-3(150)
 
 [pattern Pattern 03]
@@ -135,9 +135,9 @@ sq2_inst = leadduty0main
 sq2 = D#3(20) . === . D-3(40) . === . D#3(50) . === . D#3(70) . === . D-3(100) . === . D-3(120) . === . D#3(130) . ===
 tri_inst = 
 tri = D#3(0) --- . D#3(10) --- . A-3(20) . --- D#3(30) --- . D#3(40) --- . D#3(50) --- . A-3(60) . --- D#3(70) --- . C#4(80) --- C#4(85) --- F-3(90) --- C#3(95) --- C#4(100) --- F-3(105) --- F-3(110) --- C#3(115) --- C#4(120) C-4(121) C#4(122) C-4(124) C#4(125) D-4(126) C#4(127) C-4(128) C#4(129) C#4(130) --- C#4(135) --- F-3(140) --- F-3(145) --- C#3(150) --- C#3(155) ---
-noise_inst = 
+noise_inst = noisetom1
 noise = C-#(0) . C-#(10) . 6-#(20) . C-#(30) . C-#(40) . C-#(50) . 6-#(60) . C-#(70) . 6-#(80) . 6-#(85) . 6-#(90) . 6-#(95) . 6-#(100) . 6-#(105) . 6-#(110) . 6-#(115) . 6-#(120) . 6-#(125) . 6-#(130) . 6-#(135) . 6-#(140) . 6-#(145) . 6-#(150) . 6-#(155)
-dpcm_inst = inst
+dpcm_inst = dpcm instrument
 dpcm = C-3(0) . C-3(10) . C-3(20) . C-3(30) . C-3(40) . C-3(50) . C-3(60) . C-3(70) . C-3(80) . C-3(90) . C-3(100) . C-3(110) . C-3(120) . C-3(130) . C-3(140) . C-3(150)
 
 [pattern Pattern 04]
@@ -149,7 +149,7 @@ tri_inst =
 tri = D#3(0) --- . D#3(10) --- . A-3(20) . --- D#3(30) --- . D#3(40) --- . D#3(50) --- . A-3(60) . --- D#3(70) --- . D#3(80) --- . A-3(90) . --- A-3(100) . --- A-3(110) . --- A-3(120) . --- . A-3(141) ---
 noise_inst = noisetom1
 noise = C-#(0) . C-#(10) . 6-#(20) . C-#(30) . C-#(40) . C-#(50) . 6-#(60) . C-#(70) . C-#(80) . 6-#(90) . 6-#(100) . 6-#(110) . 6-#(120) . 6-#(141)
-dpcm_inst = inst
+dpcm_inst = dpcm instrument
 dpcm = C-3(0) . C-3(10) . C-3(20) . C-3(30) . C-3(40) . C-3(50) . C-3(60) . G-2(70) . G-2(80) . G-2(90) . G-2(100) . G-2(110) . G-2(120) . G-2(130) . G-2(140) . G-2(150)
 
 [pattern Pattern 05]
@@ -161,11 +161,11 @@ tri_inst =
 tri = D#3(0) --- . D#3(40) --- . D#3(80) --- . D#3(110) --- . A-3(130) --- . D#3(140) ---
 noise_inst = noisetom1
 noise = C-#(0) . C-#(40) . C-#(80) . C-#(110) . 6-#(130) . C-#(140)
-dpcm_inst = inst
+dpcm_inst = dpcm instrument
 dpcm = C-3(0) . C-3(10) . C-3(20) . C-4(30) . C-3(40) . C-4(50) . C-3(60) . C-3(70) . A#2(80) . A#3(90) . A#2(100) . A#2(110) . A#2(120) . A#3(130) . A#2(140) . A#2(150)
 
 [pattern Pattern 06]
-sq1_inst = leadduty2main
+sq1_inst = 
 sq1 = === . G-2(10) . === . A#2(20) . === . G-2(30) . === . A#2(40) . === . C#3(50) D-3(51) D#3(53) . D-3(60) . === . C-3(70) . === . C-3(150)
 sq2_inst = leadduty2plain
 sq2 = G-2(10) . A#2(40) . G-2(50) . A#2(60) . C#3(70) D-3(71) D#3(73) . D-3(80) . C-3(90)
@@ -173,27 +173,27 @@ tri_inst =
 tri = D#3(0) --- . D#3(40) --- . D#3(80) --- . D#3(110) --- . A-3(130) . --- A-3(140) . --- A-3(150) . ---
 noise_inst = noisetom1
 noise = C-#(0) . C-#(40) . C-#(80) . C-#(110) . 6-#(130) . 6-#(140) . 6-#(150)
-dpcm_inst = inst
+dpcm_inst = dpcm instrument
 dpcm = G-2(0) . G-2(10) . G-2(20) . G-3(30) . A#2(40) . A#3(50) . A#2(60) . A#2(70) . C-3(80) . C-4(90) . C-3(100) . C-3(110) . C-3(120) . C-4(130) . C-3(140) . C-3(150)
 
 [pattern Pattern 07]
-sq1_inst = leadduty2main
+sq1_inst = 
 sq1 = === . C-3(10) . === . D#3(20) . === . C-3(30) . === . F-3(40) . === . C-3(50) . === . F-3(70) F#3(71) G-3(73) . C-3(90) . === . F-3(100) . === . C-3(110) . === . D#3(120) . === . C-3(130) . === . G-2(150)
 sq2_inst = leadduty2plain
 sq2 = D#3(40) . C-3(50) . F-3(60) . C-3(70) . F-3(90) F#3(91) G-3(93) . C-3(110) . F-3(120) . C-3(130) . D#3(140) . C-3(150)
 tri_inst = 
 tri = D#3(0) --- . D#3(10) --- . A-3(20) . --- D#3(30) --- . D#3(40) --- . D#3(50) --- . A-3(60) . --- D#3(70) --- . C#4(80) --- C#4(85) --- F-3(90) --- C#3(95) --- C#4(100) --- F-3(105) --- F-3(110) --- C#3(115) --- C#4(120) C-4(121) C#4(122) C-4(124) C#4(125) D-4(126) C#4(127) C-4(128) C#4(129) C#4(130) --- C#4(135) --- F-3(140) --- F-3(145) --- C#3(150) --- C#3(155) ---
-noise_inst = 
+noise_inst = noisetom1
 noise = C-#(0) . C-#(10) . 6-#(20) . C-#(30) . C-#(40) . C-#(50) . 6-#(60) . C-#(70) . 6-#(80) . 6-#(85) . 6-#(90) . 6-#(95) . 6-#(100) . 6-#(105) . 6-#(110) . 6-#(115) . 6-#(120) . 6-#(125) . 6-#(130) . 6-#(135) . 6-#(140) . 6-#(145) . 6-#(150) . 6-#(155)
-dpcm_inst = inst
+dpcm_inst = dpcm instrument
 dpcm = F-2(0) . F-2(10) . F-3(20) . F-2(30) . F-2(40) . F-2(50) . F-3(60) . F-2(70) . G-2(80) . G-2(90) . G-3(100) . G-2(110) . G-2(120) . G-2(130) . G-3(140) . G-2(150)
 
 [pattern Pattern 08]
-sq1_inst = leadduty2main
+sq1_inst = 
 sq1 = === . G-2(10) . === . A#2(20) . === . C-3(30) . === . C#3(40) D-3(41) D#3(43) . D-3(50) . === . A#2(60) . === . C-3(70) . ===
 sq2_inst = leadduty2plain
 sq2 = G-2(10) . A#2(40) . C-3(50) . C#3(60) D-3(61) D#3(63) . D-3(70) . A#2(80) . C-3(90)
-dpcm_inst = inst
+dpcm_inst = dpcm instrument
 dpcm = C-3(0) . C-3(10) . C-4(20) . C-3(30) . C-4(40) . C-3(50) . C-3(60) . C-4(70) . C-3(80) . C-3(90) . C-4(100) . C-3(110) . C-3(120) . C-4(130) . C-3(140) . C-4(150)
 
 [pattern Pattern 09]
@@ -201,22 +201,23 @@ sq1_inst = leadduty2main
 sq1 = F-3(0) F#3(2) G-3(4) . F-3(50) . === . D#3(60) . === . D-3(70) . === . D#3(120) . === . F-3(135) . === . F-3(150) F#3(151) G-3(153)
 sq2_inst = leadduty2plain
 sq2 = F-3(20) F#3(22) G-3(24) . F-3(70) . D#3(80) . D-3(90) . D#3(140) . F-3(155)
-dpcm_inst = inst
+dpcm_inst = dpcm instrument
 dpcm = C-3(0) . C-3(10) . C-4(20) . C-3(30) . C-4(40) . C-3(50) . C-3(60) . C-4(70) . C-3(80) . C-3(90) . C-3(100) . C-3(110) . C-3(120)
 
 [pattern Pattern 0A]
 sq1_inst = leadduty1main
 sq1 = F-3(70) F#3(71) G-3(73) . F-3(90) F#3(91) G-3(93) . A-3(100) . === . A#3(120) . ===
-sq2_inst = leadduty0main
+sq2_inst = leadduty2plain
 sq2 = F#3(11) G-3(13) . D-3(70) . === . D-3(90) . === . F-3(100) . === . G-3(120) . ===
-dpcm_inst = inst
+dpcm_inst = dpcm instrument
 dpcm = C-3(0) . C-3(40) . C-3(80) . C-3(110) . C-3(130) . C-4(140) . C-3(150)
 
 [pattern Pattern 0B]
 sq1_inst = leadduty2main
 sq1 = F-3(0) F#3(2) G-3(4) . F-3(50) . === . D#3(60) . === . D-3(70) . === . D#3(120) . === . F-3(135) . === . C-3(150)
+sq2_inst = leadduty2plain
 sq2 = C-3(10) . G-2(90) . === . G-2(100) . === . G-2(110) . === . G-2(120) . ===
-dpcm_inst = inst
+dpcm_inst = dpcm instrument
 dpcm = A#2(0) . A#2(40) . A#2(80) . A#2(110) . A#2(130) . A#3(140) . A#2(150)
 
 [pattern Pattern 0C]
@@ -224,7 +225,7 @@ sq1_inst = leadduty0buzz
 sq1 = C-3(90) . === . C-3(100) . === . C-3(110) . === . C-3(120) . ===
 sq2_inst = leadduty1main
 sq2 = G-3(0) . === . F-3(40) . === . D#3(80) . === . F-3(110) . ===
-dpcm_inst = inst
+dpcm_inst = dpcm instrument
 dpcm = G#2(0) . G#2(40) . G#2(80) . G#2(110) . G#2(130) . A#3(140) . G#2(150)
 
 [pattern Pattern 0D]
@@ -232,7 +233,7 @@ sq1_inst = leadduty0main
 sq1 = C-3(0) . === . C-3(40) . === . C-3(80) . === . C-3(110) . ===
 sq2_inst = leadduty1main
 sq2 = G#3(0) . === . G-3(40) . === . F-3(80) . === . G-3(110) . ===
-dpcm_inst = inst
+dpcm_inst = dpcm instrument
 dpcm = A#2(0) . A#2(40) . A#2(80) . A#2(110) . A#3(130) . A#2(140) . A#3(150)
 
 [pattern Pattern 0E]
@@ -240,7 +241,7 @@ sq1_inst = leadduty0main
 sq1 = D-3(0) . === . D-3(40) . === . D-3(80) . === . D-3(110) . ===
 sq2_inst = leadduty1main
 sq2 = G-3(0) . === . F-3(20) . === . D#3(40) . === . F-3(55) . === . G-3(70) . === . F-3(100) . === . D#3(120) . === . F-3(135) . === . G-3(150)
-dpcm_inst = inst
+dpcm_inst = dpcm instrument
 dpcm = C-3(0) . C-3(10) . C-4(20) . C-3(30) . C-3(40) . C-4(50) . C-3(60) . C-4(70) . A#2(80) . A#2(90) . A#3(100) . A#2(110) . A#2(120) . A#3(130) . A#2(140) . A#3(150)
 
 [pattern Pattern 0F]
@@ -248,7 +249,7 @@ sq1_inst = leadduty0main
 sq1 = C-3(0) . === . C-3(20) . === . C-3(40) . === . C-3(55) . === . C-3(70) . === . C-3(100) . === . C-3(120) . === . C-3(135) . === . C-3(150)
 sq2_inst = 
 sq2 = === . F-3(20) . === . D#3(40) . === . F-3(55) . === . D#3(70) . === . D-3(110) . === . G-3(150)
-dpcm_inst = inst
+dpcm_inst = dpcm instrument
 dpcm = G#2(0) . G#2(10) . G#3(20) . G#2(30) . G#2(40) . G#3(50) . G#2(60) . G#3(70) . A#2(80) . A#2(90) . A#3(100) . A#2(110) . A#2(120) . A#3(130) . A#2(140) . A#3(150)
 
 [pattern Pattern 10]
@@ -256,7 +257,7 @@ sq1_inst =
 sq1 = === . C-3(20) . === . C-3(40) . === . C-3(55) . === . C-3(70) . === . A#2(110) . === . C-3(150)
 sq2_inst = 
 sq2 = === . F-3(20) . === . D#3(40) . === . F-3(55) . === . G-3(70) . === . F-3(100) . === . D#3(120) . === . F-3(135) . === . G-3(150)
-dpcm_inst = inst
+dpcm_inst = dpcm instrument
 dpcm = G#2(0) . G#2(10) . G#3(20) . G#2(30) . G#2(40) . G#3(50) . G#2(60) . G#3(70) . C-3(80) . C-3(90) . C-4(100) . C-3(110) . C-3(120) . C-4(130) . C-3(140) . C-4(150)
 
 [pattern Pattern 11]
@@ -264,7 +265,7 @@ sq1_inst =
 sq1 = === . C-3(20) . === . C-3(40) . === . C-3(55) . === . C-3(70) . === . C-3(100) . === . C-3(120) . === . C-3(135) . === . C-3(150)
 sq2_inst = 
 sq2 = === . F-3(20) . === . G-3(40) . === . A#3(55) . === . C-4(70) . ===
-dpcm_inst = inst
+dpcm_inst = dpcm instrument
 dpcm = C-3(0) . C-3(10) . C-3(20) . C-4(30) . C-3(40) . C-3(50) . A#3(60) . C-4(70) . A#2(80) . A#2(90) . A#2(100) . A#3(110) . A#2(120) . A#2(130) . G#3(140) . A#3(150)
 
 [pattern Pattern 12]
@@ -272,7 +273,7 @@ sq1_inst =
 sq1 = === . C-3(20) . === . D-3(40) . === . G-3(55) . === . G-3(70) . ===
 sq2_inst = leadduty0outro
 sq2 = C-3(0) . D-3(10) . D#3(20) . F-3(30) . C-3(40) . D-3(50) . D#3(60) . F-3(70) . C-3(80) . D-3(90) . D#3(100) . F-3(110) . C-3(120) . D-3(130) . D#3(140) . F-3(150)
-dpcm_inst = inst
+dpcm_inst = dpcm instrument
 dpcm = A-2(0) . A-2(10) . A-2(20) . A-3(30) . A-2(40) . A-2(50) . G-2(60) . A-3(70) . G#2(80) . G#2(90) . G#2(100) . G#3(110) . G#2(120) . G#2(130) . F#3(140) . G#3(150)
 
 [pattern Pattern 13]
@@ -280,7 +281,7 @@ sq1_inst = leadduty0plain
 sq1 = --- . C-3(20) . D-3(30) . D#3(40) . F-3(50) . C-3(60) . D-3(70) . D#3(80) . F-3(90) . C-3(100) . D-3(110) . D#3(120) . F-3(130) . C-3(140) . D-3(150)
 sq2_inst = leadduty0outro
 sq2 = C-3(0) . D-3(10) . D#3(20) . F-3(30) . C-3(40) . D-3(50) . D#3(60) . F-3(70) . D-3(80) . D#3(90) . F-3(100) . G-3(110) . A#3(140) . C-4(150)
-dpcm_inst = inst
+dpcm_inst = dpcm instrument
 dpcm = C-3(0) . C-3(10) . C-3(20) . C-4(30) . C-3(40) . C-3(50) . A#3(60) . C-4(70) . C-3(80) . C-3(90) . C-4(100) . C-3(110) . C-3(120) . C-4(130) . C-3(140) . C-4(150)
 
 [pattern Pattern 14]

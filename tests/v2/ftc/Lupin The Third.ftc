@@ -8,7 +8,7 @@ columns = 20 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
 expansion = 64
 
 [instruments]
-inst = 
+dpcm instrument = 
 lead = vol:6,13,11,8,3,1 loop:1 duty:1,0
 lead2 = vol:15,13,10,7,4,1 loop:0 duty:0,1
 lead 1 = vol:15,14,13,12,10,9,4,1 loop:7 duty:0,1,0
@@ -59,17 +59,17 @@ wah_chunk1 = 2B 55 55 55 95 AA AA 55 55 AD AA 54 55 55 95 AA 6A B5 AA 4A 55 55 5
 wah_chunk2 = A5 AA 4D 4A FB 2A 08 BE B7 82 64 DB 25 AA BA A2 D2 DE 84 A2 EB 95 A8 B4 AE 94 AA 6A 95 AA AA 56 AA 6A A5 AA 5A 6A AA AA DA 92 AA AA AA 6A 95 AA AA DA 56 A4 D4 DA 15 4A AB 57 A4 AC 9B 24 B6 BD 88 E8 76 85 68 FB 09 A2 AE 2F A1 68 7B 85 B4 57 24 EC BE 05 A2 B6 57 A2 AA 55 AA AA B5 A4 AA B6 A2 AA 6A 55 AA AA 56 A5 AA 6A 2B A9 AA 96 AA AA 3B A1 68 BB 25 4A EB 96 A8 AA 5A A9 6A 55 95 AA AA 55 AA EA 4D 22 D9 6A AB A8 AA 55 2A EB 4D 28 BA BB 90 C8 ED 17 88 EE 2D 08 BD B7 84 AA BA 89 A2 EE 17 08 BD B7 A0 D4 BA 25 AA AA 55 AA EA 56 A4 AA AA AD 28 BC 3F 81 48 AF 57 A4 AA AD 28 B5 37 21 D5 BE 82 92 B5 B6 AA A4 AA AA AA AA AA B6 52 AA AA AA 6A 2D A9 AA A6 AA AA 6A 55 A5 AA 2A AD 3B 89 AA DA 92 92 ED 8E C8 DA 0B 89 DC 6E 8B 48 AD 6E 91 D2 DA 26 A9 AA 5A AA AA EE 82 A2 ED 4D 48 B6 5E 15 29 E9 5E 89 AA 5A A9 6A A5 AA AA AA 56 A5 AA AA D5 54 AA AA AD A4 AA AA 5A 55 AA AA 4D AA 6A A9 AA 6A B5 A4 AA DA 26 4A AB AD A4 5A A9 B4 5E 91 AA AA AD 8A 52 AD 17 95 AA AA AA AA B5 94 AA AA 55 AA AA 6A 55 2B 29 B5 5E A1 D4 7A 29 AA AA AA 5A A5 AA 4D AA 6A 2D A9 AA 55 A9 56 AA AA AA EA 56 28 F4 BE 88 A8 DB AD 88 A4 ED 15 4A ED 4D A4 AA AA 56 A9 AA BE 22 52 AB AA AA B5 A4 AA B6 A4 AA AA BA 4D 22 B5 DA 92 AA AA DE 0A 42 BD 4F 88 B6 AF 88 B2 AA 6E 89 A4 7B 27 A2 B4 AA 5A A5 AA AD 92 AA AA AA AA 56 95 AA 55 2A B5 AD A4 DA 8A AA AA AA AA AA D6 4A 29 B5 DE 84 A8 FB 26 48 6A EB 5A A2 AC EE 84 52 AB AD A2 AA EA AA A2 AA AA 55 55 A9 AA AA 9A AA AA AA AA 76 45 22 6F 4F 28 AD AE 52 A5 D4 EA 8B 88 BC 5B 45 AA AA AA 56 AA AA A9 AA 55 A9 B2 BA 95 48 B5 BE 88 52 AD F6 92 A8 AA AA 56 27 2A EB 55 A1 D4 AA 2B AA AA 5E 15 2A B5 6A 55 AA 6A 5B A4 D2 BA 94 D2 BA 55 A8 AA AA DA 4A AA AA 55 A9 AA 56 53 AA AA EA 2D 21 D9 7A 25 4A AD 55 AA B6 92 AA 5A AA AC AF A0 AA 56 55 AA AA 5A AB A4 AA 6A 4D AA AA 2B A9 AA 2D A9 AA 6A 95 AA AA 56 55 A9 AA AA AA AA B6 92 AA B6 A2 D2 6A 4B A9 AA AA AA B5 92 AA AA AD 92 AA AA AA AD 4A 2A AD BA 2A A9 AA 6A 55 AA 6A 95 AA 6A 97 A4 AA AA AA 55 95 AA AA 5A 55 A5 AA AA 55 A9 AA 6A 95 AA AA AA 6A 55 A5 AA BA 4A 4A AD 5B 92 AA AA 55 AA AA 5A A9 AA 6E 92 AA 6A 55 A9 AA BA 8A AA 6A 2B A9 AA EA 56 A4 B4 DA 4A AA AA 96 AA AA 55 A9 AA AA 55 95 AA 6A 2B A9 AA 55 A9 AA 6A 55 AA AA AA AA AA 5A A5 AA AA DA 26 2A AD B6 4A AA AA AA 69 A5 AA AA A6 95 AA AA AA AA AA AA 5A 55 AA AA AA 56 55 AA AA B6 4A AA AA AA 55 A9 AA 35 A9 AA BA 4A AA AA D6 4A AA AA D6 52 AA AA AD 92 AA 6A 95 AA AA AA AA 56 AA AA AA AA AA AA AA AA 56 A5 AA AA 96 AA AA AA 56 95 AA 6A 4B AA AA 5A 4D A9 AA B6 45 2A AB 2D 95 AA AA 55 AA AA AA 6A 95 AA AA 55 AA AA 5A A9 AA 6A 55 AA AA 6A 55 A5 AA AA 4D A5 AA AA 6A 55 AA AA 56 AA AA 55 AA AA 56 55 A9 AA B6 A4 AA AA AA A5 AA AA B5 A4 AA AA 5A 95 AA AA 55 AA AA AA AA 56 A9 AA AA AA AA AA 6A 55 A9 AA AA 56 AA AA A6 AA AA 55 A9 AA 6A 55 AA AA 6A 55 AA AA AA AA 56 95 AA 6A 2D A9 AA 5A 4B A9 AA AA 5A 95 AA AA AA AA AA AA AA 5A A9 AA 55 A9 AA AA 6A A5 AA AA 55 A9 AA AA 55 A9 AA AA 55 A5 AA AA 5A 95 AA AA AA AA AA AA AA 95 AA AA AA AA AA AA AA 5A 95 AA AA AA AA AA 55 AA AA AA AA 56 A5 AA 6A 55 A9 AA AA 5A 95 AA AA 5A A9 AA AA AA 55 A9 AA 56 A9 AA 56 AA AA AA AA AA 56 A5 AA 6A 55 AA AA AA 5A A5 AA AA AA AA AA AA AA 55 A9 AA 56 95 AA AA 6A 55 AA AA 5A 95 AA AA 6A 55 A9 AA AA 9A AA 6A 55 AA AA AA AA AA 55 A9 AA AA AA AA AA 56 AA AA AA 6A 55 A5 AA AA 5A 55 A9 AA DA 2A A9 AA 5A 95 AA AA AA AA AA AA AA AA 55 AA AA 6A 55 AA AA 56 55 AA AA 6A AD
 
 [keydpcm]
-Inst = 3,10=lupinthird_chunk2,15,0
-Inst = 3,11=lupinthird_chunk1,15,0
-Inst = 4,0=kick,15,0
-Inst = 4,2=sd,15,0
-Inst = 4,4=congahh,13,0
-Inst = 4,5=congahh,15,0
-Inst = 4,6=wah_chunk1,15,0
-Inst = 4,7=wah_chunk2,15,0
-Inst = 4,8=Snare,15,0
-Inst = 4,9=Snare,14,0
-Inst = 4,10=Snare,13,0
+DPCM Instrument = 3,10=lupinthird_chunk2,15,0
+DPCM Instrument = 3,11=lupinthird_chunk1,15,0
+DPCM Instrument = 4,0=kick,15,0
+DPCM Instrument = 4,2=sd,15,0
+DPCM Instrument = 4,4=congahh,13,0
+DPCM Instrument = 4,5=congahh,15,0
+DPCM Instrument = 4,6=wah_chunk1,15,0
+DPCM Instrument = 4,7=wah_chunk2,15,0
+DPCM Instrument = 4,8=Snare,15,0
+DPCM Instrument = 4,9=Snare,14,0
+DPCM Instrument = 4,10=Snare,13,0
 
 [track "Lupin III theme"]
 rows = 32
@@ -81,7 +81,7 @@ tri_inst = lead
 tri = B-4(0) A-4(2) G-4(4) ---
 noise_inst = percusion 1
 noise = 7-#(0,A) 6-#(2) 3-#(4)
-dpcm_inst = inst
+dpcm_inst = dpcm instrument
 dpcm = G#4(0) A-4(2) A#4(4)
 
 [pattern Lupin III theme:Pattern 01]
@@ -93,7 +93,7 @@ tri_inst = lead
 tri = D-2(0)
 noise_inst = percusion 1
 noise = E-#(0,A) E-#(4) E-#(8) E-#(12) E-#(16) E-#(20) E-#(24) E-#(28)
-dpcm_inst = inst
+dpcm_inst = dpcm instrument
 dpcm = C-4(0) --- . C-4(16) ---
 exp5 = D-2(0,2)
 exp13 = D-2(0,4)
@@ -106,7 +106,7 @@ sq2_inst = lead2
 sq2 = D-2(0) --- D-2(4) --- D-2(6) --- D-2(10) --- D-2(12) --- D-2(16) --- D-2(18) --- D-2(22) --- D-2(24) --- D-2(28) ---
 noise_inst = percusion 1
 noise = E-#(0) E-#(4) E-#(8) E-#(12) E-#(16) E-#(20) B-#(24,F) B-#(26) B-#(28) B-#(30)
-dpcm_inst = inst
+dpcm_inst = dpcm instrument
 dpcm = C-4(0) --- C-4(8) --- C-4(16) --- C-4(24) A-4(26) A#4(28)
 exp5 = ---
 exp6 = D-4(24) D#4(25) E-4(26) F-4(27) G-4(28) A-4(29) A#4(30) C-5(31)
@@ -125,7 +125,7 @@ tri_inst = lead
 tri = G-2(0) --- F-2(6) --- D#2(12) --- D#2(18)
 noise_inst = splash
 noise = F-#(0,F) === F-#(6) === . F-#(12) === . F-#(18) ===
-dpcm_inst = inst
+dpcm_inst = dpcm instrument
 dpcm = D-4(0) D-4(2) D-4(6) D-4(8) C-4(12) C-4(16) D-4(18) D-4(20) ---
 exp5 = G-4(24,A)
 exp6 = D-5(0) D#5(1) D-5(2) D#5(3) D-5(4) D#5(5) D-5(6) D#5(7) D-5(8) D#5(9) D-5(10) D#5(11) D-5(12) D#5(13) D-5(14) D#5(15) D-5(16) D#5(17) D-5(18) D#5(19) D-5(20) D#5(21) D-5(22) D#5(23) D-5(24) D#5(25) D-5(26) D#5(27) D-5(28) D#5(29) D-5(30) D#5(31)
@@ -145,7 +145,7 @@ sq2 = ===
 tri = ---
 noise_inst = lead
 noise = --- . B-#(24,A)
-dpcm_inst = inst
+dpcm_inst = dpcm instrument
 dpcm = G#4(0) . A-4(6) . A#4(12) D-4(16) D-4(18) --- C-4(24) ---
 exp6 = D-5(0)
 exp7 = G-5(0) G-5(2) --- . G-5(12) G-5(14) ---
@@ -165,7 +165,7 @@ tri_inst = lead
 tri = G-2(0) --- C-3(6) --- F#2(12) --- E-2(18)
 noise_inst = lead
 noise = F-#(0,8)
-dpcm_inst = inst
+dpcm_inst = dpcm instrument
 dpcm = D-4(0) D-4(2) D-4(6) D-4(8) C-4(12) C-4(16) D-4(18) D-4(20) ---
 exp6 = ---
 exp7 = D-4(0,B) === D-4(2) === D-4(6) === D-5(8)
@@ -202,7 +202,7 @@ tri_inst = lead
 tri = A#2(0) A#2(2) --- . A#2(12) A#2(14) ---
 noise_inst = splash
 noise = F-#(0,B) === F-#(2) === . F-#(12) === F-#(14) ===
-dpcm_inst = inst
+dpcm_inst = dpcm instrument
 dpcm = D-4(0) D-4(2) --- . D-4(12) D-4(14) . ---
 exp7 = G-4(8,A)
 exp8 = G-5(0) G-5(2) === . G-5(12) G-5(14) === . ---
@@ -220,7 +220,7 @@ tri_inst = lead
 tri = A-2(0) A-2(2) --- . A-2(12) A-2(14) ---
 noise_inst = splash
 noise = F-#(0) === F-#(2) === . F-#(12) === F-#(14) === . 7-#(24,A) 6-#(26) 3-#(28)
-dpcm_inst = inst
+dpcm_inst = dpcm instrument
 dpcm = D-4(0) D-4(2) . --- D-4(12) D-4(14) . ---
 exp5 = ---
 exp6 = D-5(0,9) E-5(1) F#5(2) G-5(3,9) . === D#5(23) . C-5(29)
@@ -237,9 +237,9 @@ sq2_inst = lead 1
 sq2 = G-4(0) G-4(2) === . G-4(12) G-4(14) ===
 tri_inst = lead
 tri = G-2(0) G-2(2) --- . G-2(12) G-2(14) ---
-noise_inst = splash
+noise_inst = lead
 noise = B-#(0,9) . D-#(16,F) === D-#(18) === D-#(22) === D-#(26) === D-#(28) ===
-dpcm_inst = inst
+dpcm_inst = dpcm instrument
 dpcm = D-4(0) D-4(2) . --- D-4(12) D-4(14) . --- G#4(24) A-4(26) A#4(28)
 exp5 = A-5(0,A) A#5(2) C-6(4) D-6(6) A-5(8,8) A#5(10) C-6(12) D-6(14) A-5(16,6) A#5(18) C-6(20) D-6(22) ---
 exp6 = === A#4(1) F-5(3) . === D-5(23) . F-5(31)
@@ -252,7 +252,7 @@ exp13 = G-2(0,8) --- F-2(6) --- G-2(12) D-2(16) --- G-1(20) G-2(22) A#2(24)
 exp16 = C-3(0,5) --- C-3(8) --- C-3(16) --- C-3(24) ---
 
 [pattern Lupin III theme:Pattern 0A]
-sq1_inst = lead
+sq1_inst = lead2
 sq1 = D-4(0) === . --- . D-3(22) F-3(26) D-3(28)
 sq2_inst = lead2
 sq2 = --- . D-3(16,7) --- D-3(18) --- G-3(22) --- A-3(26) C-4(28) ---
@@ -260,7 +260,7 @@ tri_inst = lead
 tri = D-3(0) --- . D-3(16) D-3(18) --- D-3(22) --- D-3(26) D-3(28) ---
 noise_inst = splash
 noise = D-#(0) === ---
-dpcm_inst = inst
+dpcm_inst = dpcm instrument
 dpcm = B-3(0) . A#3(20)
 exp6 = G-5(3) . === . C-6(23) A-5(27) G-5(31)
 exp7 = G-4(8,A)
@@ -279,7 +279,7 @@ tri_inst = lead
 tri = D-3(0) --- . G-2(8)
 noise_inst = percusion 1
 noise = D-#(0,9) F-#(4) D-#(6) --- F-#(12) D-#(16) F-#(20) D-#(24) F-#(28)
-dpcm_inst = inst
+dpcm_inst = dpcm instrument
 dpcm = F#4(8) . G-4(28)
 exp6 = G-5(3) === A-5(9) === F-5(15) === D-5(23) F-5(27) D#5(31)
 exp7 = ---
@@ -299,7 +299,7 @@ tri_inst = lead
 tri = G-2(0) --- F-2(6) --- G-2(12) D-2(16) --- G-1(20) G-2(22) A#2(24)
 noise_inst = lead
 noise = C-#(0,B)
-dpcm_inst = inst
+dpcm_inst = dpcm instrument
 dpcm = C-4(0) F-4(4) D-4(6) E-4(10) C-4(12) C-4(16) E-4(20) C-4(22) F-4(26) D-4(28)
 exp5 = B-2(8) . ---
 exp6 = D-5(3) C-5(7) --- C-5(9) . === . C-5(23) . D-5(31)
@@ -320,7 +320,7 @@ tri_inst = lead
 tri = G-2(0) --- A#2(6) --- G-2(12) --- G-1(20) G-2(22) F-2(24)
 noise_inst = splash 1
 noise = D-#(0,F) === D-#(2) === D-#(4) === --- . D-#(16) === D-#(18) === --- D-#(24) === D-#(26) === ---
-dpcm_inst = inst
+dpcm_inst = dpcm instrument
 dpcm = C-4(0) ---
 exp5 = D-5(29,B) E-5(30) F#5(31)
 exp6 = C-5(3) A#4(7) --- A#4(9) . === G-4(23) A#4(27) D-5(31)
@@ -339,8 +339,9 @@ sq1 = D-3(0) . === . G-3(20) G-3(24) D-4(28)
 sq2 = G-2(0) === F-2(5) . === G-2(12) --- G-2(16) . --- G-2(22) . --- G-2(28) ===
 tri_inst = lead
 tri = C-3(0) --- A#2(6) --- C-3(12) --- A#2(16) C-3(18) A#2(20)
+noise_inst = splash 1
 noise = D-#(0) === D-#(2) === D-#(4) === D-#(6) === D-#(10) === D-#(14) === D-#(16) === D-#(22,C) === D-#(26) === D-#(28) === D-#(30) ===
-dpcm_inst = inst
+dpcm_inst = dpcm instrument
 dpcm = D-4(0) D-4(2) D-4(4) C-4(8) C-4(12) D-4(16) D-4(18) C-4(22) D-4(24) D-4(26) C-4(30)
 exp5 = G-5(0,B) . === D#5(20) . C-5(26) === A-4(30)
 exp6 = --- F#5(2) G-5(3) . A#5(15) A-5(19) G-5(23) F#5(27) G-5(31)
@@ -361,7 +362,7 @@ tri_inst = lead
 tri = D#3(0) --- D-3(6) --- D#3(12) D#2(16) G-3(20)
 noise_inst = percusion 1
 noise = D-#(0,9) F-#(4) D-#(6) --- . D-#(16,9) F-#(20) D-#(24) F-#(28)
-dpcm_inst = inst
+dpcm_inst = dpcm instrument
 dpcm = D-4(0) D-4(2) D-4(4) D-4(6) D-4(10) D-4(14) D-4(16) D-4(20) C-4(22) D-4(26) D-4(28) D-4(30)
 exp5 = F-5(0) . === D-5(20) . F-5(28)
 exp7 = ---
@@ -382,7 +383,7 @@ tri_inst = lead
 tri = F-3(0) . ---
 noise_inst = percusion 1
 noise = D-#(0,9) F-#(4) D-#(6) --- F-#(12) D-#(16) F-#(20) D-#(24) F-#(28)
-dpcm_inst = inst
+dpcm_inst = dpcm instrument
 dpcm = C-4(0) F-4(4) D-4(6) --- D-4(12) C-4(16) E-4(20) C-4(22) F-4(26) D-4(28)
 exp5 = G-5(0) . === . C-6(20) A-5(24) G-5(28)
 exp6 = === . ---
@@ -404,7 +405,7 @@ tri_inst = lead
 tri = G-3(0) F-3(2) G-3(4) --- . A#3(16) C-4(18) --- F-3(24) G-3(26) ---
 noise_inst = lead
 noise = C-#(0,B)
-dpcm_inst = inst
+dpcm_inst = dpcm instrument
 dpcm = C-4(0) --- C-4(8) --- C-4(16) --- C-4(24) D-4(28)
 exp5 = G-5(0) === A-5(6) === F-5(12) === D-5(20) F-5(24) D#5(28)
 exp7 = D-5(0,B) --- D-5(4) --- D-5(6) --- D-5(10) --- D-5(12) --- D-5(16) --- D-5(18) --- D-5(22) --- D-5(24) --- D-5(28) ---
@@ -422,8 +423,9 @@ sq1 = G-3(0,5) --- F-3(2) --- G-3(4) === --- . A#3(16) === C-4(18) --- . F-3(24)
 sq2 = G-2(0,6) F-2(2) F-2(5) . G-2(10) G-2(12) --- G-2(20) G-2(22) . G-2(28)
 tri_inst = lead
 tri = G-3(0) G-3(2) G-3(4) F-3(6) --- D#3(10) --- D-3(14) D-3(16) ---
+noise_inst = splash 1
 noise = D-#(0,F) === D-#(6) === D-#(12)
-dpcm_inst = inst
+dpcm_inst = dpcm instrument
 dpcm = C-4(0) ---
 exp5 = D-5(0) C-5(4) --- C-5(6) . === . C-5(20) . D-5(28)
 exp6 = B-4(0,B) . ---
@@ -444,7 +446,7 @@ tri_inst = lead
 tri = G-2(0) --- G#2(6) . --- G-2(12) . --- F-2(24)
 noise_inst = percusion 1
 noise = D-#(0,9) F-#(4) D-#(6) --- F-#(12,A) === . D-#(20,9) F-#(24) D-#(28)
-dpcm_inst = inst
+dpcm_inst = dpcm instrument
 dpcm = D-4(0) --- D-4(6) --- D-4(12) ---
 exp5 = C-5(0) A#4(4) --- A#4(6) . === G-4(20) A#4(24) D-5(28) --- F#5(31)
 exp6 = G-4(8) --- G-4(10) --- G-4(14) A-4(16) A#4(20) A-4(24) G-4(28) --- G-4(30) ---
@@ -463,9 +465,9 @@ sq1 = G-3(0) . === . A-3(20) === F-3(26) ===
 sq2 = G-2(0,6) --- E-2(5) . --- G-2(12) --- G#2(16) . --- G-2(22) . --- G-2(28) ---
 tri_inst = lead
 tri = C-3(0) A#2(4) --- A#2(10) C-3(12) C#3(16) --- C-3(22) . ---
-noise_inst = splash
+noise_inst = percusion 1
 noise = D-#(0,9) F-#(4) F-#(6,A) === F-#(12) === . F-#(24) ===
-dpcm_inst = inst
+dpcm_inst = dpcm instrument
 dpcm = C-4(0) --- C-4(8) D-4(12) --- C-4(20) ---
 exp5 = G-5(0) . A#5(12) A-5(16) G-5(20) F#5(24) G-5(28)
 exp6 = F-4(0) --- F-4(4) G-4(8) . ---
@@ -485,7 +487,7 @@ tri_inst = lead
 tri = C#3(0) . D-3(8) . A#2(16) . D-3(24)
 noise_inst = percusion 1
 noise = D-#(0) F-#(2) F-#(4) === F-#(6) === . D-#(16,9) F-#(18) D-#(20) F-#(22) F-#(24,A) === ---
-dpcm_inst = inst
+dpcm_inst = dpcm instrument
 dpcm = C-4(0) --- D-4(6) --- D-4(12) --- . D-4(24) ---
 exp6 = F-4(0) --- F-4(4) G-4(8)
 exp7 = ---
@@ -504,7 +506,7 @@ tri_inst = lead
 tri = C-3(0) . F-3(12) . ---
 noise_inst = percusion 1
 noise = D-#(0,9) F-#(2) F-#(4,A) === F-#(6) === --- . D-#(16,9) F-#(18) D-#(20) F-#(22) D-#(24) F-#(26) F-#(28,A) ===
-dpcm_inst = inst
+dpcm_inst = dpcm instrument
 dpcm = C-4(0) D-4(4) D-4(6) --- . C-4(16) --- D-4(24) ---
 exp5 = === . ---
 exp6 = ---
@@ -524,7 +526,7 @@ tri_inst = lead
 tri = D-3(0) --- G-3(6) --- D-3(12) . ---
 noise_inst = percusion 1
 noise = D-#(0,9) F-#(4) D-#(8) F-#(12,F) === D-#(16,9) F-#(20,F) === D-#(24,9) F-#(28,F) ===
-dpcm_inst = inst
+dpcm_inst = dpcm instrument
 dpcm = C-4(0) D-4(4) D-4(6) --- . C-4(16) --- . D-4(28)
 exp5 = B-3(0,B) . ---
 exp6 = ---
@@ -544,7 +546,7 @@ tri_inst = lead
 tri = G-3(0) --- G-3(6) --- G-3(10) C-3(12) D#3(16) --- F-2(20) --- A#2(24) ---
 noise_inst = splash
 noise = F-#(0,F) === F-#(2) === D-#(6) --- F-#(10) F-#(12,F) === F-#(14) === D-#(18) --- F-#(22) F-#(24) === F-#(26) === F-#(30) ===
-dpcm_inst = inst
+dpcm_inst = dpcm instrument
 dpcm = C-4(0) --- . D-4(12) C-4(16) D-4(20) C-4(24) D-4(28)
 exp5 = G-4(4) --- G-4(6) --- G-4(10) A-4(12) A#4(16) A-4(20) G-4(24) --- G-4(26) --- F-4(28) ---
 exp6 = C-4(8) --- C#4(10) --- D-4(12) --- F-4(16) --- F#4(18) --- G-4(20) ---
@@ -563,7 +565,7 @@ tri_inst = lead
 tri = F-3(0) --- F-3(6) --- F-3(10) A#2(12) G#3(16) . --- C#3(24) --- G-2(28) ---
 noise_inst = splash
 noise = D-#(0,F) === . ---
-dpcm_inst = inst
+dpcm_inst = dpcm instrument
 dpcm = D-4(0) D-4(2) --- . D-4(12) D-4(14) --- . D-4(24) D-4(26) D-4(30)
 exp5 = F-4(0) G-4(4) . ---
 exp6 = C-5(8) --- C#5(10) --- D-5(12) --- C-5(16) --- C#5(18) --- D-5(20) ---
@@ -581,7 +583,7 @@ tri_inst = lead
 tri = C-3(0) --- C-3(6) --- C-3(10) G-3(12) D#3(16) --- C-3(20) F-3(24) ---
 noise_inst = percusion 1
 noise = D-#(0) F-#(4) D-#(8) F-#(12) D-#(16) --- D-#(24) F-#(26) D-#(28) F-#(30)
-dpcm_inst = inst
+dpcm_inst = dpcm instrument
 dpcm = B-3(0) . A#3(18)
 exp5 = F-4(0) G-4(4,D)
 exp6 = C-4(8) --- C#4(10) --- D-4(12) --- F-4(16) --- F#4(18) --- G-4(20) ---
@@ -600,7 +602,7 @@ tri_inst = lead
 tri = A#2(0) --- C-3(6) --- D-3(12) --- . C-3(24) A#2(28)
 noise_inst = percusion 1
 noise = D-#(0,9) F-#(4) D-#(6) --- F-#(12) D-#(16) F-#(20) 7-#(24,A) 6-#(26) 3-#(28)
-dpcm_inst = inst
+dpcm_inst = dpcm instrument
 dpcm = C-4(0) --- C-4(8) --- D-4(16) --- G#4(24) A-4(26) A#4(28)
 exp6 = C-5(8) --- C#5(10) --- D-5(12) --- C-5(16) --- C#5(18) --- D-5(20) ---
 exp8 = D-5(0) . ===
@@ -618,7 +620,7 @@ tri_inst = lead
 tri = A-2(0) . D#3(12) D-3(16) . A#3(28)
 noise_inst = lead
 noise = D-#(0,A)
-dpcm_inst = inst
+dpcm_inst = dpcm instrument
 dpcm = C-4(0) F-4(4) D-4(6) E-4(10) C-4(12) C-4(16) E-4(20) C-4(22) F-4(26) D-4(28)
 exp5 = ---
 exp6 = F-4(0) --- F-4(4) G-4(8)
@@ -635,7 +637,7 @@ sq1 = G-2(4) === D#3(8) D-3(10) D#3(12) D-3(14) D#3(16) === ---
 sq2 = F-2(0) . === A#2(20) . ===
 tri_inst = lead
 tri = G-3(0) . D-3(12) --- A#2(16) . ---
-dpcm_inst = inst
+dpcm_inst = dpcm instrument
 dpcm = C-4(0) C-4(4) D-4(8) C-4(10) G#4(14) C-4(16) D-4(20) C-4(24) D-4(28)
 exp5 = ---
 exp6 = ---
@@ -654,7 +656,7 @@ tri_inst = lead
 tri = E-2(0) . A#2(12) C-3(16) . ---
 noise_inst = lead
 noise = 3-#(0,1) . ---
-dpcm_inst = inst
+dpcm_inst = dpcm instrument
 dpcm = --- G#4(2) . D-4(8) G#4(12) G#4(14) G#4(18) C-4(20) D-4(24) ---
 exp5 = C-4(4) --- C#4(6) --- D-4(8) --- F-4(12) --- F#4(14) --- G-4(16) ---
 exp8 = G-3(0,6) A#3(4) . E-4(24) D-4(28)
@@ -672,7 +674,7 @@ tri_inst = lead
 tri = G-3(0) G-3(2) --- . G-3(12) G-3(14) --- . G-3(24) G-3(26) --- G-3(30)
 noise_inst = percusion 1
 noise = D-#(0,9) F-#(4) D-#(6) --- F-#(12) D-#(16) F-#(20) 7-#(24,A) 6-#(26) 3-#(28)
-dpcm_inst = inst
+dpcm_inst = dpcm instrument
 dpcm = D-4(0) C-4(4) --- D-4(12) C-4(16) --- C-4(24) D-4(28)
 exp5 = C-5(4) --- C#5(6) --- D-5(8) --- C-5(12) --- C#5(14) --- D-5(16) ---
 exp8 = ---
@@ -690,7 +692,7 @@ tri_inst = lead
 tri = D-3(0) --- . G-2(16)
 noise_inst = splash 1
 noise = D-#(4) === D-#(8) === D-#(10) === D-#(14) === ---
-dpcm_inst = inst
+dpcm_inst = dpcm instrument
 dpcm = --- C-4(4) D-4(8) --- C-4(16) G#4(20) A-4(22) C-4(24) A-4(28) A#4(30)
 exp5 = C-4(4) --- C#4(6) --- D-4(8) --- F-4(12) --- F#4(14) --- G-4(16) ---
 exp8 = C-4(0) D-4(4) . --- . E-4(24) G-4(28)
@@ -705,7 +707,7 @@ tri_inst = lead
 tri = G-2(0) --- G-2(4) --- G#2(8) --- G#2(12) --- G-2(16) --- A#2(24)
 noise_inst = percusion 1
 noise = D-#(0,9) F-#(4) D-#(6) --- F-#(12,A) === . D-#(20,9) F-#(24) D-#(28)
-dpcm_inst = inst
+dpcm_inst = dpcm instrument
 dpcm = D-4(0) C-4(4) --- D-4(12) C-4(16) --- C-4(24) D-4(28)
 exp5 = C-5(4) --- C#5(6) --- D-5(8) --- C-5(12) --- C#5(14) --- D-5(16) ---
 exp8 = ---
@@ -720,7 +722,7 @@ tri_inst = lead
 tri = C-3(0) --- D-3(6) --- F-3(12) . G-1(20) C-3(22) B-4(24) A-4(26) G-4(28) ---
 noise_inst = percusion 1
 noise = D-#(0,9) F-#(4) D-#(6) --- F-#(12,A) === . D-#(20,9) F-#(24) D-#(28)
-dpcm_inst = inst
+dpcm_inst = dpcm instrument
 dpcm = --- C-4(4) D-4(8) --- C-4(16) --- G#4(24) A-4(26) A#4(28)
 exp5 = F-4(0) G-4(4,D)
 exp8 = D-4(0) . --- . C-4(12) . --- . G-3(28)
@@ -735,7 +737,7 @@ tri_inst = lead
 tri = G-2(0) D-3(4) . --- C-3(24) C-3(28)
 noise_inst = percusion 1
 noise = D-#(0,9) F-#(4) D-#(6) --- F-#(12) D-#(16) F-#(20) D-#(24) F-#(28)
-dpcm_inst = inst
+dpcm_inst = dpcm instrument
 dpcm = --- D-4(4) D-4(8) D-4(10) D-4(14) ---
 exp5 = ---
 exp8 = --- . A-3(8) . ---
@@ -809,6 +811,7 @@ exp13 = --- . C-3(8) ---
 
 [pattern Lupin III theme:Pattern 2B]
 sq1 = === . G-3(8) . === . ---
+sq2_inst = lead 1
 sq2 = --- G-3(4) F-3(8) G-3(10) --- G-3(14) . ---
 tri_inst = lead
 tri = G-3(4) --- F-3(8) G-3(10) --- G-3(14) ---
@@ -1082,7 +1085,7 @@ sq1 = E-3(0,2) . --- A-3(16) . --- C-4(24) . --- C-4(32)
 sq2 = ---
 tri_inst = lead
 tri = B-3(30) G#3(33)
-dpcm_inst = inst
+dpcm_inst = dpcm instrument
 dpcm = C-4(0) C-4(3) --- C-4(9) C-4(12) --- D-4(18) . --- C-4(27) C-4(30) ---
 exp6 = ---
 exp7 = ---
@@ -1100,7 +1103,7 @@ tri_inst = lead
 tri = F-3(0) ---
 noise_inst = splash
 noise = F-#(0,4) F-#(3) === F-#(9) F-#(12) === F-#(18,5) === --- F-#(27) F-#(30) ===
-dpcm_inst = inst
+dpcm_inst = dpcm instrument
 dpcm = C-4(0) C-4(3) --- C-4(9) C-4(12) --- D-4(18) . --- G#4(27) A-4(30) A#4(33)
 exp5 = ---
 exp7 = F-6(6) . F-6(14) E-6(18) . E-6(28) C-6(30) . C-6(35)
@@ -1119,7 +1122,7 @@ tri_inst = lead
 tri = B-3(30) G#3(33)
 noise_inst = splash
 noise = F-#(0,4) === F-#(6) === F-#(12) === F-#(18,5) === F-#(24,4) === F-#(30,4) ===
-dpcm_inst = inst
+dpcm_inst = dpcm instrument
 dpcm = C-4(0) --- C-4(6) --- C-4(12) --- D-4(18) . C-4(24) --- D-4(30)
 exp6 = F-6(8,7) . F-6(14) E-6(18) . E-6(28,B) C-6(30,7) . C-6(35)
 exp7 = D#6(0) . D#6(15) D-6(18) . ---
@@ -1138,7 +1141,7 @@ tri_inst = lead
 tri = F-3(0) ---
 noise_inst = splash
 noise = F-#(0,4) F-#(3) === F-#(9) F-#(12) === F-#(18,5) === ---
-dpcm_inst = inst
+dpcm_inst = dpcm instrument
 dpcm = C-4(0) --- C-4(6) --- C-4(12) --- D-4(18) . C-4(24) D-4(27) D-4(30) D-4(33)
 exp5 = F-6(6) . E-6(20) . C-6(32)
 exp6 = D#6(0,9) . D#6(15) D-6(18) . ---
@@ -1158,7 +1161,7 @@ tri_inst = lead
 tri = B-3(0) --- G#3(6) --- B-3(12) --- F-3(18) ---
 noise_inst = splash
 noise = F-#(0,6)
-dpcm_inst = inst
+dpcm_inst = dpcm instrument
 dpcm = C-4(0) C-4(3) --- C-4(9) C-4(12) --- D-4(18) . ---
 exp5 = D#6(2) . D-6(20)
 exp7 = F-6(0) . E-6(18)
@@ -1173,7 +1176,7 @@ exp13 = A#2(0) --- A#2(3) . --- A#2(9) --- A#2(12) . --- G-2(18) --- G-2(21) . -
 sq1_inst = lead
 sq1 = A-3(4,3) G#3(7) A-3(10) G#3(13) A-3(16) A#3(19) A-3(22) G#3(25) A-3(28) G#3(31) A-3(34)
 sq2 = A-3(0) G#3(3) A-3(6) G#3(9) A-3(12) A#3(15) A-3(18) G#3(21) A-3(24) G#3(27) A-3(30) A#3(33)
-dpcm_inst = inst
+dpcm_inst = dpcm instrument
 dpcm = C-4(0) C-4(3) --- C-4(9) C-4(12) --- D-4(18) . --- C-4(27) C-4(30) ---
 exp5 = ---
 exp6 = A-5(0,A) . C-6(18)
@@ -1191,7 +1194,7 @@ sq1 = A#3(1) G#3(4) G-3(7) G#3(10) G-3(13) G#3(16) A-3(19) G#3(22)
 sq2 = G#3(0) G-3(3) G#3(6) G-3(9) G#3(12) A-3(15) G#3(18) . ---
 noise_inst = splash
 noise = --- . F-#(30,A) F-#(33)
-dpcm_inst = inst
+dpcm_inst = dpcm instrument
 dpcm = C-4(30) C-4(33)
 exp5 = A-5(2,9) . C-6(20)
 exp6 = F-6(0) . E-6(18)
@@ -1209,7 +1212,7 @@ sq1 = --- . D-4(18) . F-4(30) . ---
 sq2 = D-3(0,7) . F-3(18)
 noise_inst = splash
 noise = F-#(0,A) . ---
-dpcm_inst = inst
+dpcm_inst = dpcm instrument
 dpcm = A#4(0) . ---
 exp5 = F-6(0) . E-6(20)
 exp6 = ---
@@ -1227,7 +1230,7 @@ sq1 = A#4(0,5) . ---
 sq2 = E-3(0) . C-3(6) . A#2(12) . C-3(18) . D-3(24) . --- D-3(30) E-3(32) F-3(34)
 noise_inst = splash
 noise = F-#(30,A) F-#(33)
-dpcm_inst = inst
+dpcm_inst = dpcm instrument
 dpcm = C-4(30) C-4(33)
 exp5 = ---
 exp6 = A-5(0,5) . --- . A#5(18,5) . ---
@@ -1245,7 +1248,7 @@ sq1 = F-4(0,3) . --- E-4(18) . C-4(30)
 sq2 = A-3(0,7) . C-4(18)
 noise_inst = splash
 noise = F-#(0,A) . ---
-dpcm_inst = inst
+dpcm_inst = dpcm instrument
 dpcm = A#4(0) . ---
 exp5 = A-5(2,7) . --- . A#5(20) . ---
 exp6 = B-5(0,5) . --- . C-6(18,5)
@@ -1260,7 +1263,7 @@ exp13 = A#2(0) --- A#2(3) . --- A#2(9) --- A#2(12) . --- A-2(18) . --- A-2(27) -
 sq1_inst = lead
 sq1 = E-4(0) . D-4(18)
 sq2 = G-3(0) . F-3(12) . G-3(18,7)
-dpcm_inst = inst
+dpcm_inst = dpcm instrument
 dpcm = C-4(0) . C-4(6) . C-4(12) . A#4(18) . ---
 exp5 = B-5(2) . --- . C-6(20)
 exp6 = ---
@@ -1277,7 +1280,7 @@ sq1 = A-4(0,3) . D-5(6) . F-5(12) . --- F-5(18) . ---
 sq2 = --- A-0(3) === A-0(6) === C-1(9) === D-1(12) === E-1(15) === F-1(18) . ===
 noise_inst = splash
 noise = F-#(0,A) === F-#(6) === F-#(12) === F-#(18) F-#(21)
-dpcm_inst = inst
+dpcm_inst = dpcm instrument
 dpcm = C-4(0) C-4(3) --- C-4(9) C-4(12) --- C-4(18) C-4(21) --- C-4(27) C-4(30) ---
 exp5 = ---
 exp8 = ---
@@ -1291,7 +1294,7 @@ exp13 = A-2(0) . A#2(18)
 sq1_inst = lead
 sq1 = B-4(0) . E-5(6) . G-5(12) . --- G-5(18)
 sq2 = B-0(0) === A-0(3) === B-0(6) === D-1(9) === E-1(12) === F#1(15) === G-1(18)
-dpcm_inst = inst
+dpcm_inst = dpcm instrument
 dpcm = C-4(0) C-4(3) --- C-4(9) C-4(12) --- C-4(18) ---
 exp8 = D-5(0,9) . F-5(6) . A-5(12) . --- A#5(18)
 exp9 = ---
@@ -1305,7 +1308,7 @@ sq1 = === . ---
 sq2 = ===
 noise_inst = splash
 noise = F-#(0,4) F-#(3) === F-#(9) F-#(12) === F-#(18,5) === --- F-#(27) F-#(30) ===
-dpcm_inst = inst
+dpcm_inst = dpcm instrument
 dpcm = C-4(0) C-4(3) --- C-4(9) C-4(12) --- C-4(18) --- . C-4(30) ---
 exp8 = ---
 exp9 = D-5(2,6) . F-5(8) . A-5(14) . --- A#5(20)
@@ -1320,7 +1323,7 @@ sq1 = C#1(0,2) D-1(4) F-1(8) C#1(12) D-1(16) F-1(20) C#1(24) D-1(28) F-1(32)
 sq2 = C#2(0,2) D-2(4) F-2(8) C#2(12) D-2(16) F-2(20) C#2(24) D-2(28) F-2(32)
 noise_inst = splash
 noise = F-#(0,4) F-#(3) === F-#(9) F-#(12) === F-#(18,5) === E-#(24,1)
-dpcm_inst = inst
+dpcm_inst = dpcm instrument
 dpcm = C-4(0) . ---
 exp8 = A-4(0,4) === --- A-4(3) === --- A-4(9) === --- A-4(12,6) === --- A-4(18) === --- A-4(21) === --- A-4(27) === --- A-4(30,7) === ---
 exp9 = ---
