@@ -6,6 +6,7 @@ rows = 240
 speed = 1
 tempo = 150
 columns = 20 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+expansion = 64
 
 [instruments]
 dpcm instrument = 
