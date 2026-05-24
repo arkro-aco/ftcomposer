@@ -602,7 +602,15 @@ def load_ftc(filepath):
     if use_raw:
         s._macros = [l for l in raw_lines if l.startswith("MACRO")]
         s._insts = [l for l in raw_lines if l.startswith("INST") or l.startswith("KEYDPCM")]
-        inst_names = [l.split('"')[1] if '"' in l else f"Inst{i}" for i, l in enumerate(s._insts) if l.startswith("INST")]
+        # 从 INST 行本身解析 inst 索引 (不依赖 enumerate 位置)
+        inst_names = []
+        for l in s._insts:
+            if l.startswith("INST"):
+                idx = int(l.split()[1], 16) if len(l.split()) > 1 else 0
+                name = l.split('"')[1] if '"' in l else f"Inst{idx}"
+                while len(inst_names) <= idx:
+                    inst_names.append(f"Inst{len(inst_names)}")
+                inst_names[idx] = name
         s._extra_lines = [l for l in raw_lines if l.startswith("N163CHANNELS")]
         s._keydpcm_lines = []  # KEYDPCM 已在 insts 中, 不重复输出
 
@@ -1260,14 +1268,13 @@ if __name__ == "__main__":
                 for ch_name in CH_NAMES:
                     events = ch_events[ch_name]
                     if not events: continue
-                    inst_counts = {}
+                    first_inst = None
                     for _, inst, _ in events:
-                        if inst is not None: inst_counts[inst] = inst_counts.get(inst, 0) + 1
-                    if inst_counts:
-                        primary_inst = max(inst_counts, key=inst_counts.get)
+                        if inst is not None: first_inst = inst; break
+                    if first_inst is not None:
                         def_inst = CH_DEF_INSTS.get(ch_name, 0)
-                        if primary_inst != def_inst and primary_inst < len(inst_names):
-                            ftc_list.append(f"{ch_name}_inst = {inst_names[primary_inst].lower()}")
+                        if first_inst != def_inst and first_inst < len(inst_names):
+                            ftc_list.append(f"{ch_name}_inst = {inst_names[first_inst].lower()}")
                     note_strs = []
                     prev_row = -1
                     for row, inst, note_str in events:
