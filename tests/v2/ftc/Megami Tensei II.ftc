@@ -1,0 +1,142 @@
+[song]
+title = Explorer
+project_title = Megami Tensei II
+author = Tsukasa Masuko
+rows = 160
+speed = 1
+tempo = 150
+columns = 13 3 3 3 3 3 3 3 3 3 3 3 3 3
+copyright = 1990 Atlus, Namco
+expansion = 16
+
+[instruments]
+guitar = vol:4,4,3,2,0 duty:1
+noise kick = vol:5,5,5,4,3,3,3,3,2,2,2,2,1,1,1,1,0
+noise snare = vol:7,6,6,6,6,6,6,6,6,6,6,6,6,5,5,5,5,5,5,5,5,5,5,5,5,4,4,4,4,4,4,4,4,4,4,4,4,3,3,3,3,3,3,3,3,3,3,3,3,2,2,2,2,2,2,2,2,2,2,2,2,1,1,1,1,1,1,1,1,1,1,1,1,0 loop:0
+tri drums = vol:4,3,3,3,3,3,3,3,3,3,3,3,3,2,2,2,2,2,2,2,2,2,2,2,2,1,1,1,1,1,1,1,1,1,1,1,1,0 loop:0 arp:0,-4
+arpeggio = 
+bass = 
+lead = 
+lead echo = 
+
+[raw]
+MACRO       0    0    5    5   0 : 5 5 4 4 3 3 2 2 1 1 0 0 0 0 0 2 2 2 1 1 1 0
+MACRO       0    1   -1   -1   0 : 5 0
+MACRO       0    2   -1   -1   0 : 8 8 7 6 5 4 3 3 2 2 1 1 0
+MACRO       0    3   -1   -1   0 : 15 15 0
+MACRO       1    0   -1   -1   0 : 0 -4
+MACRO       2    0   -1   -1   0 : -1
+MACRO       4    0   -1   -1   0 : 1
+MACRON163       0    0   -1   -1   0 : 4 4 3 2 0
+MACRON163       0    1   -1   -1   0 : 5 5 5 4 3 3 3 3 2 2 2 2 1 1 1 1 0
+MACRON163       0    2    0    0   0 : 7 6 6 6 6 6 6 6 6 6 6 6 6 5 5 5 5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1 1 1 0
+MACRON163       0    3    0    0   0 : 4 3 3 3 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1 1 1 0
+MACRON163       2    0   -1   -1   0 : -4
+N163CHANNELS    4
+INST2A03   0     0  -1   0  -1   0 "Guitar"
+INST2A03   1     1  -1  -1  -1  -1 "Noise Kick"
+INST2A03   2     2  -1  -1  -1  -1 "Noise Snare"
+INST2A03   3     3   0   0  -1  -1 "Tri Drums"
+INSTN163   4     0  -1  -1  -1  -1  16  32   1 "Arpeggio"
+INSTN163   5     1  -1  -1  -1  -1  32   0   1 "Bass"
+INSTN163   6     2  -1  -1  -1  -1  32  64   1 "Lead"
+INSTN163   7     3  -1   0  -1  -1  32  64   1 "Lead Echo"
+
+[track "Explorer"]
+rows = 160
+speed = 1
+tempo = 150
+
+[pattern Pattern 00]
+sq1 = F#2(0) . F#2(20) . === . --- . E-2(50) . === . --- . D-2(80) . === . --- . D-2(110) . === . --- . E-2(140)
+sq2_inst = guitar
+sq2 = C#2(0) . C#2(20) . === . --- . B-1(50) . === . --- . A-1(80) . === . --- . A-1(110) . === . --- . B-1(140)
+
+[pattern Pattern 01]
+sq1 = D-2(0) . D-2(20) . === . --- . E-2(51) . D-2(80) . D-2(100) . === . --- . F-2(130)
+sq2_inst = guitar
+sq2 = A-1(0) . A-1(20) . === . --- . B-1(51) . A-1(80) . A-1(100) . === . --- . C#2(131)
+tri_inst = tri drums
+tri = C-3(0) . --- . C-3(20) . --- . C-3(40) . --- . C-3(60) . --- . C-3(80) . --- . C-3(100) . --- . C-3(120) . --- . C-3(140) . ---
+noise_inst = noise kick
+noise = E-#(0) . --- . E-#(20) . --- . E-#(40) . --- . E-#(60) . --- . E-#(80) . --- . E-#(100) . --- . E-#(120) . --- . E-#(140) . ---
+exp5_inst = bass
+exp5 = F#2(0) . F#2(10) . F#2(20) . F#2(30) . F#2(40) . F#2(50) . F#2(60) . E-2(70) . D-2(80) . D-2(90) . D-2(100) . D-2(110) . D-2(120) . D-2(130) . E-2(140) . E-2(150)
+exp6_inst = arpeggio
+exp6 = F#5(0) --- . C#6(10) --- . A-5(20) --- . F#5(30) --- . B-5(40) --- . G#5(50) --- . E-5(60) --- . A-5(70) --- . F#5(80) --- . D-5(90) --- . A-5(100) --- . F#5(110) --- . D-5(120) --- . G#5(130) --- . E-5(140) --- . B-4(150) ---
+exp7_inst = lead
+exp7 = F-4(0) . B-4(100) . A-4(110) . G#4(120) . F#4(130) . E-4(140) . G#4(150)
+exp8_inst = lead echo
+exp8 = F-4(8) . C#5(23) . B-4(108) . A-4(118) . G#4(128) . F#4(138) . E-4(148) . G#4(158)
+
+[pattern Pattern 02]
+sq1 = F#2(0) . F#2(20) . === . --- . E-2(50) . === . --- . D-2(80) . === . --- . D-2(110) . === . --- . E-2(140)
+sq2_inst = guitar
+sq2 = C#2(0) . C#2(20) . === . --- . B-1(50) . === . --- . A-1(80) . === . --- . A-1(110) . === . --- . B-1(140)
+tri_inst = tri drums
+tri = C-3(0) . --- . G#3(20) . --- . C-3(40) . --- . C-3(50) . --- . G#3(60) . --- . C-3(80) . --- . G#3(100) . --- . C-3(120) . --- . C-3(130) . --- . G#3(140) . ---
+noise_inst = noise kick
+noise = E-#(0) . E-#(5) . E-#(10) . E-#(15) . 7-#(20) . E-#(30) . E-#(35) . E-#(40) . E-#(45) . E-#(50) . E-#(55) . 7-#(60) . E-#(70) . E-#(75) . E-#(80) . E-#(85) . E-#(90) . E-#(95) . 7-#(100) . E-#(110) . E-#(115) . E-#(120) . E-#(125) . E-#(130) . E-#(135) . 7-#(140) . E-#(150) . E-#(155)
+exp5_inst = bass
+exp5 = --- D-2(1) . D-2(10) . D-2(20) . D-2(30) . D-2(40) . E-2(50) . E-2(60) . E-2(70) . D-2(80) . D-2(90) . D-2(100) . D-2(110) . D-2(120) . C#2(130) . C#2(140) . C#2(150)
+exp7_inst = lead
+exp7 = D#4(0) . C#4(30)
+exp8_inst = lead echo
+exp8 = D#4(8) . F#4(18) . C#4(38) . C#4(148)
+
+[pattern Pattern 03]
+noise = ---
+exp5 = ---
+exp7_inst = lead
+exp7 = G#3(0) . B-3(30) . C#4(60) . D-4(90) . E-4(120) . F#4(140)
+exp8_inst = lead echo
+exp8 = G#3(8) . B-3(14) . B-3(38) C#4(42) . C#4(68) . D-4(98) E-4(102) . E-4(128) F#4(132) . F#4(148) G#4(152)
+
+[pattern Pattern 04]
+exp7_inst = lead
+exp7 = G#4(0) . A-4(30) . G#4(60) . B-4(80) . A-4(110)
+exp8_inst = lead echo
+exp8 = G#4(8) . A-4(38) . G#4(68) . B-4(74) . B-4(88) A-4(92) . A-4(118) . G#4(148)
+
+[pattern Pattern 05]
+exp7_inst = lead
+exp7 = F-4(0) . B-4(80) . A-4(90) . G#4(100) . A-4(110) . B-4(120) . C#5(130) . B-4(140) . G#4(150)
+exp8_inst = lead echo
+exp8 = F-4(8) . C#5(23) . B-4(88) . A-4(98) . G#4(108) . A-4(118) . B-4(128) . C#5(138) . B-4(148) . G#4(158)
+
+[pattern Pattern 06]
+exp7_inst = lead
+exp7 = F#4(0) . F#4(26)
+exp8_inst = lead echo
+exp8 = F#4(8) . F#4(34) . C#5(48) . C#5(148)
+
+[pattern Pattern 07]
+exp7_inst = lead
+exp7 = G#4(0) . D-5(80) . A-4(90) . F#4(100) . A-4(110) . D-5(120) . E-5(130) . D-5(140) . A-4(150)
+exp8_inst = lead echo
+exp8 = G#4(8) . E-5(23) . D-5(88) . A-4(98) . F#4(108) . A-4(118) . D-5(128) . E-5(138) . D-5(148) . A-4(158)
+
+[pattern Pattern 08]
+exp7_inst = lead
+exp7 = C#5(0) . C#5(18) . C-5(36) C#4(40) . C#4(54) . D-5(102) . F-4(134)
+exp8_inst = lead echo
+exp8 = C#5(8) . C#5(26) . C-5(44) C#4(48) . C#4(62) . D-5(88) . D-5(110) . F-4(128) . F-4(142)
+
+[pattern Pattern 09]
+exp7 = ===
+exp8_inst = lead echo
+exp8 = F#5(8) . ===
+
+[order]
+Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 00 * 2
+Pattern 00:Pattern 00:Pattern 01:Pattern 01:Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 00 * 2
+Pattern 00:Pattern 00:Pattern 01:Pattern 01:Pattern 00:Pattern 00:Pattern 01:Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 00 * 4
+Pattern 00:Pattern 00:Pattern 02:Pattern 02:Pattern 00:Pattern 01:Pattern 01:Pattern 01:Pattern 01:Pattern 00:Pattern 00:Pattern 00:Pattern 00 * 1
+Pattern 00:Pattern 00:Pattern 02:Pattern 02:Pattern 00:Pattern 01:Pattern 01:Pattern 02:Pattern 02:Pattern 00:Pattern 00:Pattern 00:Pattern 00 * 1
+Pattern 00:Pattern 00:Pattern 02:Pattern 02:Pattern 00:Pattern 01:Pattern 01:03:03:Pattern 00:Pattern 00:Pattern 00:Pattern 00 * 1
+Pattern 00:Pattern 00:Pattern 02:Pattern 02:Pattern 00:Pattern 01:Pattern 01:04:04:Pattern 00:Pattern 00:Pattern 00:Pattern 00 * 1
+Pattern 00:Pattern 00:Pattern 02:Pattern 02:Pattern 00:Pattern 01:Pattern 01:05:05:Pattern 00:Pattern 00:Pattern 00:Pattern 00 * 1
+Pattern 00:Pattern 00:Pattern 02:Pattern 02:Pattern 00:Pattern 01:Pattern 01:06:06:Pattern 00:Pattern 00:Pattern 00:Pattern 00 * 1
+Pattern 00:Pattern 00:Pattern 02:Pattern 02:Pattern 00:Pattern 01:Pattern 01:07:07:Pattern 00:Pattern 00:Pattern 00:Pattern 00 * 1
+Pattern 01:Pattern 01:Pattern 02:Pattern 02:Pattern 00:Pattern 02:Pattern 00:08:08:Pattern 00:Pattern 00:Pattern 00:Pattern 00 * 1
+Pattern 02:Pattern 02:03:03:Pattern 01:03:Pattern 02:09:09:Pattern 01:Pattern 01:Pattern 01:Pattern 01 * 1

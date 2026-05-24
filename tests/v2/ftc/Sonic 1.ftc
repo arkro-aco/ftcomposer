@@ -1,0 +1,1189 @@
+[song]
+title = 01. Title Theme
+project_title = Sonic 1 OST
+author = Covers by How2Bboss
+rows = 240
+speed = 1
+tempo = 150
+columns = 20 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+expansion = 64
+
+[instruments]
+inst = 
+hi hat = vol:7,7,6,2,1,0
+longer noise = vol:7,7,6,3,3,2,1
+
+[raw]
+MACRO       0    0   -1   -1   0 : 7 7 6 2 1 0
+MACRO       0    1   -1   -1   0 : 7 7 6 3 3 2 1
+INST2A03   0    -1  -1  -1  -1  -1 "DPCM Instrument"
+KEYDPCM   0   4   0     2  15   0     0  -1
+KEYDPCM   0   4   2     3  15   0     0  -1
+KEYDPCM   0   4   4     0  14   0     0  -1
+KEYDPCM   0   4   5     0  15   0     0  -1
+KEYDPCM   0   4   6     1  15   0     0  -1
+INST2A03   1     0  -1  -1  -1  -1 "Hi hat"
+INST2A03   2     1  -1  -1  -1  -1 "Longer Noise"
+
+[dpcm]
+Drum 1 = 00 30 FD FF FF 7F B5 02 00 F0 01 00 E9 16 20 FD FF FF 7F 00 00 12 A8 4B FD AF 82 A8 56 95 44 D5 5F FF FF AA AA 5F D5 B5 14 44 E9 16 81 7C 01 00 00 D6 2F E1 2F D0 22 BB FB 6E BB 55 AD 96 92 24 42 AA 48 C8 FD BA FF FF 57 25 50 AB 2C 50 25 52 05 00 4A 40 6B BB BB 42 7F A2 52 F7 FF FF D8 2D 00 00 A2 7E BF D5 4A 6A AB AA BA AA AA AE 48 2A 05 48 DD 6A 5B 90 92 10 41 60 7F 95 6E DB 56 FD FF 96 CA AE AA 5A 95 48 25 00 B4 FF 57 80 16 42 AA EC 5A 37 74 0F 02 65 2B 40 FB E9 92 FE 7F 49 5B 5F DD 56 2A D4 8A 2A AB 4A 12 00 5B 52 55 55 AA AA DA AA 15 82 2A BB 2D F5 DE 5E 41 4A 35 51 5F ED ED 2A E9 9F AA 94 88 9D BA 45 D0 AE 20 0A 52 09 A9 B4 3B 51 57 BC AB AB 4D 6D 7B 29 7F 1A 21 A5 7A 57 EA 45 74 03 48 32 D5 9B A6 FA 13 20 50 A5 AA AA AA AA AA 55 AB 96 BA B7 A5 AA D4 D6 5D AD DA EA 02 3B AA 21 15 5E 41 AF 24 5B 10 E9 26 75 15 FF 01 89 92 B6 DA AD BE A6 56 AB 5A 91 76 4A B5 AB 3D 11 0A AA 0B 54 C9 5E 49 55 55 2A B5 5D 8A AA 57 EC 52 5B AB AA AA AA AA 92 AA D5 37 49 BD 45 89 B8 78 A5 36 A5 56 23 89 1A 70 8B DA AB 89 D6 54 A9 B6 74 A7 B7 55 91 AA 5B AA 92 AA 5A A9 4A 9E 68 52 AD 4A A9 6A 6D 49 A2 3B A9 42 F9 6A B5 AB 48 B7 A4 52 77 2B 52 7B A5 AA AA AA AA 5A A1 2A 49 DB 94 DA 24 95 4A 2B AA 55 5D 55 B2 52 5B 6B 9A B4 AE 5A D1 B6 15 49 C5 5D 29 DA 56 A9 A5 4A 52 A9 48 5B AF 92 AA DA 52 2A B5 4D B5 4A DD 25 AB A4 D6 6A B5 64 55 25 75 AA 92 B6 4A 49 AA AA AA AA D6 15 55 52 D5 94 6A AD 96 EC A9 A6 54 6B A5 AB 54 7B 53 4D 64 55 15 54 55 BD 49 A8 B5 54 4A D5 2A 6D D5 4A 5A 65 55 55 3D 61 AB 2D B1 AD 9A 5A 25 5D A9 B6 AA 52 2A A9 56 A2 56 25 D5 96 DA 89 A4 AA AA AA AA AA AA 55 B7 AD 26 D5 AA 56 6A AB C8 5D 42 6B AA 0A D9 AB 14 55 55 55 A9 96 AA D4 56 A9 55 55 B5 55 91 6A B5 AD 64 5B 55 A9 5A AD 10 D5 DA AA DA AA 84 50 5D 95 95 A4 AB 2A 55 B5 B6 89 D8 5E 55 AD AA AA AA AA AA AA 55 55 55 55 35 A5 AA 54 49 57 49 95 36 95 56 5A 95 54 AD AA 5A 53 57 95 EA AA 92 95 B4 55 6D 95 52 B5 AA 56 A5 AA 2A B1 2B A9 52 55 29 A9 6D 55 52 55 AB 52 5F 55 A5 55 AD AA 56 AB 54 55 2B A9 AA AA AA AA AA AA 52 56 A2 6A 55 A9 AA AA 56 6A 95 AA DA AA B6 92 AA AA 56 A9 DA AA B4 AA 56 A5 AA 54 D5 AA 2A AD 2A 49 A5 AA 55 A5 4A 95 B6 6A 55 55 55 55 B5 DA 5A A9 AA 55 6A AB 52 95 AA AA A4 AA 2A A9 AA 5A 55 55 55 55 55 A5 6A 55 A5 52 AD B5 AA A5 56 55 AB 52 DA 2A A3 B6 95 54 AD 6A A9 52 AD 0A D5 B6 92 4A 59 29 D5 AA 5A 49 B5 2A AD AF 52 A5 D5 AA 5A 55 A5 AA 4A 5A 15 D9 2A A9 AA AA AA AA AA 56 55 56 55 55 55 55 AD AA 5A B5 AA 54 B5 AA 92 B6 A6 A2 EA AA 2A A9 AD AA 52 55 A9 94 56 55 55 AA 54 6A 6D 55 AD 94 DA 2D AD AA 55 5A A9 AA 4A 55 55 54 AD 4A 52 D5 AA AA AA 5A 55 69 6D A9 56 55 55 A5 DA AA AA AA AA AA AA 4A D5 D4 AA 52 D5 4A 55 AD D2 4A A9 6A 55 54 AA AA AA 56 A5 AA D4 6A 55 6D 55 AB 92 D6 56 55 55 55 55 95 AA AA 4A A5 54 A9 55 AA 5A 95 AA AA AA 55 55 AD A5 AA D5 AA 2A 55 59 AB 4A 55 6D A9 2A 55 55 A5 AA AA 6A 55 55 55 55 D5 A4 54 55 AD 4A AA AA AA AA AA 56 55 55 D5 D5 5A 55 55 55 A5 5A 55 A5 CA 54 A5 AC 6A 25 A9 AA AA AA AA AA 4D 55 55 B5 56 A5 5A 55 2D 55 AB AA 2A 55 55 B5 2A 55 D5 92 5A 55 55 55 55 55 55 55 55 A9 52 69 55 A9 AA AA AA 54 AB B5 56 55 B5 AA D2 5A 55 55 55 55 AA CA AA 52 4A 55 55 55 95 AA AA AA AA AA 55 55 B5 55 55 55 D5 AA AA 54 55 55 B5 AA AA 54 5A 55 55 55 AB 52 55
+Drum 1 lower = 80 FF FF 77 00 00 22 81 EC 52 FF AB 22 A2 5A 55 89 52 D5 5F FF FF 7F 2B 11 92 EA 45 84 7C 01 00 00 6A F5 0B BA AA AA AA AA EA 0B B4 41 BB BB B7 ED 2E 55 5B 95 24 45 42 9A 48 22 F7 AD FF 7F EF 55 09 54 AB B4 40 55 89 54 01 80 4A 40 AB DD FA 89 F4 47 AA B4 FE FF 7F 61 B7 00 00 28 AA DF AF D5 2A AA BD 6A 2B 4A 2A 05 48 55 55 55 55 55 ED AA 6D 03 29 29 88 08 E8 5F 55 B6 6D 6B B5 7F BF A5 B2 AE 2A 6B 55 22 55 22 00 ED 7F 57 00 57 10 A9 AA AD D6 25 F5 15 22 64 B5 00 E9 AF 76 C8 FF 5F 49 5B BB D5 5B A9 42 B5 C8 4A AB 4A 49 00 AC AA AA AA AA 6A 29 A9 AD 6A 25 42 2A ED B6 54 BF ED 15 92 4A 2D 51 7B B5 B7 AD 92 FE A9 2A 95 08 6F AA 1B 49 EA 4A 88 44 32 49 A4 D4 EE 12 75 25 BF DA 6A 4B B6 BB 8B FC A6 11 52 A9 DA 57 6A 2B 4A 2F 40 24 4D 55 55 55 55 55 77 69 A9 BF 10 02 54 95 AA 5A B5 AA A5 EE B6 95 AA 52 5B BD D5 AA D6 BA 12 BA A8 85 54 E1 15 F4 AA 48 5B 10 C9 97 54 57 74 3F 50 92 A4 B6 5A B7 7A 5B 5A B5 A9 56 A8 B5 52 D5 BA F6 12 A1 84 5A AB AA 0A 55 55 55 55 51 15 BB A5 54 55 95 4A B5 5B 89 AC 76 C3 2E D5 D6 AA 4A AA 5A FD 92 52 3F 49 8A B4 E2 8E EA 92 AA B5 44 C2 16 70 8B EA B5 26 A9 2D 55 AA B6 74 A7 75 57 55 A4 EA 96 2A A5 6A 6A A5 2C E9 89 AA AA AA AA AA 96 54 AD 4A A9 AA AD 95 84 BA 96 B4 44 EE 6A B5 B5 92 5C 4B 2A D5 DE 4A 51 BB 95 AA 16 A9 AA 48 ED 54 6A 4B 52 A9 D4 8A 6A 95 5D 55 C9 2A B5 B5 A6 25 AD AD 5A 49 DB 56 A4 52 F4 55 8A D6 56 A9 5A 55 55 55 55 95 AA 92 54 AA 48 5B 7B 4A AA C9 AD 94 4A 6D 53 B5 4A D5 A7 D4 4A AA B5 5A AD 64 55 A5 D4 A6 2A A9 AD A8 49 5A 57 54 25 55 2D A9 6A AB 16 F5 A5 9A 52 B5 55 B5 2A D9 6E 53 2B 94 55 55 42 55 65 BB AA 6A AB AA 8A 90 6A AB 94 4A D5 2A 6D 4D 2D A5 55 5A 53 69 AF 50 AD B6 C4 DA AA A9 56 51 57 A9 D5 AA 4A A9 92 6A 95 A8 55 25 D5 96 5A 27 52 AA AA AA 55 6B B7 AA 52 B5 6A 95 6A AB 48 77 A1 B4 25 AD 90 F6 AA AA AA 52 55 55 52 35 D5 54 AA 96 AA D4 5A A5 56 55 55 6B 55 A4 6A D5 AE 92 76 55 95 AA 5A 2B 11 55 5B AB AA AD 2A 08 65 57 95 55 52 AD AA 54 55 AD 6B 21 DA 5D 55 AD AA AA 6A 55 55 55 55 B5 94 AA 4A 53 D4 55 51 55 55 55 55 55 95 D6 54 6A A5 55 49 55 AB AA 5A 55 5B 55 A9 AD AA 58 25 6D 55 6D 95 52 4D AB AA 55 A9 AA 2A B4 AD A4 4A 55 55 92 6A 5B 55 52 55 AD 4A ED 56 55 6A 55 AB AA 56 AB 52 55 B5 4A AA AA 2A 4D 69 25 55 55 55 55 55 A9 5A 55 AA AA AA 56 A9 56 A9 AA B5 AA AD 94 AA 2A 6B A5 AA AD 2A AD AA 56 A5 AA 52 55 AD AA 4A AB 2A 52 A5 AA 56 95 AA 54 A9 AD 5A 55 55 55 55 55 AB AD 95 AA 6A 4D 6A AB 52 55 AA CA 4A A9 2A AB AA AA AA AA 2A A9 AA 6A 55 55 A9 5A 55 A5 52 AD D5 AA 5A 6A 55 D5 AA 54 DA 2A 4D 5A 57 49 55 AB 5A A9 52 B5 4A 52 5B 2B A9 52 56 49 55 AB 5A A5 54 AB 52 EB AB 54 A5 D5 AA 6A AB AA 54 AA 56 55 AA AA 94 55 45 55 55 55 55 55 55 55 3A 55 BD 0B E0 54 55 55 55 A5 AA 2A 55 55 55 55 B5 CA AA AA AA 95 B6 2A AD 56 55 AD 2D DA 9A 56 55 AD AA
+Kick Sonic = 3C F8 03 72 80 EB 01 9E 00 FC 87 7F E0 FF FF 00 FE FF 9F FF C7 2B D3 1F FE FF FF 91 7C 01 00 00 00 00 00 00 68 21 25 F0 49 6D A5 EC 92 AD 7B 6A 6B 77 F5 DE 6E 7D DF D6 DD D6 DF DA 56 BB BE B2 AD 6A A9 59 A5 AA AA A4 4A 2A A4 14 A5 12 A5 40 52 92 24 48 29 89 92 50 4A 92 AA 94 54 A5 AA 50 55 D5 AA EA AB 6A B5 D6 5A AB B5 DE DA 5A 6B AD B6 EA 37 D5 56 AB 55 AD 55 D5 AA 5E 55 55 4B 95 55 55 6A A5 AA AA 50 95 2A 55 A9 4A 55 29 B5 52 AA 89 56 55 A9 AA AA B0 54 55 B5 54 55 B5 54 55 B5 4A B5 B4 52 55 53 55 A5 AA 52 53 55 A9 2A 55 55 25 AB 8A 6A 55 55 A9 B6 54 B5 AA 5A A5 6D A5 6A 9B A6 B6 97 F8 AA AD D2 56 B5 AC AA 55 55 55 55 4B B2 AA AA 4A 2D 55 55 A5 96 B4 4A 69 55 AA 52 65 95 A0 4B AA AA AA 4A 55 2B 55 55 69 35 D1 55 AA 54 55 A5 55 55 55 AD 6A A9 55 AD D4 9A 56 A5 55 AB AA EA 55 D5 52 D5 4A 55 55 55 55 69 55 55 55 5A 55 6A 55 55 5A 55 D5 4A AD AA 55 55 55 B5 52 55 55 55 A5 AA 52 2B 55 55 55 A9 55 AA AA AA AA 50 4D A9 AA D2 AA 54 AD D4 54 4B 4B B5 52 35 D5 2A D5 AA 9A 9A 5A 55 55 55 55 65 53 55 55 35 D5 AA AA 97 56 55 55 55 55 55 2B D9 A6 54 2B AD AA 9A 6A AA AA AA 52 E5 4A A9 D6 52 55 AD 94 AD 54 55 A5 56 AA 68
+Snare Sonic = FF FF 3F 00 00 C0 70 06 11 F7 FF ED 7C FC 7F 0A 00 00 00 00 80 FF FF FF 01 F6 FF FF 07 00 00 00 C0 F8 FF E3 FF FF 1F 00 00 C0 FF 01 20 F6 FF FF 1F 00 7C 0F 00 10 00 04 FC FF FF FF 0F 00 FE 79 00 00 00 FC FF 3F 00 C0 FF FF FF 10 00 FF 07 00 00 F8 FF FF 00 C8 07 FF 3F 00 00 F8 FF F8 7F 33 00 60 F0 B9 FF 0F 00 80 3F C2 FF 22 9F 07 24 F0 FF 0B 1E 00 00 FE BF 1F BE 81 F0 0F 00 C0 FF FF 1F 01 20 E0 FF DF 09 0B 00 DA 3F FF 43 02 84 FB 03 E0 FF FF 18 00 00 FE FF 3B 00 00 F8 FF FF 17 00 00 FE FF 0F 00 60 FF 9D 01 E0 0F FF 23 10 08 F8 FF FF F1 00 00 F8 FF CF 60 00 1E FF 78 00 E8 FF 1F 06 00 E5 FE FF 00 C0 C8 07 E7 1F 38 0C FE F7 1A 80 68 F3 07 C0 EF 5F 07 0E 04 C8 EF EB 3F 0F 00 90 FF 03 86 F5 6F 40 EC F2 0B FC 43 80 8E 39 D2 FF 45 47 08 CE E2 3F 4F C0 03 35 06 FB B5 0C BC FC 7B 10 30 FC 8E 1F 01 EA 3A 18 FF 19 4C 7F C6 01 C0 D7 D9 8F B3 C0 A8 CB 1F F0 C8 14 1B FD 38 40 3F DF A1 6B 03 1E C4 06 B6 7C FF 18 30 32 76 9F 22 D9 8E C3 02 64 FF 87 97 35 C1 9E 3E 28 04 FE 0C 26 FF 99 50 AF D9 E4 33 08 90 C7 7F 26 0A 6D F6 6B 08 FC 59 A5 A3 09 A3 28 E7 F0 F1 BB 02 BF 00 F2 5F 0A 89 CF 2B 70 78 AE A7 AB 00 B9 FA 41 2E 2E 64 F7 6E 0B 01 7A 2E 9F 2B 60 F2 54 EA 07 1F C4 ED D9 A4 A0 B5 32 DA 0C 2F 7E C1 54 2B 2A BF 38 A4 A5 59 9A AB 54 25 B3 7D 35 81 E5 07 56 55 99 6C D4 16 AF 6E 6D 64 5A 2A 54 A3 8B 2D 4B 6A B6 2E 52 95 6F 21 BB AA A6 2A 94 CA 2E 95 B5 07 15 1D A7 ED A5 0A A9 A6 A9 AA 6F A3 42 D3 12 D5 AB 2C A9 ED A1 68 FB 92 A0 9A 96 AE 2F 95 90 6A FA 60 D3 BE 34 1A C8 AA BA 2A AB B2 7A 05 55 CA 66 5F 25 90 53 3B BB 48 D5 58 AB A7 29 68 B4 EA 67 28 33 D2 71 5F 99 28 AE E2 AA AB 90 AA FA 2D 2D 82 65 EE 95 09 B6 94 2B AF 81 55 AB EA 65 A6 B0 A2 5A 55 65 95 2A AD AA A9 56 5A DA BA 81 52 76 95 D5 BA 05 D3 AC 4A 55 4B 55 55 DF 34 48 D3 4A B5 AA AA 54 95 6A 95 59 55 93 B5 52 4D ED 16 AA 4A 95 AA 59 53 55 A9 66 65 25 AD
+
+[keydpcm]
+Inst = 4,0=Kick Sonic,15,0
+Inst = 4,2=Snare Sonic,15,0
+Inst = 4,4=Drum 1,14,0
+Inst = 4,5=Drum 1,15,0
+Inst = 4,6=Drum 1 lower,15,0
+
+[track "01. Title Theme"]
+rows = 240
+speed = 1
+tempo = 150
+
+[pattern 01. Title Theme:Pattern 00]
+dpcm_inst = inst
+dpcm = D-4(0) . D-4(15) . D-4(30)
+
+[pattern 01. Title Theme:Pattern 01]
+noise_inst = hi hat
+noise = A-#(0,8) . --- . A-#(15) . A-#(30) . --- . A-#(45) . A-#(60) . --- . A-#(75) . A-#(90) . --- . A-#(105) . A-#(120) . --- . A-#(135) . A-#(150) . --- . A-#(165) . A-#(180) . --- . A-#(195) . A-#(210) . --- . A-#(225)
+dpcm_inst = inst
+dpcm = C-4(0) . D-4(15) . C-4(30) . D-4(45) . C-4(60) . D-4(75) . C-4(90) . D-4(105) . C-4(120) . D-4(135) . C-4(150) . D-4(165) . C-4(180) . D-4(195) . C-4(210) . D-4(221) D-4(225) . D-4(236)
+exp8 = C#5(15) . --- . C#5(45) . --- . D-5(60) . --- B-4(82) . --- . C#5(120) . --- . C#5(135) . --- . C#5(150) . --- . A-4(165) . --- . G-4(180) . --- . B-4(202) . ---
+exp9 = A-2(0) . --- . A-2(15) . --- . E-2(30) . --- . E-2(45) . --- . G-2(60) . F#2(82) . G-2(98) . F#2(105) . A-2(120) . --- . A-2(135) . --- . E-2(150) . --- . E-2(165) . --- . D-3(180) . C#3(202) . D-3(218) . C#3(225)
+exp10 = E-5(0,C) . --- . E-5(15) . --- . C#5(30) . --- . C#5(45) . --- . D-5(60) . --- D-5(82) . --- . E-5(120) . --- . E-5(135) . --- . C#5(150) . --- . C#5(165) . --- . G-5(180) . --- . G-5(202) . ---
+exp11 = C#5(0,C) . --- . C#5(15) . --- . A-4(30) . --- . A-4(45) . --- . B-4(60) . --- B-4(82) . --- . C#5(120) . --- . C#5(135) . --- . A-4(150) . --- . A-4(165) . --- . D-5(180) . --- . D-5(202) . ---
+exp12 = C#5(15) . --- . C#5(45) . --- . D-5(60) . --- B-4(82) . --- . C#5(120) . --- . C#5(135) . --- . C#5(150) . --- . A-4(165) . --- . G-4(180) . --- . B-4(202) . ---
+
+[pattern 01. Title Theme:Pattern 02]
+noise_inst = longer noise
+noise = A-#(0) . --- . A-#(15) . A-#(30) . --- . A-#(45) . A-#(60) . A-#(68) . --- . A-#(90) . --- . A-#(105) . ---
+dpcm_inst = inst
+dpcm = C-4(0) . D-4(15) . C-4(30) . D-4(45) . C-4(60) . D-4(68) . --- . D-4(90) . --- . C-4(105) . ---
+exp8 = A-4(0) . --- . C#5(15) . --- . A-5(30) . --- . E-5(45) . --- . G#5(68) . A-5(90) . ---
+exp9 = --- . A-1(15) . --- . A-1(45) . --- . G#2(68) . A-2(90) . --- . A-1(105)
+exp10 = E-5(0) . --- . E-5(30) . --- . D#5(68) . E-5(90) . --- . A-1(105,7)
+exp11 = C#5(0) . --- . C#5(30) . --- . C-5(68) . C#5(90) . --- . A-1(105,7)
+exp12 = A-4(0) . --- . C#5(15) . --- . A-5(30) . --- . E-5(45) . --- . G#5(68) . A-5(90) . ---
+
+[order 01. Title Theme]
+01. Title Theme:Pattern 00:01. Title Theme:Pattern 00:01. Title Theme:Pattern 00:01. Title Theme:Pattern 00:01. Title Theme:Pattern 00:01. Title Theme:Pattern 00:01. Title Theme:Pattern 00:01. Title Theme:Pattern 00:01. Title Theme:Pattern 00:01. Title Theme:Pattern 00:01. Title Theme:Pattern 00:01. Title Theme:Pattern 00:01. Title Theme:Pattern 00:01. Title Theme:Pattern 00:01. Title Theme:Pattern 00:01. Title Theme:Pattern 00:01. Title Theme:Pattern 00:01. Title Theme:Pattern 00:01. Title Theme:Pattern 00:01. Title Theme:Pattern 00 * 1
+01. Title Theme:Pattern 01:01. Title Theme:Pattern 01:01. Title Theme:Pattern 01:01. Title Theme:Pattern 01:01. Title Theme:Pattern 01:01. Title Theme:Pattern 01:01. Title Theme:Pattern 01:01. Title Theme:Pattern 01:01. Title Theme:Pattern 01:01. Title Theme:Pattern 01:01. Title Theme:Pattern 01:01. Title Theme:Pattern 01:01. Title Theme:Pattern 01:01. Title Theme:Pattern 01:01. Title Theme:Pattern 01:01. Title Theme:Pattern 01:01. Title Theme:Pattern 01:01. Title Theme:Pattern 01:01. Title Theme:Pattern 01:01. Title Theme:Pattern 01 * 1
+01. Title Theme:Pattern 02:01. Title Theme:Pattern 02:01. Title Theme:Pattern 02:01. Title Theme:Pattern 02:01. Title Theme:Pattern 02:01. Title Theme:Pattern 02:01. Title Theme:Pattern 02:01. Title Theme:Pattern 02:01. Title Theme:Pattern 02:01. Title Theme:Pattern 02:01. Title Theme:Pattern 02:01. Title Theme:Pattern 02:01. Title Theme:Pattern 02:01. Title Theme:Pattern 02:01. Title Theme:Pattern 02:01. Title Theme:Pattern 02:01. Title Theme:Pattern 02:01. Title Theme:Pattern 02:01. Title Theme:Pattern 02:01. Title Theme:Pattern 02 * 1
+
+[track "02. Green Hill Zone"]
+rows = 192
+speed = 1
+tempo = 150
+
+[pattern 02. Green Hill Zone:Pattern 00]
+noise_inst = hi hat
+noise = F-#(0) . --- . F-#(24) . --- . F-#(48) . --- . F-#(72) . ---
+dpcm_inst = inst
+dpcm = C-4(12) . D-4(24) . --- . C-4(48) . D-4(60) . D-4(72) . D-4(84)
+exp8 = A-6(0) . F-6(6) . A-6(12) . F-6(18) . B-6(24) . G-6(30) . B-6(36) . G-6(42) . C-7(48) . A-6(54) . C-7(60) . A-6(66) . D-7(72) . B-6(78) . D-7(84) . B-6(90)
+exp9 = A-6(0) . F-6(6) . A-6(12) . F-6(18) . B-6(24) . G-6(30) . B-6(36) . G-6(42) . C-7(48) . A-6(54) . C-7(60) . A-6(66) . D-7(72) . B-6(78) . D-7(84) . B-6(90)
+exp12 = A-2(12) . A-3(24) . A-2(36) . A#2(48) . A#3(60) . B-2(72) . B-3(84)
+
+[pattern 02. Green Hill Zone:Pattern 01]
+noise_inst = hi hat
+noise = F-#(0) . --- . F-#(12) . --- . F-#(24) . --- . F-#(36) . --- . F-#(48) . --- . F-#(60) . --- . F-#(72) . --- . F-#(84) . --- . F-#(96) . --- . F-#(108) . --- . F-#(120) . --- . F-#(132) . --- . F-#(144) . --- . F-#(156) . --- . F-#(168) . --- . F-#(180) . ---
+dpcm_inst = inst
+dpcm = C-4(0) . --- . D-4(24) . C-4(36) . --- . C-4(60) . D-4(72) . --- . C-4(96) . --- . D-4(120) . C-4(132) . --- . C-4(156) . D-4(168) . ---
+exp5 = E-4(0) . --- . D-4(36) . --- . E-4(72) . --- . D-4(108) . --- . E-4(144) . --- . D-4(168) . ---
+exp6 = C-6(0) . --- . B-5(12) . --- . A-5(24) . --- . G-5(36) . --- . C-6(48) . --- . B-5(60) . --- . A-5(72) . --- . G-5(84) . --- . C-6(96) . --- . B-5(108) . --- . A-5(120) . --- . G-5(132) . --- . C-6(144) . --- . B-5(156) . --- . A-5(168) . --- . G-5(180) . ---
+exp8 = E-7(0,F) . C-7(6) . E-7(12) . C-7(18) . E-7(24) . C-7(30) . E-7(36) . C-7(42) . E-7(48) . C-7(54) . E-7(60) . C-7(66) . E-7(72) . C-7(78) . E-7(84) . C-7(90) . E-7(96) . C-7(102) . E-7(108) . C-7(114) . E-7(120) . C-7(126) . E-7(132) . C-7(138) . ---
+exp9 = B-4(0) . --- . A-4(36) . --- . B-4(72) . --- . A-4(108) . --- . B-4(144) . --- . A-4(168) . ---
+exp10 = G-4(0) . --- . F-4(36) . --- . G-4(72) . --- . F-4(108) . --- . G-4(144) . --- . F-4(168) . ---
+exp11 = E-4(0) . --- . D-4(36) . --- . E-4(72) . --- . D-4(108) . --- . E-4(144) . --- . D-4(168) . ---
+exp12 = C-3(0) . --- . C-3(12) . --- . C-3(24) . --- . C-3(36) . --- . C-3(48) . --- . C-3(60) . --- . C-3(72) . --- . C-3(84) . --- . C-3(96) . --- . C-3(108) . --- . C-3(120) . --- . C-3(132) . --- . C-3(144) . --- . C-3(156) . --- . C-3(168) . --- . C-3(180) . ---
+
+[pattern 02. Green Hill Zone:Pattern 02]
+noise_inst = hi hat
+noise = F-#(0) . --- . F-#(12) . --- . F-#(24) . --- . F-#(36) . --- . F-#(48) . --- . F-#(60) . --- . F-#(72) . --- . F-#(84) . --- . F-#(96) . --- . F-#(108) . --- . F-#(120) . --- . F-#(132) . --- . F-#(144) . --- . F-#(156) . --- . F-#(168) . --- . F-#(180) . ---
+dpcm_inst = inst
+dpcm = C-4(0) . --- . D-4(24) . C-4(36) . --- . C-4(60) . D-4(72) . --- . C-4(96) . --- . D-4(120) . C-4(132) . --- . D-4(156) . D-4(168) . D-4(180)
+exp5 = F-4(0) . --- . E-4(36) . --- . D-4(72)
+exp6 = C-5(24) . --- . C-5(60) . --- . B-4(120) . --- . B-4(156) . ---
+exp9 = C-5(0) . --- . B-4(36) . --- . A-4(72)
+exp10 = A-4(0) . --- . G-4(36) . --- . F-4(72)
+exp11 = F-4(0) . --- . E-4(36) . --- . D-4(72)
+exp12 = C-3(0) . --- . C-3(12) . --- . C-3(24) . --- . C-3(36) . --- . C-3(48) . --- . C-3(60) . --- . C-3(72) . --- . C-3(84) . --- . C-3(96) . --- . C-3(108) . A-2(120) . --- . A-2(132) . A#2(144) . --- . A#2(156) . B-2(168) . --- . B-2(180)
+
+[pattern 02. Green Hill Zone:Pattern 03]
+dpcm_inst = inst
+dpcm = C-4(0) . --- . D-4(24) . C-4(36) . --- . C-4(60) . D-4(72) . --- . C-4(96) . --- . D-4(120) . C-4(132) . --- . D-4(156) . D-4(168) . D-4(180)
+exp5 = D-4(0) . --- . E-4(36) . --- . F-4(72) . --- . D-4(96) . --- . E-4(132) . --- . F-4(168) . ---
+exp6 = A-4(24) . --- . A-4(60) . --- . G-4(120) . --- . G-4(156) . ---
+exp8 = --- . C-5(48) . A-4(60) . C-5(84) . B-4(96) . C-5(120) . B-4(132) . G-4(156)
+exp9 = A-4(0) . --- . B-4(36) . --- . C-5(72) . A-4(96) . --- . B-4(132) . --- . C-5(168)
+exp10 = F-4(0) . --- . G-4(36) . --- . A-4(72) . F-4(96) . --- . G-4(132) . --- . A-4(168)
+exp11 = D-4(0) . --- . E-4(36) . --- . F-4(72) . D-4(96) . --- . E-4(132) . --- . F-4(168)
+exp12 = C-3(0) . --- . C-3(12) . --- . C-3(24) . --- . C-3(36) . --- . C-3(48) . --- . C-3(60) . --- . C-3(72) . --- . C-3(84) . --- . C-3(96) . --- . C-3(108) . --- . C-3(120) . --- . C-3(132) . --- . C-3(144) . --- . C-3(156) . D-3(168) . E-3(180)
+
+[pattern 02. Green Hill Zone:Pattern 04]
+exp5 = F-4(0) . --- . E-4(36)
+exp6 = D-5(0) . C-5(156) . D-5(168) . E-5(180)
+exp8 = A-4(36) . E-5(48) . D-5(60) . C-5(84) . B-4(96) . C-5(120) . B-4(132) . G-4(156)
+exp9 = C-5(0) . --- . B-4(36)
+exp10 = A-4(0) . --- . G-4(36)
+exp11 = F-4(0) . --- . E-4(36)
+exp12 = F-3(0) . --- . F-3(12) . --- . F-3(24) . --- . F-3(36) . --- . F-3(48) . --- . F-3(60) . --- . F-3(72) . --- . F-3(84) . E-3(96) . --- . E-3(108) . --- . E-3(120) . --- . E-3(132) . --- . E-3(144) . --- . C-3(156) . D-3(168) . E-3(180)
+
+[pattern 02. Green Hill Zone:Pattern 05]
+exp5 = --- . E-5(24) . --- . E-5(60) . --- . D-5(120) . --- . D-5(156) . ---
+exp6 = E-5(0) . C-5(156) . C-5(168) . E-5(180)
+exp8 = C-5(48) . A-4(60) . C-5(84) . B-4(96) . C-5(120) . B-4(132) . G-4(156)
+exp9 = --- . G-5(156) . A-5(162) . C-6(168) . A-5(180)
+exp10 = E-4(0,C) . E-4(12) . C-4(24) . C-4(36) . A-3(48) . A-3(60) . F-3(72) . F-3(84) . D-4(96) . D-4(108) . B-3(120) . B-3(132) . G-3(144) . G-3(156) . E-3(168) . E-3(180)
+exp11 = E-4(0,C) . E-4(12) . C-4(24) . C-4(36) . A-3(48) . A-3(60) . F-3(72) . F-3(84) . D-4(96) . D-4(108) . B-3(120) . B-3(132) . G-3(144) . G-3(156) . E-3(168) . E-3(180)
+exp12 = F-3(0) . --- . F-3(12) . --- . F-3(24) . --- . F-3(36) . --- . F-3(48) . --- . F-3(60) . --- . F-3(72) . --- . F-3(84) . E-3(96) . --- . E-3(108) . --- . E-3(120) . --- . E-3(132) . --- . E-3(144) . --- . E-3(156) . --- . E-3(168) . --- . E-3(180)
+
+[pattern 02. Green Hill Zone:Pattern 06]
+exp5 = C-5(24) . --- . C-5(60) . --- . B-4(120) . --- . B-4(156) . ---
+exp6 = D#5(0) . C-5(156) . D#5(168) . D-5(180)
+exp8 = A-4(36) . A-4(48) . F-4(60) . A-4(84) . G-4(96) . A-4(120) . G-4(132) . C-4(156)
+exp9 = --- . G-5(156) . A-5(162) . C-6(168) . E-6(180)
+exp10 = E-4(0) . E-4(12) . C-4(24) . C-4(36) . A-3(48) . A-3(60) . F-3(72) . F-3(84) . D-4(96) . D-4(108) . B-3(120) . B-3(132) . G-3(144) . G-3(156) . D-4(168) . D-4(180)
+exp11 = E-4(0) . E-4(12) . C-4(24) . C-4(36) . A-3(48) . A-3(60) . F-3(72) . F-3(84) . D-4(96) . D-4(108) . B-3(120) . B-3(132) . G-3(144) . G-3(156) . D-4(168) . D-4(180)
+exp12 = D-3(0) . --- . D-3(12) . --- . D-3(24) . --- . D-3(36) . --- . D-3(48) . --- . D-3(60) . --- . D-3(72) . --- . D-3(84) . C-3(96) . --- . C-3(108) . --- . C-3(120) . --- . C-3(132) . --- . C-3(144) . --- . C-3(156) . D-3(168) . E-3(180)
+
+[pattern 02. Green Hill Zone:Pattern 07]
+exp5 = A#5(0) . A-5(36) . G-5(72) . F-5(108) . E-5(144) . --- . D-5(168) . ---
+exp6 = C-4(0) . C-4(36) . C-4(72) . C-4(108) . C-4(144) . --- . C-4(168) . ---
+exp8 = === . C-5(48) . A-4(60) . C-5(84) . B-4(96) . C-5(120) . B-4(132) . G-4(156)
+exp9 = --- . C-6(108) . --- . A-5(132) . G-5(156) . A-5(168) . --- . C-6(180) . ---
+exp10 = C-4(0) . C-4(12) . A-3(24) . A-3(36) . F-3(48) . F-3(60) . D-3(72) . D-3(84) . B-3(96) . B-3(108) . G-6(120) . A-6(144) . B-6(168)
+exp11 = C-4(0) . C-4(12) . A-3(24) . A-3(36) . F-3(48) . F-3(60) . D-3(72) . D-3(84) . B-3(96) . B-3(108) . G-6(120) . A-6(144) . B-6(168)
+exp12 = A#2(0) . A-2(36) . G-2(72) . F-2(108) . E-2(144) . --- . D-2(168) . ---
+
+[pattern 02. Green Hill Zone:Pattern 08]
+exp5 = A-4(0) . B-4(36) . C-5(72) . D-5(108) . E-5(144) . --- . A-5(168) . ---
+exp8 = A-4(36) . A-4(48) . F-4(60) . A-4(84) . G-4(96) . A-4(120) . G-4(132) . C-4(156) . C-4(168) . E-4(180)
+exp9 = E-4(0) . C-4(12) . --- . E-4(72) . C-4(84) . --- . D-4(96) . B-3(108) . --- . G-5(156) . A-5(162) . C-6(168) . A-5(180)
+exp10 = C-7(0) . D-7(120) . B-6(144) . G-6(168)
+exp11 = C-7(0) . D-7(120) . B-6(144) . G-6(168)
+exp12 = A-2(0) . B-2(36) . C-3(72) . D-3(108) . E-3(144) . --- . A-3(168) . ---
+
+[pattern 02. Green Hill Zone:Pattern 09]
+exp5 = G#5(0) . G-5(36) . F-5(72) . D#5(108) . D-5(144) . C-5(168) . ---
+exp8 = D-4(0) . C-4(156) . D-4(168) . E-4(180)
+exp9 = E-4(0) . C-4(12) . --- . E-4(72) . C-4(84) . --- . D-4(96) . B-3(108) . --- . G-5(156) . A-5(162) . C-6(168) . E-6(180)
+exp10 = C-7(0) . B-6(120) . G-6(144) . B-6(168)
+exp11 = C-7(0) . B-6(120) . G-6(144) . B-6(168)
+exp12 = G#3(0) . G-3(36) . F-3(72) . D#3(108) . D-3(144) . --- . C-3(168) . ---
+
+[pattern 02. Green Hill Zone:Pattern 0A]
+exp5 = G-5(12) . A-5(24) . G-5(36) . G-5(60) . A-5(72) . --- . A-4(108,B) . A-4(144) . --- . A-4(168) . ---
+exp8 = C-4(156) . C-4(168) . E-4(180)
+exp9 = C-4(0) . A-3(12) . --- . E-6(84) . --- . C-6(108) . --- . A-5(132) . A-5(144) . A-5(156) . --- . C-6(168) . --- . E-6(180) . ---
+exp10 = C-7(0)
+exp11 = C-7(0)
+exp12 = G-2(0) . D-3(36) . G-2(72) . G-3(108) . E-2(120) . E-3(132) . F-2(144) . F-3(156) . G-2(168) . G-3(180)
+
+[pattern 02. Green Hill Zone:Pattern 0B]
+exp8 = D#4(0) . C-4(156) . D#4(168) . D-4(180)
+exp9 = A#6(0) . F-6(12) . D-7(24) . F-6(36) . A#6(48) . F-6(60) . D-7(72) . F-6(84) . A#6(96) . F-6(108) . D-7(120) . F-6(132) . A#6(144) . F-6(156) . D-7(168) . F-6(180)
+exp10 = F-4(0,F) . === . F-4(36) . === . F-4(72) . === . F-4(108) . === . F-4(144) . === . F-4(168) . ===
+exp11 = D-4(0) . === . D-4(36) . === . D-4(72) . === . D-4(108) . === . D-4(144) . === . D-4(168) . ===
+
+[pattern 02. Green Hill Zone:Pattern 0C]
+exp8 = E-6(84) . --- . E-6(108) . F-6(120) . E-6(132) . G-6(144) . E-6(156) . E-6(168) . C-6(180)
+exp9 = A-6(0) . E-6(12) . C-7(24) . E-6(36) . A-6(48) . E-6(60) . C-7(72) . E-6(84) . A-6(96) . E-6(108) . C-7(120) . E-6(132) . A-6(144) . E-6(156) . C-7(168) . E-6(180)
+exp10 = E-4(0) . === . E-4(36) . === . E-4(72) . === . E-4(108) . === . E-4(144) . === . E-4(168) . ===
+exp11 = C-4(0) . === . C-4(36) . === . C-4(72) . === . C-4(108) . === . C-4(144) . === . C-4(168) . ===
+
+[pattern 02. Green Hill Zone:Pattern 0D]
+exp9 = G#6(0) . D#6(12) . C-7(24) . D#6(36) . G#6(48) . D#6(60) . C-7(72) . D#6(84) . G#6(96) . D#6(108) . C-7(120) . D#6(132) . G#6(144) . D#6(156) . C-7(168) . D#6(180)
+exp10 = D#4(0) . === . D#4(36) . === . D#4(72) . === . D#4(108) . === . D#4(144) . === . D#4(168) . ===
+exp11 = F-4(0) . === . F-4(36) . === . F-4(72) . === . F-4(108) . === . F-4(144) . === . F-4(168) . ===
+
+[pattern 02. Green Hill Zone:Pattern 0E]
+exp9 = C-7(0) . A-6(12) . E-7(24) . A-6(36) . C-7(48) . A-6(60) . E-7(72) . A-6(84) . C-7(96) . A-6(108) . E-7(120) . A-6(132) . C-7(144) . A-6(156) . E-7(168) . A-6(180)
+exp10 = A-4(0) . === . A-4(36) . === . A-4(72) . === . A-4(108) . === . A-4(144) . === . A-4(168) . ===
+exp11 = E-4(0,C) . E-4(12) . C-4(24) . C-4(36) . A-3(48) . A-3(60) . F-3(72) . F-3(84) . D-4(96) . D-4(108) . B-3(120) . B-3(132) . G-3(144) . G-3(156) . E-3(168) . E-3(180)
+
+[pattern 02. Green Hill Zone:Pattern 0F]
+exp9 = --- . G-5(156) . A-5(162) . C-6(168) . A-5(180)
+exp10 = E-4(0,C) . E-4(12) . C-4(24) . C-4(36) . A-3(48) . A-3(60) . F-3(72) . F-3(84) . D-4(96) . D-4(108) . B-3(120) . B-3(132) . G-3(144) . G-3(156) . E-3(168) . E-3(180)
+
+[pattern 02. Green Hill Zone:Pattern 10]
+
+[order 02. Green Hill Zone]
+02. Green Hill Zone:Pattern 00:02. Green Hill Zone:Pattern 00:02. Green Hill Zone:Pattern 00:02. Green Hill Zone:Pattern 00:02. Green Hill Zone:Pattern 00:02. Green Hill Zone:Pattern 00:02. Green Hill Zone:Pattern 00:02. Green Hill Zone:Pattern 00:02. Green Hill Zone:Pattern 00:02. Green Hill Zone:Pattern 00:02. Green Hill Zone:Pattern 00:02. Green Hill Zone:Pattern 00:02. Green Hill Zone:Pattern 00:02. Green Hill Zone:Pattern 00:02. Green Hill Zone:Pattern 00:02. Green Hill Zone:Pattern 00:02. Green Hill Zone:Pattern 00:02. Green Hill Zone:Pattern 00:02. Green Hill Zone:Pattern 00:02. Green Hill Zone:Pattern 00 * 1
+02. Green Hill Zone:Pattern 01:02. Green Hill Zone:Pattern 01:02. Green Hill Zone:Pattern 01:02. Green Hill Zone:Pattern 01:02. Green Hill Zone:Pattern 01:02. Green Hill Zone:Pattern 01:02. Green Hill Zone:Pattern 01:02. Green Hill Zone:Pattern 01:02. Green Hill Zone:Pattern 01:02. Green Hill Zone:Pattern 01:02. Green Hill Zone:Pattern 01:02. Green Hill Zone:Pattern 01:02. Green Hill Zone:Pattern 01:02. Green Hill Zone:Pattern 01:02. Green Hill Zone:Pattern 01:02. Green Hill Zone:Pattern 01:02. Green Hill Zone:Pattern 01:02. Green Hill Zone:Pattern 01:02. Green Hill Zone:Pattern 01:02. Green Hill Zone:Pattern 01 * 1
+02. Green Hill Zone:Pattern 02:02. Green Hill Zone:Pattern 02:02. Green Hill Zone:Pattern 02:02. Green Hill Zone:Pattern 01:02. Green Hill Zone:Pattern 01:02. Green Hill Zone:Pattern 02:02. Green Hill Zone:Pattern 01:02. Green Hill Zone:Pattern 02:02. Green Hill Zone:Pattern 02:02. Green Hill Zone:Pattern 02:02. Green Hill Zone:Pattern 02:02. Green Hill Zone:Pattern 02:02. Green Hill Zone:Pattern 02:02. Green Hill Zone:Pattern 02:02. Green Hill Zone:Pattern 02:02. Green Hill Zone:Pattern 02:02. Green Hill Zone:Pattern 02:02. Green Hill Zone:Pattern 02:02. Green Hill Zone:Pattern 02:02. Green Hill Zone:Pattern 02 * 1
+02. Green Hill Zone:Pattern 03:02. Green Hill Zone:Pattern 03:02. Green Hill Zone:Pattern 03:02. Green Hill Zone:Pattern 01:02. Green Hill Zone:Pattern 01:02. Green Hill Zone:Pattern 03:02. Green Hill Zone:Pattern 01:02. Green Hill Zone:Pattern 03:02. Green Hill Zone:Pattern 02:02. Green Hill Zone:Pattern 03:02. Green Hill Zone:Pattern 03:02. Green Hill Zone:Pattern 03:02. Green Hill Zone:Pattern 01:02. Green Hill Zone:Pattern 03:02. Green Hill Zone:Pattern 03:02. Green Hill Zone:Pattern 03:02. Green Hill Zone:Pattern 03:02. Green Hill Zone:Pattern 03:02. Green Hill Zone:Pattern 03:02. Green Hill Zone:Pattern 03 * 1
+02. Green Hill Zone:Pattern 04:02. Green Hill Zone:Pattern 04:02. Green Hill Zone:Pattern 04:02. Green Hill Zone:Pattern 01:02. Green Hill Zone:Pattern 02:02. Green Hill Zone:Pattern 04:02. Green Hill Zone:Pattern 01:02. Green Hill Zone:Pattern 04:02. Green Hill Zone:Pattern 02:02. Green Hill Zone:Pattern 04:02. Green Hill Zone:Pattern 04:02. Green Hill Zone:Pattern 04:02. Green Hill Zone:Pattern 03:02. Green Hill Zone:Pattern 04:02. Green Hill Zone:Pattern 04:02. Green Hill Zone:Pattern 04:02. Green Hill Zone:Pattern 04:02. Green Hill Zone:Pattern 04:02. Green Hill Zone:Pattern 04:02. Green Hill Zone:Pattern 04 * 1
+02. Green Hill Zone:Pattern 05:02. Green Hill Zone:Pattern 05:02. Green Hill Zone:Pattern 05:02. Green Hill Zone:Pattern 01:02. Green Hill Zone:Pattern 01:02. Green Hill Zone:Pattern 05:02. Green Hill Zone:Pattern 02:02. Green Hill Zone:Pattern 05:02. Green Hill Zone:Pattern 03:02. Green Hill Zone:Pattern 05:02. Green Hill Zone:Pattern 05:02. Green Hill Zone:Pattern 05:02. Green Hill Zone:Pattern 04:02. Green Hill Zone:Pattern 05:02. Green Hill Zone:Pattern 05:02. Green Hill Zone:Pattern 05:02. Green Hill Zone:Pattern 05:02. Green Hill Zone:Pattern 05:02. Green Hill Zone:Pattern 05:02. Green Hill Zone:Pattern 05 * 1
+02. Green Hill Zone:Pattern 06:02. Green Hill Zone:Pattern 06:02. Green Hill Zone:Pattern 06:02. Green Hill Zone:Pattern 01:02. Green Hill Zone:Pattern 01:02. Green Hill Zone:Pattern 05:02. Green Hill Zone:Pattern 02:02. Green Hill Zone:Pattern 06:02. Green Hill Zone:Pattern 04:02. Green Hill Zone:Pattern 06:02. Green Hill Zone:Pattern 06:02. Green Hill Zone:Pattern 06:02. Green Hill Zone:Pattern 04:02. Green Hill Zone:Pattern 06:02. Green Hill Zone:Pattern 06:02. Green Hill Zone:Pattern 06:02. Green Hill Zone:Pattern 06:02. Green Hill Zone:Pattern 06:02. Green Hill Zone:Pattern 06:02. Green Hill Zone:Pattern 06 * 1
+02. Green Hill Zone:Pattern 07:02. Green Hill Zone:Pattern 07:02. Green Hill Zone:Pattern 07:02. Green Hill Zone:Pattern 01:02. Green Hill Zone:Pattern 01:02. Green Hill Zone:Pattern 05:02. Green Hill Zone:Pattern 02:02. Green Hill Zone:Pattern 07:02. Green Hill Zone:Pattern 05:02. Green Hill Zone:Pattern 0F:02. Green Hill Zone:Pattern 0F:02. Green Hill Zone:Pattern 0E:02. Green Hill Zone:Pattern 05:02. Green Hill Zone:Pattern 07:02. Green Hill Zone:Pattern 07:02. Green Hill Zone:Pattern 07:02. Green Hill Zone:Pattern 07:02. Green Hill Zone:Pattern 07:02. Green Hill Zone:Pattern 07:02. Green Hill Zone:Pattern 07 * 1
+02. Green Hill Zone:Pattern 08:02. Green Hill Zone:Pattern 08:02. Green Hill Zone:Pattern 08:02. Green Hill Zone:Pattern 01:02. Green Hill Zone:Pattern 02:02. Green Hill Zone:Pattern 06:02. Green Hill Zone:Pattern 03:02. Green Hill Zone:Pattern 08:02. Green Hill Zone:Pattern 06:02. Green Hill Zone:Pattern 07:02. Green Hill Zone:Pattern 07:02. Green Hill Zone:Pattern 07:02. Green Hill Zone:Pattern 06:02. Green Hill Zone:Pattern 08:02. Green Hill Zone:Pattern 08:02. Green Hill Zone:Pattern 08:02. Green Hill Zone:Pattern 08:02. Green Hill Zone:Pattern 08:02. Green Hill Zone:Pattern 08:02. Green Hill Zone:Pattern 08 * 1
+02. Green Hill Zone:Pattern 09:02. Green Hill Zone:Pattern 09:02. Green Hill Zone:Pattern 09:02. Green Hill Zone:Pattern 01:02. Green Hill Zone:Pattern 01:02. Green Hill Zone:Pattern 05:02. Green Hill Zone:Pattern 02:02. Green Hill Zone:Pattern 09:02. Green Hill Zone:Pattern 07:02. Green Hill Zone:Pattern 08:02. Green Hill Zone:Pattern 08:02. Green Hill Zone:Pattern 08:02. Green Hill Zone:Pattern 04:02. Green Hill Zone:Pattern 09:02. Green Hill Zone:Pattern 09:02. Green Hill Zone:Pattern 09:02. Green Hill Zone:Pattern 09:02. Green Hill Zone:Pattern 09:02. Green Hill Zone:Pattern 09:02. Green Hill Zone:Pattern 09 * 1
+02. Green Hill Zone:Pattern 0A:02. Green Hill Zone:Pattern 0A:02. Green Hill Zone:Pattern 0A:02. Green Hill Zone:Pattern 01:02. Green Hill Zone:Pattern 01:02. Green Hill Zone:Pattern 05:02. Green Hill Zone:Pattern 02:02. Green Hill Zone:Pattern 0A:02. Green Hill Zone:Pattern 04:02. Green Hill Zone:Pattern 09:02. Green Hill Zone:Pattern 09:02. Green Hill Zone:Pattern 09:02. Green Hill Zone:Pattern 04:02. Green Hill Zone:Pattern 0A:02. Green Hill Zone:Pattern 0A:02. Green Hill Zone:Pattern 0A:02. Green Hill Zone:Pattern 0A:02. Green Hill Zone:Pattern 0A:02. Green Hill Zone:Pattern 0A:02. Green Hill Zone:Pattern 0A * 1
+02. Green Hill Zone:Pattern 0B:02. Green Hill Zone:Pattern 0B:02. Green Hill Zone:Pattern 0B:02. Green Hill Zone:Pattern 01:02. Green Hill Zone:Pattern 01:02. Green Hill Zone:Pattern 05:02. Green Hill Zone:Pattern 02:02. Green Hill Zone:Pattern 0B:02. Green Hill Zone:Pattern 05:02. Green Hill Zone:Pattern 08:02. Green Hill Zone:Pattern 08:02. Green Hill Zone:Pattern 08:02. Green Hill Zone:Pattern 05:02. Green Hill Zone:Pattern 0B:02. Green Hill Zone:Pattern 0B:02. Green Hill Zone:Pattern 0B:02. Green Hill Zone:Pattern 0B:02. Green Hill Zone:Pattern 0B:02. Green Hill Zone:Pattern 0B:02. Green Hill Zone:Pattern 0B * 1
+02. Green Hill Zone:Pattern 0C:02. Green Hill Zone:Pattern 0C:02. Green Hill Zone:Pattern 0C:02. Green Hill Zone:Pattern 01:02. Green Hill Zone:Pattern 02:02. Green Hill Zone:Pattern 06:02. Green Hill Zone:Pattern 03:02. Green Hill Zone:Pattern 0C:02. Green Hill Zone:Pattern 08:02. Green Hill Zone:Pattern 0A:02. Green Hill Zone:Pattern 0A:02. Green Hill Zone:Pattern 0A:02. Green Hill Zone:Pattern 06:02. Green Hill Zone:Pattern 0C:02. Green Hill Zone:Pattern 0C:02. Green Hill Zone:Pattern 0C:02. Green Hill Zone:Pattern 0C:02. Green Hill Zone:Pattern 0C:02. Green Hill Zone:Pattern 0C:02. Green Hill Zone:Pattern 0C * 1
+02. Green Hill Zone:Pattern 0D:02. Green Hill Zone:Pattern 0D:02. Green Hill Zone:Pattern 0D:02. Green Hill Zone:Pattern 01:02. Green Hill Zone:Pattern 01:02. Green Hill Zone:Pattern 07:02. Green Hill Zone:Pattern 04:02. Green Hill Zone:Pattern 0D:02. Green Hill Zone:Pattern 09:02. Green Hill Zone:Pattern 0B:02. Green Hill Zone:Pattern 0B:02. Green Hill Zone:Pattern 0B:02. Green Hill Zone:Pattern 07:02. Green Hill Zone:Pattern 0D:02. Green Hill Zone:Pattern 0D:02. Green Hill Zone:Pattern 0D:02. Green Hill Zone:Pattern 0D:02. Green Hill Zone:Pattern 0D:02. Green Hill Zone:Pattern 0D:02. Green Hill Zone:Pattern 0D * 1
+02. Green Hill Zone:Pattern 0E:02. Green Hill Zone:Pattern 0E:02. Green Hill Zone:Pattern 0E:02. Green Hill Zone:Pattern 01:02. Green Hill Zone:Pattern 01:02. Green Hill Zone:Pattern 08:02. Green Hill Zone:Pattern 05:02. Green Hill Zone:Pattern 0E:02. Green Hill Zone:Pattern 0A:02. Green Hill Zone:Pattern 0C:02. Green Hill Zone:Pattern 0C:02. Green Hill Zone:Pattern 0C:02. Green Hill Zone:Pattern 08:02. Green Hill Zone:Pattern 0E:02. Green Hill Zone:Pattern 0E:02. Green Hill Zone:Pattern 0E:02. Green Hill Zone:Pattern 0E:02. Green Hill Zone:Pattern 0E:02. Green Hill Zone:Pattern 0E:02. Green Hill Zone:Pattern 0E * 1
+02. Green Hill Zone:Pattern 0F:02. Green Hill Zone:Pattern 0F:02. Green Hill Zone:Pattern 0F:02. Green Hill Zone:Pattern 01:02. Green Hill Zone:Pattern 01:02. Green Hill Zone:Pattern 09:02. Green Hill Zone:Pattern 06:02. Green Hill Zone:Pattern 0F:02. Green Hill Zone:Pattern 0B:02. Green Hill Zone:Pattern 0D:02. Green Hill Zone:Pattern 0D:02. Green Hill Zone:Pattern 0C:02. Green Hill Zone:Pattern 09:02. Green Hill Zone:Pattern 0F:02. Green Hill Zone:Pattern 0F:02. Green Hill Zone:Pattern 0F:02. Green Hill Zone:Pattern 0F:02. Green Hill Zone:Pattern 0F:02. Green Hill Zone:Pattern 0F:02. Green Hill Zone:Pattern 0F * 1
+02. Green Hill Zone:Pattern 10:02. Green Hill Zone:Pattern 10:02. Green Hill Zone:Pattern 10:02. Green Hill Zone:Pattern 02:02. Green Hill Zone:Pattern 03:02. Green Hill Zone:Pattern 0A:02. Green Hill Zone:Pattern 07:02. Green Hill Zone:Pattern 10:02. Green Hill Zone:Pattern 0C:02. Green Hill Zone:Pattern 0E:02. Green Hill Zone:Pattern 0E:02. Green Hill Zone:Pattern 0D:02. Green Hill Zone:Pattern 0A:02. Green Hill Zone:Pattern 10:02. Green Hill Zone:Pattern 10:02. Green Hill Zone:Pattern 10:02. Green Hill Zone:Pattern 10:02. Green Hill Zone:Pattern 10:02. Green Hill Zone:Pattern 10:02. Green Hill Zone:Pattern 10 * 1
+
+[track "03. Marble Zone"]
+rows = 208
+speed = 1
+tempo = 150
+
+[pattern 03. Marble Zone:Pattern 00]
+dpcm_inst = inst
+dpcm = D-4(0) . D-4(6) . D-4(13) . --- . C-4(39) . --- . C-4(65) . --- . C-4(91) . ---
+exp8 = A-3(65) . B-3(78) . C-4(91) . E-4(104)
+exp9 = E-3(0) . E-3(6) . E-3(13) . --- . E-2(39)
+exp10 = A-3(65) . B-3(78) . C-4(91) . E-4(104)
+exp11 = E-2(0) . E-2(6) . E-2(13) . --- . E-1(39) . B-4(104,A)
+exp12 = G-4(104,A)
+
+[pattern 03. Marble Zone:Pattern 01]
+noise_inst = longer noise
+noise = 3-#(0) . 3-#(13) . 5-#(26) . 5-#(39) . 4-#(52) . 4-#(65) . 5-#(78) . 5-#(91) . 3-#(104) . 3-#(117) . 5-#(130) . 5-#(143) . 4-#(156) . 4-#(169) . 5-#(182) . 5-#(195)
+dpcm_inst = inst
+dpcm = C-4(0) . --- . C-4(26) . --- . C-4(52) . --- . C-4(78) . --- . C-4(104) . --- . C-4(130) . --- . C-4(156) . --- . C-4(182) . ---
+exp5 = ---
+exp6 = ---
+exp8 = B-4(0) . --- . B-4(26) . A-4(39) . B-4(52) . --- . B-4(78) . A-4(91) . B-4(104) . --- . B-4(130) . A-4(143) . B-4(156) . A-4(169) . E-4(182) . C-4(195)
+exp9 = A-2(0) . --- . A-2(13) . E-3(26) . --- . E-3(39) . D-3(52) . --- . D-3(65) . E-3(78) . --- . E-3(91) . A-2(104) . --- . A-2(117) . E-3(130) . --- . E-3(143) . D-3(156) . --- . D-3(169) . E-3(182) . --- . E-3(195)
+exp10 = B-4(0) . --- . B-4(26) . A-4(39) . B-4(52) . --- . B-4(78) . A-4(91) . B-4(104) . --- . B-4(130) . A-4(143) . B-4(156) . A-4(169) . E-4(182) . C-4(195)
+exp11 = B-4(13) . --- . C-5(26) . --- . B-4(52) . --- . B-4(91) . B-4(117) . --- . C-5(130) . --- . B-4(156) . ---
+exp12 = G-4(13) . --- . A-4(26) . --- . G-4(52) . --- . G-4(91) . G-4(117) . --- . A-4(130) . --- . G-4(156) . ---
+
+[pattern 03. Marble Zone:Pattern 02]
+noise_inst = longer noise
+noise = 4-#(0) . 4-#(13) . 6-#(26) . 6-#(39) . 5-#(52) . 5-#(65) . 6-#(78) . 6-#(91) . 4-#(104) . 4-#(117) . 6-#(130) . 6-#(143) . 5-#(156) . 5-#(169) . 6-#(182) . 6-#(195)
+dpcm_inst = inst
+dpcm = C-4(0) . --- . C-4(26) . --- . C-4(52) . --- . C-4(78) . --- . C-4(104) . --- . C-4(130) . --- . C-4(156) . --- . C-4(182) . ---
+exp5 = F-6(104) . D-6(110) . A-5(117) . F-5(124) . D-6(130) . A-5(136) . F-5(143) . D-5(150) . A-5(156) . F-5(162) . D-5(169) . A-4(176) . F-5(182) . D-5(188) . A-4(195) . F-4(202)
+exp6 = F-6(114) . D-6(120) . A-5(127) . F-5(134) . D-6(140) . A-5(146) . F-5(153) . D-5(160) . A-5(166) . F-5(172) . D-5(179) . A-4(186) . F-5(192) . D-5(198) . A-4(205)
+exp8 = G-4(0) . A-4(26) . F-4(39) . ---
+exp9 = D-3(0) . --- . D-3(13) . A-3(26) . --- . A-3(39) . F-3(52) . --- . F-3(65) . A-3(78) . --- . A-3(91) . D-3(104) . --- . D-3(117) . A-3(130) . --- . A-3(143) . F-3(156) . --- . F-3(169) . A-3(182) . --- . A-3(195)
+exp10 = G-4(0) . A-4(26) . F-4(39) . ---
+exp11 = C-5(26) . --- . C-5(65) . --- . C-5(130) . --- . C-5(169) . --- . A-4(195)
+exp12 = A-4(26) . --- . A-4(65) . --- . A-4(130) . --- . A-4(169) . --- . F-4(195)
+
+[pattern 03. Marble Zone:Pattern 03]
+noise_inst = longer noise
+noise = 2-#(0) . 2-#(13) . 3-#(26) . 3-#(39) . 2-#(52) . 2-#(65) . 3-#(78) . 3-#(91) . 2-#(104) . 2-#(117) . 3-#(130) . 3-#(143) . 2-#(156) . 2-#(169) . 3-#(182) . 3-#(195)
+exp5 = ---
+exp6 = F-4(4) . ---
+exp8 = A-4(0) . --- . A-4(26) . G-4(39) . A-4(52) . --- . A-4(78) . G-4(91) . A-4(104) . --- . A-4(130) . G-4(143) . A-4(156) . B-4(182)
+exp9 = G-2(0) . --- . G-2(13) . D-3(26) . --- . D-3(39) . B-2(52) . --- . B-2(65) . D-3(78) . --- . D-3(91) . G-2(104) . --- . G-2(117) . D-3(130) . --- . D-3(143) . B-2(156) . --- . B-2(169) . D-3(182) . --- . D-3(195)
+exp10 = A-4(0) . --- . A-4(26) . G-4(39) . A-4(52) . --- . A-4(78) . G-4(91) . A-4(104) . --- . A-4(130) . G-4(143) . A-4(156) . B-4(182)
+exp11 = A-4(13) . --- . B-4(26) . --- . A-4(52) . --- . A-4(91) . A-4(117) . --- . B-4(130) . --- . A-4(156) . ---
+exp12 = F-4(13) . --- . G-4(26) . --- . F-4(52) . --- . F-4(91) . F-4(117) . --- . G-4(130) . --- . F-4(156) . ---
+
+[pattern 03. Marble Zone:Pattern 04]
+noise_inst = longer noise
+noise = 3-#(0) . 3-#(13) . 4-#(26) . 4-#(39) . 3-#(52) . 3-#(65) . 4-#(78) . 4-#(91) . 3-#(104) . 3-#(117) . 4-#(130) . 4-#(143) . 3-#(156) . 3-#(169) . 2-#(182) . 2-#(195)
+exp5 = F-6(91) . F-6(117) . D-6(130) . B-5(156) . G#5(169)
+exp6 = F-6(101) . F-6(127) . D-6(140) . B-5(166) . G#5(179)
+exp8 = F-4(0) . E-4(39) . --- . A-3(156) . B-3(169) . C-4(182) . E-4(195)
+exp9 = C-3(0) . --- . C-3(13) . G-3(26) . --- . G-3(39) . E-3(52) . --- . E-3(65) . G-3(78) . --- . G-3(91) . B-2(104) . --- . B-2(117) . F-3(130) . --- . F-3(143) . E-3(156) . --- . E-3(169) . B-2(182) . --- . B-2(195)
+exp10 = F-4(0) . E-4(39) . --- . A-3(156) . B-3(169) . C-4(182) . E-4(195)
+exp11 = G-4(26) . --- . G-4(65) . --- . B-4(195)
+exp12 = E-4(26) . --- . E-4(65) . --- . G-4(195)
+
+[pattern 03. Marble Zone:Pattern 05]
+noise_inst = longer noise
+noise = 2-#(0) . 2-#(13) . 3-#(26) . 3-#(39) . 2-#(52) . 2-#(65) . 3-#(78) . 3-#(91) . 4-#(104) . 4-#(117) . 6-#(130) . 6-#(143) . 5-#(156) . 5-#(169) . 6-#(182) . 6-#(195)
+exp5 = ---
+exp6 = ---
+exp8 = A-4(0) . B-4(78) . G#4(104) . B-4(182)
+exp9 = B-2(0) . --- . B-2(13) . F-3(26) . --- . F-3(39) . D-3(52) . --- . D-3(65) . F-3(78) . --- . F-3(91) . E-3(104) . --- . E-3(117) . B-3(130) . --- . B-3(143) . G#3(156) . --- . G#3(169) . B-3(182) . --- . B-3(195)
+exp10 = A-4(0) . B-4(78) . G#4(104) . B-4(182)
+exp11 = C-5(26) . --- . C-5(65) . --- . C-5(130) . --- . C-5(169) . --- . F-4(195)
+exp12 = A-4(26) . --- . A-4(65) . --- . A-4(130) . --- . A-4(169) . --- . D-4(195)
+
+[pattern 03. Marble Zone:Pattern 06]
+noise_inst = longer noise
+noise = 3-#(0) . 3-#(13) . 5-#(26) . 5-#(39) . 3-#(52) . 3-#(65) . 5-#(78) . 5-#(91) . 3-#(104) . 3-#(117) . 5-#(130) . 5-#(143) . 3-#(156) . 3-#(169) . 5-#(182) . 5-#(195)
+exp5 = ---
+exp6 = A-5(10) . C-6(23) . A-5(30) . C-6(36) . A-5(49) . B-5(62) . G-5(75) . D-5(88) . B-5(101) . F-5(114) . A-5(127) . F-5(134) . A-5(140) . F-5(153) . G-5(166) . A-5(179) . B-5(192) . G-5(205)
+exp8 = B-4(0) . A-4(39)
+exp9 = A-2(0) . --- . A-2(13) . E-3(26) . --- . E-3(39) . C-3(52) . --- . C-3(65) . E-3(78) . --- . E-3(91) . A-2(104) . --- . A-2(117) . E-3(130) . --- . E-3(143) . C-3(156) . --- . C-3(169) . E-3(182) . --- . E-3(195)
+exp10 = B-4(0) . A-4(39)
+exp11 = F-4(13) . --- . A-4(26) . --- . F-4(52) . --- . G#4(91) . G#4(117) . --- . B-4(130) . --- . G#4(156) . ---
+exp12 = D-4(13) . --- . F-4(26) . --- . D-4(52) . --- . E-4(91) . E-4(117) . --- . G#4(130) . --- . E-4(156) . ---
+
+[pattern 03. Marble Zone:Pattern 07]
+noise_inst = longer noise
+noise = 6-#(0) . --- . 6-#(39) . 6-#(52) . --- . 6-#(91) . 5-#(104) . --- . 5-#(143) . 6-#(156) . --- . 6-#(195)
+exp5 = A-5(0) . C-6(13) . A-5(20) . C-6(26) . A-5(39) . B-5(52) . G-5(65) . D-5(78) . B-5(91) . F-5(104) . A-5(117) . F-5(124) . A-5(130) . F-5(143) . G-5(156) . A-5(169) . B-5(182) . G-5(195)
+exp8 = ---
+exp9 = A-2(0) . A-2(39) . G-2(52) . G-2(91) . F-2(104) . F-2(143) . G-2(156) . G-2(195)
+exp10 = ---
+exp11 = C-5(26) . --- . C-5(65) . --- . E-5(91) . E-5(117) . --- . D-5(130) . --- . C-5(156) . --- . B-4(169)
+exp12 = A-4(26) . --- . A-4(65) . --- . C-5(91) . C-5(117) . --- . B-4(130) . --- . A-4(156) . --- . G#4(169)
+
+[pattern 03. Marble Zone:Pattern 08]
+noise_inst = longer noise
+noise = 6-#(0) . --- . 6-#(39) . 6-#(52) . --- . 6-#(91) . 5-#(104) . --- . 5-#(143) . 6-#(156) . --- . 6-#(195)
+exp6 = A-5(10) . C-6(23) . A-5(30) . C-6(36) . A-5(49) . B-5(62) . G-5(75) . D-5(88) . B-5(101) . F-5(114) . A-5(127) . F-5(134) . A-5(140) . F-5(153) . G-5(166) . A-5(179) . B-5(192) . G-5(205)
+exp8 = A-3(156) . B-3(169) . C-4(182) . E-4(195)
+exp9 = A-2(0) . A-2(39) . G-2(52) . G-2(91) . F-2(104) . F-2(143) . G-2(156) . G-2(195)
+exp10 = A-3(156) . B-3(169) . C-4(182) . E-4(195)
+exp11 = --- . E-5(13) . --- . C-5(26) . --- . A-4(39) . --- . D-5(65) . --- . B-4(78) . --- . G-4(91) . --- . C-5(117) . --- . A-4(130) . --- . F-4(143) . --- . D-5(169) . --- . B-4(182) . --- . G-4(195) . ---
+exp12 = --- . E-5(13) . --- . C-5(26) . --- . A-4(39) . --- . D-5(65) . --- . B-4(78) . --- . G-4(91) . --- . C-5(117) . --- . A-4(130) . --- . F-4(143) . --- . D-5(169) . --- . B-4(182) . --- . G-4(195) . ---
+
+[pattern 03. Marble Zone:Pattern 09]
+exp5 = A-5(0) . C-6(13) . A-5(20) . C-6(26) . A-5(39) . B-5(52) . G-5(65) . D-5(78) . B-5(91) . F-5(104) . A-5(117) . F-5(124) . A-5(130) . F-5(143) . G-5(156) . A-5(169) . B-5(182) . G-5(195)
+exp11 = --- . E-5(13) . --- . C-5(26) . --- . A-4(39) . --- . D-5(65) . --- . B-4(78) . --- . G-4(91) . --- . C-5(117) . --- . A-4(130) . --- . F-4(143) . --- . D-5(169) . --- . B-4(182) . --- . G-4(195) . ---
+exp12 = --- . E-5(13) . --- . C-5(26) . --- . A-4(39) . --- . D-5(65) . --- . B-4(78) . --- . G-4(91) . --- . C-5(117) . --- . A-4(130) . --- . F-4(143) . --- . D-5(169) . --- . B-4(182) . --- . G-4(195) . ---
+
+[pattern 03. Marble Zone:Pattern 0A]
+
+[order 03. Marble Zone]
+03. Marble Zone:Pattern 00:03. Marble Zone:Pattern 00:03. Marble Zone:Pattern 00:03. Marble Zone:Pattern 00:03. Marble Zone:Pattern 00:03. Marble Zone:Pattern 00:03. Marble Zone:Pattern 00:03. Marble Zone:Pattern 00:03. Marble Zone:Pattern 00:03. Marble Zone:Pattern 00:03. Marble Zone:Pattern 00:03. Marble Zone:Pattern 00:03. Marble Zone:Pattern 00:03. Marble Zone:Pattern 00:03. Marble Zone:Pattern 00:03. Marble Zone:Pattern 00:03. Marble Zone:Pattern 00:03. Marble Zone:Pattern 00:03. Marble Zone:Pattern 00:03. Marble Zone:Pattern 00 * 1
+03. Marble Zone:Pattern 01:03. Marble Zone:Pattern 01:03. Marble Zone:Pattern 01:03. Marble Zone:Pattern 01:03. Marble Zone:Pattern 01:03. Marble Zone:Pattern 01:03. Marble Zone:Pattern 01:03. Marble Zone:Pattern 01:03. Marble Zone:Pattern 01:03. Marble Zone:Pattern 01:03. Marble Zone:Pattern 01:03. Marble Zone:Pattern 01:03. Marble Zone:Pattern 01:03. Marble Zone:Pattern 01:03. Marble Zone:Pattern 01:03. Marble Zone:Pattern 01:03. Marble Zone:Pattern 01:03. Marble Zone:Pattern 01:03. Marble Zone:Pattern 01:03. Marble Zone:Pattern 01 * 1
+03. Marble Zone:Pattern 02:03. Marble Zone:Pattern 02:03. Marble Zone:Pattern 02:03. Marble Zone:Pattern 02:03. Marble Zone:Pattern 01:03. Marble Zone:Pattern 02:03. Marble Zone:Pattern 02:03. Marble Zone:Pattern 02:03. Marble Zone:Pattern 02:03. Marble Zone:Pattern 02:03. Marble Zone:Pattern 02:03. Marble Zone:Pattern 02:03. Marble Zone:Pattern 02:03. Marble Zone:Pattern 02:03. Marble Zone:Pattern 02:03. Marble Zone:Pattern 02:03. Marble Zone:Pattern 02:03. Marble Zone:Pattern 02:03. Marble Zone:Pattern 02:03. Marble Zone:Pattern 02 * 1
+03. Marble Zone:Pattern 03:03. Marble Zone:Pattern 03:03. Marble Zone:Pattern 03:03. Marble Zone:Pattern 03:03. Marble Zone:Pattern 01:03. Marble Zone:Pattern 03:03. Marble Zone:Pattern 03:03. Marble Zone:Pattern 03:03. Marble Zone:Pattern 03:03. Marble Zone:Pattern 03:03. Marble Zone:Pattern 03:03. Marble Zone:Pattern 03:03. Marble Zone:Pattern 03:03. Marble Zone:Pattern 03:03. Marble Zone:Pattern 03:03. Marble Zone:Pattern 03:03. Marble Zone:Pattern 03:03. Marble Zone:Pattern 03:03. Marble Zone:Pattern 03:03. Marble Zone:Pattern 03 * 1
+03. Marble Zone:Pattern 04:03. Marble Zone:Pattern 04:03. Marble Zone:Pattern 04:03. Marble Zone:Pattern 04:03. Marble Zone:Pattern 01:03. Marble Zone:Pattern 04:03. Marble Zone:Pattern 04:03. Marble Zone:Pattern 04:03. Marble Zone:Pattern 04:03. Marble Zone:Pattern 04:03. Marble Zone:Pattern 04:03. Marble Zone:Pattern 04:03. Marble Zone:Pattern 04:03. Marble Zone:Pattern 04:03. Marble Zone:Pattern 04:03. Marble Zone:Pattern 04:03. Marble Zone:Pattern 04:03. Marble Zone:Pattern 04:03. Marble Zone:Pattern 04:03. Marble Zone:Pattern 04 * 1
+03. Marble Zone:Pattern 05:03. Marble Zone:Pattern 05:03. Marble Zone:Pattern 05:03. Marble Zone:Pattern 01:03. Marble Zone:Pattern 01:03. Marble Zone:Pattern 05:03. Marble Zone:Pattern 05:03. Marble Zone:Pattern 05:03. Marble Zone:Pattern 01:03. Marble Zone:Pattern 01:03. Marble Zone:Pattern 01:03. Marble Zone:Pattern 01:03. Marble Zone:Pattern 01:03. Marble Zone:Pattern 05:03. Marble Zone:Pattern 05:03. Marble Zone:Pattern 05:03. Marble Zone:Pattern 05:03. Marble Zone:Pattern 05:03. Marble Zone:Pattern 05:03. Marble Zone:Pattern 05 * 1
+03. Marble Zone:Pattern 06:03. Marble Zone:Pattern 06:03. Marble Zone:Pattern 06:03. Marble Zone:Pattern 02:03. Marble Zone:Pattern 01:03. Marble Zone:Pattern 02:03. Marble Zone:Pattern 02:03. Marble Zone:Pattern 06:03. Marble Zone:Pattern 02:03. Marble Zone:Pattern 02:03. Marble Zone:Pattern 02:03. Marble Zone:Pattern 05:03. Marble Zone:Pattern 05:03. Marble Zone:Pattern 06:03. Marble Zone:Pattern 06:03. Marble Zone:Pattern 06:03. Marble Zone:Pattern 06:03. Marble Zone:Pattern 06:03. Marble Zone:Pattern 06:03. Marble Zone:Pattern 06 * 1
+03. Marble Zone:Pattern 07:03. Marble Zone:Pattern 07:03. Marble Zone:Pattern 07:03. Marble Zone:Pattern 05:03. Marble Zone:Pattern 01:03. Marble Zone:Pattern 06:03. Marble Zone:Pattern 03:03. Marble Zone:Pattern 07:03. Marble Zone:Pattern 05:03. Marble Zone:Pattern 05:03. Marble Zone:Pattern 05:03. Marble Zone:Pattern 06:03. Marble Zone:Pattern 06:03. Marble Zone:Pattern 07:03. Marble Zone:Pattern 07:03. Marble Zone:Pattern 07:03. Marble Zone:Pattern 07:03. Marble Zone:Pattern 07:03. Marble Zone:Pattern 07:03. Marble Zone:Pattern 07 * 1
+03. Marble Zone:Pattern 08:03. Marble Zone:Pattern 08:03. Marble Zone:Pattern 08:03. Marble Zone:Pattern 06:03. Marble Zone:Pattern 01:03. Marble Zone:Pattern 08:03. Marble Zone:Pattern 07:03. Marble Zone:Pattern 08:03. Marble Zone:Pattern 06:03. Marble Zone:Pattern 06:03. Marble Zone:Pattern 06:03. Marble Zone:Pattern 07:03. Marble Zone:Pattern 07:03. Marble Zone:Pattern 08:03. Marble Zone:Pattern 08:03. Marble Zone:Pattern 08:03. Marble Zone:Pattern 08:03. Marble Zone:Pattern 08:03. Marble Zone:Pattern 08:03. Marble Zone:Pattern 08 * 1
+03. Marble Zone:Pattern 09:03. Marble Zone:Pattern 09:03. Marble Zone:Pattern 09:03. Marble Zone:Pattern 07:03. Marble Zone:Pattern 01:03. Marble Zone:Pattern 07:03. Marble Zone:Pattern 06:03. Marble Zone:Pattern 09:03. Marble Zone:Pattern 07:03. Marble Zone:Pattern 07:03. Marble Zone:Pattern 07:03. Marble Zone:Pattern 08:03. Marble Zone:Pattern 08:03. Marble Zone:Pattern 09:03. Marble Zone:Pattern 09:03. Marble Zone:Pattern 09:03. Marble Zone:Pattern 09:03. Marble Zone:Pattern 09:03. Marble Zone:Pattern 09:03. Marble Zone:Pattern 09 * 1
+03. Marble Zone:Pattern 0A:03. Marble Zone:Pattern 0A:03. Marble Zone:Pattern 0A:03. Marble Zone:Pattern 08:03. Marble Zone:Pattern 02:03. Marble Zone:Pattern 09:03. Marble Zone:Pattern 08:03. Marble Zone:Pattern 0A:03. Marble Zone:Pattern 08:03. Marble Zone:Pattern 08:03. Marble Zone:Pattern 08:03. Marble Zone:Pattern 09:03. Marble Zone:Pattern 09:03. Marble Zone:Pattern 0A:03. Marble Zone:Pattern 0A:03. Marble Zone:Pattern 0A:03. Marble Zone:Pattern 0A:03. Marble Zone:Pattern 0A:03. Marble Zone:Pattern 0A:03. Marble Zone:Pattern 0A * 1
+
+[track "04. Spring Yard Zone"]
+rows = 144
+speed = 1
+tempo = 150
+
+[pattern 04. Spring Yard Zone:Pattern 00]
+noise_inst = hi hat
+noise = B-#(13) --- . B-#(31) --- . B-#(49) --- . B-#(67) --- . B-#(85) --- . B-#(103) --- . B-#(121) --- B-#(126) --- . B-#(139) ---
+dpcm_inst = inst
+dpcm = D-4(0) . --- . D-4(18) . --- . D-4(36) . --- . D-4(54) . --- . D-4(72) . --- . D-4(90) . --- . D-4(108) . --- D-4(120) . D-4(126) . --- C-4(138)
+exp5 = G#3(36) . --- . G#3(54) . --- . C-3(72) . --- . C-3(90) . --- . C#3(108) . --- . C#3(126) . ---
+exp8 = --- . E-4(138)
+exp9 = A-2(0) . --- . A-2(18) . --- . G-2(36) . --- . G-2(54) . --- . F-2(72) . --- . F-2(90) . --- . E-2(108) . --- . E-2(126) . --- D-2(138)
+exp11 = A-4(0,F) . --- . A-4(18) . --- . B-4(36) . --- . B-4(54) . --- . C-5(72) . --- . C-5(90) . --- . C#5(108) . --- . C#5(126) . ---
+exp12 = A-4(0,F) . --- . A-4(18) . --- . B-4(36) . --- . B-4(54) . --- . C-5(72) . --- . C-5(90) . --- . C#5(108) . --- . C#5(126) . ---
+
+[pattern 04. Spring Yard Zone:Pattern 01]
+noise_inst = hi hat
+noise = B-#(0) --- . B-#(13) --- B-#(18) --- . B-#(31) --- B-#(36) --- . B-#(49) --- B-#(54) --- . B-#(67) --- B-#(72) --- . B-#(85) --- B-#(90) --- . B-#(103) --- B-#(108) --- . B-#(121) --- B-#(126) --- . B-#(139) ---
+dpcm_inst = inst
+dpcm = --- . C-4(18) . --- . D-4(36) . --- . C-4(54) . --- . C-4(72) . --- . D-4(108) . --- . C-4(138)
+exp5 = E-5(0) . F-5(108) . G-5(126)
+exp8 = --- . E-4(12) . C-4(36) . --- . A-3(54) . --- . E-4(72) . C-4(102) . ---
+exp9 = --- . D-2(12) . E-2(36) . --- . D-2(54) . --- . E-2(72) . --- . D-2(90) . --- . E-2(108) . A-2(120) . --- . A-2(138)
+exp10 = A-4(18) . C-5(30) . D-5(36) . F-5(48) . --- . A-4(72) . C-5(84) . D-5(90) . F-5(102) . ---
+exp11 = E-5(0,9) . F-5(108) . G-5(126)
+exp12 = E-5(0,9) . F-5(108) . G-5(126)
+
+[pattern 04. Spring Yard Zone:Pattern 02]
+noise_inst = hi hat
+noise = B-#(0) --- . B-#(13) --- B-#(18) --- . B-#(31) --- B-#(36) --- . B-#(49) --- B-#(54) --- . B-#(67) --- B-#(72) --- . B-#(85) --- B-#(90) --- . B-#(103) --- B-#(108) --- . B-#(121) --- B-#(126) --- . B-#(139) ---
+dpcm_inst = inst
+dpcm = C-4(0) . --- . C-4(18) . --- . D-4(36) . --- . C-4(54) . --- . C-4(72) . --- . D-4(90) . --- . D-4(108) . --- . D-4(126) . --- C-4(138)
+exp5 = E-5(0) . C-5(108) . D-5(126)
+exp8 = F#4(138)
+exp9 = --- . E-3(12) . --- . C-3(36) . --- . C-3(54) . --- . A-2(72) . --- . A-2(90) . --- . F-2(108) . E-2(138)
+exp10 = A-5(18) . --- . G-5(54) . --- . F-5(90) . --- . E-5(108) . --- . F-5(120) . E-5(126) . ---
+exp11 = E-5(0) . C-5(108) . D-5(126)
+exp12 = E-5(0) . C-5(108) . D-5(126)
+
+[pattern 04. Spring Yard Zone:Pattern 03]
+dpcm_inst = inst
+dpcm = D-4(0) . --- . D-4(18) . --- . D-4(36) . --- . D-4(54) . --- . D-4(72) . --- . D-4(120) . D-4(126) . --- C-4(138)
+exp5 = E-5(0) . F-5(108) . G-5(126)
+exp8 = --- . F#4(12) . D-4(36) . --- . B-3(54) . --- . F#4(72) . D-4(108)
+exp9 = --- . E-2(12) . F#2(36) . --- . E-2(54) . --- . F#2(72) . --- . E-2(90) . --- . G-2(108) . A#2(120) . A-2(138)
+exp10 = A-4(0) . --- . A-4(12) . C#5(18) . --- . C#5(30) . E-5(36) . --- . E-5(48) . G-5(54) . --- . G-5(66) . A-5(72) . --- . F-4(138)
+exp11 = E-5(0) . F-5(108) . G-5(126)
+exp12 = E-5(0) . F-5(108) . G-5(126)
+
+[pattern 04. Spring Yard Zone:Pattern 04]
+dpcm_inst = inst
+dpcm = C-4(0) . --- . D-4(36) . --- . C-4(66) . C-4(72) . --- . D-4(90) . --- . D-4(108) . --- . D-4(126) . --- C-4(138)
+exp5 = A-5(0)
+exp8 = F-4(0) . E-4(138)
+exp9 = --- . A-2(12) . G-2(36) . --- . G-2(54) . --- . F-2(72) . --- . F-2(90) . --- . E-2(108) . --- . E-2(126) . --- D-2(138)
+exp10 = --- . F-4(12) . F-4(36) . --- . F-4(54) . --- . E-4(72) . --- . D-4(138)
+exp11 = A-5(0)
+exp12 = A-5(0)
+
+[pattern 04. Spring Yard Zone:Pattern 05]
+dpcm_inst = inst
+dpcm = C-4(0) . --- . D-4(36) . --- . C-4(66) . C-4(72) . --- . D-4(90) . --- . D-4(108) . --- . D-4(126) . --- C-4(138)
+exp5 = C#6(0) . --- . C#6(18) . --- . C#6(36) . --- . C#6(54) . --- . C#6(72) . --- . D-5(138)
+exp8 = --- . E-4(12) . C-4(36) . --- . A-3(54) . --- . E-4(72) . C-4(102) . ---
+exp9 = --- . E-2(12) . F#2(36) . --- . E-2(54) . --- . F#2(72) . --- . E-2(90) . --- . G-2(108) . A#2(120)
+exp10 = --- . D-4(12) . D-4(36) . --- . D-4(54) . --- . C-4(72) . ---
+exp11 = C#6(0) . --- . C#6(18) . --- . C#6(36) . --- . C#6(54) . --- . C#6(72) . --- . D-5(138)
+exp12 = C#6(0) . --- . C#6(18) . --- . C#6(36) . --- . C#6(54) . --- . C#6(72) . --- . D-5(138)
+
+[pattern 04. Spring Yard Zone:Pattern 06]
+exp5 = --- . D-5(12) . D-5(36) . --- . D-5(54) . --- . C-5(72) . --- . A-5(90) . --- . F-5(108) . --- . A#4(138)
+exp8 = F-4(0) . --- . F-4(18) . --- . G-4(36) . F-4(48) . G-4(54) . --- . A-4(72) . ---
+exp9 = A-2(0) . --- . A-2(18) . --- . A-2(36) . --- . A-2(54) . --- . A-2(72) . --- . A#2(138)
+exp10 = --- . D-4(12) . D-4(36) . --- . D-4(54) . --- . C-4(72) . --- . C-4(90) . --- . D-4(108) . E-4(120) . F-4(138)
+exp11 = --- . D-5(12) . D-5(36) . --- . D-5(54) . --- . C-5(72) . --- . A-5(90) . --- . F-5(108) . --- . A#4(138)
+exp12 = --- . D-5(12) . D-5(36) . --- . D-5(54) . --- . C-5(72) . --- . A-5(90) . --- . F-5(108) . --- . A#4(138)
+
+[pattern 04. Spring Yard Zone:Pattern 07]
+exp5 = --- . A#4(12) . A#4(36) . --- . A#4(54) . --- . A-4(72) . --- . D-5(138)
+exp8 = --- F-5(12) . E-5(36) . --- . D-5(54) . --- . C-5(72) . --- . D-5(90) . --- . C-5(108) . A-4(120) . A#4(138)
+exp9 = --- . A#2(12) . C-3(36) . --- . A#2(54) . --- . A-2(72) . --- . A#2(108) . A-2(120) . G-2(138)
+exp10 = A-5(12) . G-5(36) . --- . G-5(54) . --- . F-5(72) . --- . F-5(90) . --- . E-5(108) . F-5(120) . E-5(126) . D-5(138)
+exp11 = --- . A#4(12) . A#4(36) . --- . A#4(54) . --- . A-4(72) . --- . D-5(138)
+exp12 = --- . A#4(12) . A#4(36) . --- . A#4(54) . --- . A-4(72) . --- . D-5(138)
+
+[pattern 04. Spring Yard Zone:Pattern 08]
+exp5 = --- . A#4(12) . A#4(36) . --- . A#4(54) . --- . A-4(72) . --- . A-4(90) . --- . A#4(108) . C-5(120) . D-5(138)
+exp8 = --- . A#4(12) . C-5(36) . --- . A#4(54) . --- . A-4(72) . A#4(84) . --- . C-5(102) . ---
+exp9 = --- . G-2(12) . A-2(36) . --- . G-2(54) . --- . F-2(72) . --- . F-2(90) . --- . G-2(108) . A-2(120) . A#2(138)
+exp10 = ---
+exp11 = --- . A#4(12) . A#4(36) . --- . A#4(54) . --- . A-4(72) . --- . A-4(90) . --- . A#4(108) . C-5(120) . D-5(138)
+exp12 = --- . A#4(12) . A#4(36) . --- . A#4(54) . --- . A-4(72) . --- . A-4(90) . --- . A#4(108) . C-5(120) . D-5(138)
+
+[pattern 04. Spring Yard Zone:Pattern 09]
+exp5 = --- . A#4(12) . A#4(36) . --- . A#4(54) . --- . A-4(72) . ---
+exp8 = F-5(12) . E-5(36) . --- . D-5(54) . --- . C-5(72) . --- . D-5(90) . --- . C-5(108) . A-4(120)
+exp9 = --- . G-2(12) . A-2(36) . --- . G-2(54) . --- . F-2(72) . --- . F-2(90) . --- . G-2(108) . A-2(120) . E-2(138)
+exp11 = --- . A#4(12) . A#4(36) . --- . A#4(54) . --- . A-4(72) . ---
+exp12 = --- . A#4(12) . A#4(36) . --- . A#4(54) . --- . A-4(72) . ---
+
+[pattern 04. Spring Yard Zone:Pattern 0A]
+exp5 = A-4(0) . C#5(36) . E-5(72) . C#6(108) . D-6(138)
+exp8 = C-5(0) . G-5(36) . A-5(66) . --- . A-5(84) . G-5(90) . --- . F-5(108) . ===
+exp9 = --- . E-2(12) . E-2(36) . --- . E-2(54) . --- . A-2(72) . --- . A-2(108) . D-2(138)
+exp11 = A-4(0) . C#5(36) . E-5(72) . C#6(108) . D-6(138)
+exp12 = A-4(0) . C#5(36) . E-5(72) . C#6(108) . D-6(138)
+
+[pattern 04. Spring Yard Zone:Pattern 0B]
+exp5 = ---
+exp8 = E-5(18) . --- . E-5(36) . F-5(72) . E-5(108) . D-5(138) . ===
+exp9 = --- . D-2(138)
+exp11 = ---
+exp12 = ---
+
+[pattern 04. Spring Yard Zone:Pattern 0C]
+exp5 = E-5(0) . F-5(108) . G-5(126)
+exp8 = --- . E-4(138)
+exp11 = E-5(0,9) . F-5(108) . G-5(126)
+exp12 = E-5(0,9) . F-5(108) . G-5(126)
+
+[order 04. Spring Yard Zone]
+04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00 * 1
+04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 01:04. Spring Yard Zone:Pattern 01:04. Spring Yard Zone:Pattern 01:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 01:04. Spring Yard Zone:Pattern 01:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 01:04. Spring Yard Zone:Pattern 01:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00 * 1
+04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 01:04. Spring Yard Zone:Pattern 01:02:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:02:02:04. Spring Yard Zone:Pattern 01:02:02:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00 * 1
+04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 01:04. Spring Yard Zone:Pattern 01:03:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:03:03:04. Spring Yard Zone:Pattern 00:03:03:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00 * 1
+04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 01:02:04:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04:04:02:04:04:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00 * 1
+04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 01:04. Spring Yard Zone:Pattern 01:0C:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:05:04. Spring Yard Zone:Pattern 01:04. Spring Yard Zone:Pattern 00:0C:0C:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00 * 1
+04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 01:04. Spring Yard Zone:Pattern 01:02:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:02:02:04. Spring Yard Zone:Pattern 01:02:02:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00 * 1
+04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 01:04. Spring Yard Zone:Pattern 01:03:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:03:05:04. Spring Yard Zone:Pattern 00:03:03:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00 * 1
+04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 01:03:05:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:06:06:03:05:05:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00 * 1
+04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 01:04. Spring Yard Zone:Pattern 01:06:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:07:07:04:06:06:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00 * 1
+04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 01:04. Spring Yard Zone:Pattern 01:07:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:08:08:05:07:07:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00 * 1
+04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 01:04. Spring Yard Zone:Pattern 01:06:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:09:07:04:06:06:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00 * 1
+04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 01:04:08:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:0A:08:06:08:08:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00 * 1
+04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 01:04. Spring Yard Zone:Pattern 01:06:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:07:07:04:06:06:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00 * 1
+04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 01:04. Spring Yard Zone:Pattern 01:09:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:08:09:05:09:09:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00 * 1
+04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 01:04. Spring Yard Zone:Pattern 01:0A:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:0B:0A:07:0A:0A:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00:04. Spring Yard Zone:Pattern 00 * 1
+04. Spring Yard Zone:Pattern 01:04. Spring Yard Zone:Pattern 01:04. Spring Yard Zone:Pattern 01:02:05:0B:04. Spring Yard Zone:Pattern 01:04. Spring Yard Zone:Pattern 01:0C:0B:08:0B:0B:04. Spring Yard Zone:Pattern 01:04. Spring Yard Zone:Pattern 01:04. Spring Yard Zone:Pattern 01:04. Spring Yard Zone:Pattern 01:04. Spring Yard Zone:Pattern 01:04. Spring Yard Zone:Pattern 01:04. Spring Yard Zone:Pattern 01 * 1
+
+[track "05. Labyrinth Zone"]
+rows = 224
+speed = 1
+tempo = 150
+
+[pattern 05. Labyrinth Zone:Pattern 00]
+noise_inst = hi hat
+noise = C-#(42) . C-#(70) . C-#(84) . ---
+dpcm_inst = inst
+dpcm = D-4(0) . D-4(14) . D-4(28) . C-4(42) . --- . D-4(70) . D-4(84) . ---
+exp5 = A-5(0) . A-5(7) . F-5(14) . F-5(21) . D-5(28) . D-5(35) . ---
+exp6 = C-6(0) . C-6(7) . A-5(14) . A-5(21) . F-5(28) . F-5(35) . ---
+exp9 = A-5(0) . --- . F-5(14) . --- . D-5(28) . --- . G-5(42) . --- . G-5(70) . --- . G-5(84) . ---
+exp10 = A-5(0) . --- . F-5(14) . --- . D-5(28) . --- . G-5(42) . --- . G-5(70) . --- . G-5(84) . ---
+exp11 = C-5(0,F) . --- . A-4(14) . --- . F-4(28) . --- . C-5(42) . --- . C-5(70) . --- . C-5(84) . ---
+exp12 = D-2(42) . G-2(70) . --- . G-2(84) . ---
+
+[pattern 05. Labyrinth Zone:Pattern 01]
+noise_inst = hi hat
+noise = C-#(0) . C-#(28) . C-#(42) . C-#(56) . C-#(70) . C-#(84) . C-#(98) . C-#(112) . C-#(140) . C-#(154) . C-#(168) . C-#(182) . C-#(196) . C-#(210) . C-#(217)
+dpcm_inst = inst
+dpcm = C-4(0) . --- . C-4(42) . C-4(56) . --- . D-4(84) . --- . C-4(112) . --- . C-4(154) . C-4(168) . --- . D-4(196) . ---
+exp5 = --- . E-5(14) . --- . E-5(42) . --- . E-5(70) . --- . E-5(98) . --- . E-5(126) . --- . E-5(154) . --- . E-5(182) . E-5(189) . --- . E-5(210)
+exp6 = --- . G-5(14) . --- . G-5(42) . --- . G-5(70) . --- . G-5(98) . --- . G-5(126) . --- . G-5(154) . --- . G-5(182) . G-5(189) . --- . G-5(210)
+exp8 = --- . E-4(14) . G-4(28) . E-4(42) . G-4(56) . A-4(77) . B-4(98) . C-5(126) . B-4(140) . A-4(154) . G-4(168) . A-4(189) . G-4(203) . E-4(210)
+exp9 = ---
+exp10 = ---
+exp11 = G-3(182) . A-3(189) . C-4(196) . --- . A-3(210) . ---
+exp12 = C-2(0) . --- . E-2(42) . --- . G-2(56) . --- . A-2(84) . --- . B-2(112) . --- . A-2(154) . --- . G-2(168) . E-2(196)
+
+[pattern 05. Labyrinth Zone:Pattern 02]
+noise_inst = hi hat
+noise = C-#(0) . C-#(28) . C-#(42) . C-#(56) . C-#(70) . C-#(84) . C-#(98) . C-#(112) . C-#(140) . C-#(154) . C-#(168) . C-#(175) . C-#(182) . C-#(196) . C-#(203) . C-#(210)
+dpcm_inst = inst
+dpcm = C-4(0) . --- . C-4(42) . C-4(56) . --- . D-4(84) . --- . C-4(112) . --- . C-4(154) . C-4(168) . D-4(182) . D-4(196) . D-4(210)
+exp5 = --- . A-5(14) . --- . A-5(42) . --- . A-5(70) . --- . A-5(98) . --- . A-5(126) . --- . A-5(154) . --- . A-5(182) . A-5(189) . --- . A-5(210)
+exp6 = --- . C-6(14) . --- . C-6(42) . --- . C-6(70) . --- . C-6(98) . --- . C-6(126) . --- . C-6(154) . --- . C-6(182) . C-6(189) . --- . C-6(210)
+exp8 = --- . A-4(14) . C-5(28) . A-4(42) . C-5(56) . D-5(77) . E-5(98) . F-5(126) . E-5(140) . D-5(154) . C-5(168) . D-5(189) . C-5(203) . A-4(210)
+exp11 = E-4(182) . C-4(189) . A-3(196) . --- . C-4(210) . ---
+exp12 = F-2(0) . --- . A-2(42) . --- . C-3(56) . --- . D-3(84) . --- . E-3(112) . --- . D-3(154) . --- . C-3(168) . A-2(196) . ---
+
+[pattern 05. Labyrinth Zone:Pattern 03]
+noise_inst = hi hat
+noise = C-#(0) . C-#(28) . C-#(42) . C-#(56) . C-#(70) . C-#(84) . C-#(98) . C-#(112) . C-#(140) . C-#(154) . C-#(168) . C-#(182) . C-#(196) . C-#(210)
+dpcm_inst = inst
+dpcm = C-4(0) . --- . D-4(28) . C-4(42) . C-4(56) . --- . D-4(84) . --- . C-4(112) . --- . D-4(140) . C-4(154) . C-4(168) . --- . D-4(196) . ---
+exp5 = --- . E-5(14) . --- . E-5(42) . --- . E-5(70) . --- . E-5(98) . --- . E-5(126) . E-5(133) . --- . E-5(154) . --- . A#5(182) . --- . A#5(210)
+exp6 = --- . G-5(14) . --- . G-5(42) . --- . G-5(70) . --- . G-5(98) . --- . G-5(126) . G-5(133) . --- . G-5(154) . --- . C#6(182) . --- . C#6(210)
+exp8 = --- . A-4(14) . C-5(28) . A-4(42) . C-5(56) . D-5(77) . E-5(98) . F-5(126) . E-5(140) . D-5(154) . C-5(168) . A-4(196)
+exp9 = E-5(0,B) . F-5(168) . G-5(196)
+exp10 = E-5(0,B) . F-5(168) . G-5(196)
+exp11 = C-4(182) . D-4(189) . F-4(196) . --- . D-4(210) . ---
+exp12 = C-2(0) . --- . E-2(42) . --- . G-2(56) . --- . E-2(84) . --- . C-3(112) . --- . C-3(126) . --- . G-2(140) . C-3(154) . --- . F#2(168) . ---
+
+[pattern 05. Labyrinth Zone:Pattern 04]
+noise_inst = hi hat
+noise = --- . C-#(7) . --- . C-#(21) . --- . C-#(35) . C-#(42) . C-#(56) . --- . C-#(70) . --- . C-#(84) . --- . C-#(98) . --- . C-#(112) . --- . C-#(126) . --- . C-#(140) . --- . C-#(154) . --- . C-#(168) . --- . C-#(182) . --- . C-#(196) . --- . C-#(210)
+dpcm_inst = inst
+dpcm = C-4(0) . --- . D-4(28) . C-4(42) . C-4(56) . --- . D-4(84) . --- . C-4(112) . --- . D-4(140) . C-4(154) . C-4(168) . --- . D-4(196) . D-4(210)
+exp5 = --- . A-5(14) . --- . A-5(42) . --- . G-5(70) . G-5(77) . --- . G-5(98) . --- . F-5(126) . --- . F-5(154) . --- . E-5(182) . E-5(189) . --- . E-5(210)
+exp6 = --- . C-6(14) . --- . C-6(42) . --- . B-5(70) . B-5(77) . --- . B-5(98) . --- . A-5(126) . --- . A-5(154) . --- . G-5(182) . G-5(189) . --- . G-5(210)
+exp8 = D-5(0) . C-5(9) . D-5(19) . C-5(28) . ---
+exp9 = C-5(0) . ---
+exp10 = C-5(0) . ---
+exp11 = A-4(182) . F-4(189) . C-4(196) . --- . F-4(210) . ---
+exp12 = F-2(0) . --- . F-2(42) . E-2(56) . --- . E-2(98) . D-2(112) . --- . D-2(154) . C-2(168) . D-2(182) . E-2(196)
+
+[pattern 05. Labyrinth Zone:Pattern 05]
+noise_inst = hi hat
+noise = C-#(0) . --- . C-#(14) . --- . C-#(28) . --- . C-#(42) . --- . C-#(56) . --- . C-#(70) . --- . C-#(84) . --- . C-#(98) . --- . C-#(112) . --- . C-#(126) . --- . C-#(140) . --- . C-#(154) . --- . C-#(168) . C-#(175) . C-#(182) . C-#(196) . C-#(203) . C-#(210)
+dpcm_inst = inst
+dpcm = C-4(0) . --- . D-4(28) . C-4(42) . C-4(56) . --- . D-4(84) . --- . C-4(112) . --- . D-4(140) . C-4(154) . C-4(168) . D-4(182) . D-4(196) . D-4(210)
+exp5 = --- . A-5(14) . --- . A-5(42) . --- . G-5(70) . G-5(77) . --- . G-5(98) . --- . B-5(126) . --- . B-5(154) . --- . B-5(182) . B-5(189) . --- . B-5(210)
+exp6 = --- . C-6(14) . --- . C-6(42) . --- . B-5(70) . B-5(77) . --- . B-5(98) . --- . D-6(126) . --- . D-6(154) . --- . C#6(182) . C#6(189) . --- . C#6(210)
+exp8 = C-5(0) . C-5(28) . C-5(42) . D-5(56) . C-5(77) . F-5(98) . E-5(126) . D-5(140) . C-5(154) . D-5(168) . E-5(189)
+exp9 = C-5(0) . D-5(56) . E-5(112) . G-5(168)
+exp10 = C-5(0) . D-5(56) . E-5(112) . G-5(168)
+exp11 = G-3(126) . --- . A-3(154) . --- . A#3(182) . --- . A#3(196) . --- . C#4(210) . ---
+exp12 = F-2(0) . --- . F-2(42) . E-2(56) . --- . E-2(98) . A-2(112) . --- . A-2(154) . A-2(168) . ---
+
+[pattern 05. Labyrinth Zone:Pattern 06]
+noise_inst = hi hat
+noise = C-#(0) . --- . C-#(14) . --- . C-#(28) . --- . C-#(42) . --- . C-#(56) . --- . C-#(70) . --- . C-#(84) . --- . C-#(98) . --- . C-#(112) . --- . C-#(126) . --- . C-#(140) . --- . C-#(154) . --- . C-#(168) . --- . C-#(196) . ---
+exp5 = --- . A-5(14) . --- . A-5(42) . --- . A#5(70) . A#5(77) . --- . A#5(98) . --- . E-5(126) . --- . E-5(154) . D-5(168) . F-5(182) . A-5(196) . ---
+exp6 = --- . C-6(14) . --- . C-6(42) . --- . D-6(70) . D-6(77) . --- . D-6(98) . --- . G-5(126) . --- . G-5(154) . F-5(168) . A-5(182) . C-6(196) . ---
+exp8 = C-5(0) . C-5(28) . C-5(42) . D-5(56) . C-5(77) . E-5(98)
+exp11 = E-4(0) . --- . E-4(42) . --- . D-4(56) . --- . D-4(98) . --- . C-4(112) . --- . C-4(154) . --- . B-3(168) . --- . C-4(182) . --- . D-4(196) . ---
+exp12 = F-2(0) . --- . F-2(42) . A#2(56) . --- . A#2(98) . C-3(112) . --- . C-3(154) . G-2(168) . G-2(196)
+
+[pattern 05. Labyrinth Zone:Pattern 07]
+exp8 = F-5(0) . E-5(14) . D-5(28) . C-5(42) . A#4(56) . A-4(70) . G-4(84) . F-4(98) . E-4(112) . C-5(126)
+exp11 = E-4(0) . --- . E-4(42) . --- . D-4(56) . --- . D-4(98) . --- . A-3(126) . --- . B-3(154) . --- . C#4(182) . --- . C#4(196) . --- . E-4(210) . ---
+
+[pattern 05. Labyrinth Zone:Pattern 08]
+exp11 = E-4(0) . --- . E-4(42) . --- . D-4(56) . --- . D-4(98) . --- . G-3(126) . --- A-3(133) . --- C-4(140) . --- C-4(147) . --- A-3(154) . --- G-3(161) . --- C-4(168) . --- C-4(175) . --- A-3(182) . --- G-3(189) . --- C-4(196) . --- C-4(203) . --- A-3(210) . --- G-3(217) . ---
+
+[pattern 05. Labyrinth Zone:Pattern 09]
+
+[order 05. Labyrinth Zone]
+05. Labyrinth Zone:Pattern 00:05. Labyrinth Zone:Pattern 00:05. Labyrinth Zone:Pattern 00:05. Labyrinth Zone:Pattern 00:05. Labyrinth Zone:Pattern 00:05. Labyrinth Zone:Pattern 00:05. Labyrinth Zone:Pattern 00:05. Labyrinth Zone:Pattern 00:05. Labyrinth Zone:Pattern 00:05. Labyrinth Zone:Pattern 00:05. Labyrinth Zone:Pattern 00:05. Labyrinth Zone:Pattern 00:05. Labyrinth Zone:Pattern 00:05. Labyrinth Zone:Pattern 00:05. Labyrinth Zone:Pattern 00:05. Labyrinth Zone:Pattern 00:05. Labyrinth Zone:Pattern 00:05. Labyrinth Zone:Pattern 00:05. Labyrinth Zone:Pattern 00:05. Labyrinth Zone:Pattern 00 * 1
+05. Labyrinth Zone:Pattern 01:05. Labyrinth Zone:Pattern 01:05. Labyrinth Zone:Pattern 01:05. Labyrinth Zone:Pattern 01:05. Labyrinth Zone:Pattern 01:05. Labyrinth Zone:Pattern 01:05. Labyrinth Zone:Pattern 01:05. Labyrinth Zone:Pattern 01:05. Labyrinth Zone:Pattern 01:05. Labyrinth Zone:Pattern 01:05. Labyrinth Zone:Pattern 01:05. Labyrinth Zone:Pattern 01:05. Labyrinth Zone:Pattern 01:05. Labyrinth Zone:Pattern 01:05. Labyrinth Zone:Pattern 01:05. Labyrinth Zone:Pattern 01:05. Labyrinth Zone:Pattern 01:05. Labyrinth Zone:Pattern 01:05. Labyrinth Zone:Pattern 01:05. Labyrinth Zone:Pattern 01 * 1
+05. Labyrinth Zone:Pattern 02:05. Labyrinth Zone:Pattern 02:05. Labyrinth Zone:Pattern 02:05. Labyrinth Zone:Pattern 02:05. Labyrinth Zone:Pattern 01:05. Labyrinth Zone:Pattern 01:05. Labyrinth Zone:Pattern 01:05. Labyrinth Zone:Pattern 02:05. Labyrinth Zone:Pattern 01:05. Labyrinth Zone:Pattern 02:05. Labyrinth Zone:Pattern 02:05. Labyrinth Zone:Pattern 02:05. Labyrinth Zone:Pattern 01:05. Labyrinth Zone:Pattern 02:05. Labyrinth Zone:Pattern 02:05. Labyrinth Zone:Pattern 02:05. Labyrinth Zone:Pattern 02:05. Labyrinth Zone:Pattern 02:05. Labyrinth Zone:Pattern 02:05. Labyrinth Zone:Pattern 02 * 1
+05. Labyrinth Zone:Pattern 03:05. Labyrinth Zone:Pattern 03:05. Labyrinth Zone:Pattern 03:05. Labyrinth Zone:Pattern 01:05. Labyrinth Zone:Pattern 01:05. Labyrinth Zone:Pattern 02:05. Labyrinth Zone:Pattern 02:05. Labyrinth Zone:Pattern 03:05. Labyrinth Zone:Pattern 02:05. Labyrinth Zone:Pattern 02:05. Labyrinth Zone:Pattern 02:05. Labyrinth Zone:Pattern 03:05. Labyrinth Zone:Pattern 02:05. Labyrinth Zone:Pattern 03:05. Labyrinth Zone:Pattern 03:05. Labyrinth Zone:Pattern 03:05. Labyrinth Zone:Pattern 03:05. Labyrinth Zone:Pattern 03:05. Labyrinth Zone:Pattern 03:05. Labyrinth Zone:Pattern 03 * 1
+05. Labyrinth Zone:Pattern 04:05. Labyrinth Zone:Pattern 04:05. Labyrinth Zone:Pattern 04:05. Labyrinth Zone:Pattern 03:05. Labyrinth Zone:Pattern 01:05. Labyrinth Zone:Pattern 02:05. Labyrinth Zone:Pattern 02:05. Labyrinth Zone:Pattern 04:05. Labyrinth Zone:Pattern 03:05. Labyrinth Zone:Pattern 02:05. Labyrinth Zone:Pattern 02:05. Labyrinth Zone:Pattern 04:05. Labyrinth Zone:Pattern 02:05. Labyrinth Zone:Pattern 04:05. Labyrinth Zone:Pattern 04:05. Labyrinth Zone:Pattern 04:05. Labyrinth Zone:Pattern 04:05. Labyrinth Zone:Pattern 04:05. Labyrinth Zone:Pattern 04:05. Labyrinth Zone:Pattern 04 * 1
+05. Labyrinth Zone:Pattern 05:05. Labyrinth Zone:Pattern 05:05. Labyrinth Zone:Pattern 05:05. Labyrinth Zone:Pattern 03:05. Labyrinth Zone:Pattern 02:05. Labyrinth Zone:Pattern 03:05. Labyrinth Zone:Pattern 03:05. Labyrinth Zone:Pattern 05:05. Labyrinth Zone:Pattern 04:05. Labyrinth Zone:Pattern 02:05. Labyrinth Zone:Pattern 02:05. Labyrinth Zone:Pattern 05:05. Labyrinth Zone:Pattern 03:05. Labyrinth Zone:Pattern 05:05. Labyrinth Zone:Pattern 05:05. Labyrinth Zone:Pattern 05:05. Labyrinth Zone:Pattern 05:05. Labyrinth Zone:Pattern 05:05. Labyrinth Zone:Pattern 05:05. Labyrinth Zone:Pattern 05 * 1
+05. Labyrinth Zone:Pattern 06:05. Labyrinth Zone:Pattern 06:05. Labyrinth Zone:Pattern 06:05. Labyrinth Zone:Pattern 04:05. Labyrinth Zone:Pattern 03:05. Labyrinth Zone:Pattern 04:05. Labyrinth Zone:Pattern 04:05. Labyrinth Zone:Pattern 06:05. Labyrinth Zone:Pattern 05:05. Labyrinth Zone:Pattern 03:05. Labyrinth Zone:Pattern 03:05. Labyrinth Zone:Pattern 06:05. Labyrinth Zone:Pattern 04:05. Labyrinth Zone:Pattern 06:05. Labyrinth Zone:Pattern 06:05. Labyrinth Zone:Pattern 06:05. Labyrinth Zone:Pattern 06:05. Labyrinth Zone:Pattern 06:05. Labyrinth Zone:Pattern 06:05. Labyrinth Zone:Pattern 06 * 1
+05. Labyrinth Zone:Pattern 07:05. Labyrinth Zone:Pattern 07:05. Labyrinth Zone:Pattern 07:05. Labyrinth Zone:Pattern 05:05. Labyrinth Zone:Pattern 04:05. Labyrinth Zone:Pattern 05:05. Labyrinth Zone:Pattern 05:05. Labyrinth Zone:Pattern 07:05. Labyrinth Zone:Pattern 06:05. Labyrinth Zone:Pattern 04:05. Labyrinth Zone:Pattern 04:05. Labyrinth Zone:Pattern 07:05. Labyrinth Zone:Pattern 05:05. Labyrinth Zone:Pattern 07:05. Labyrinth Zone:Pattern 07:05. Labyrinth Zone:Pattern 07:05. Labyrinth Zone:Pattern 07:05. Labyrinth Zone:Pattern 07:05. Labyrinth Zone:Pattern 07:05. Labyrinth Zone:Pattern 07 * 1
+05. Labyrinth Zone:Pattern 08:05. Labyrinth Zone:Pattern 08:05. Labyrinth Zone:Pattern 08:05. Labyrinth Zone:Pattern 04:05. Labyrinth Zone:Pattern 03:05. Labyrinth Zone:Pattern 04:05. Labyrinth Zone:Pattern 04:05. Labyrinth Zone:Pattern 08:05. Labyrinth Zone:Pattern 05:05. Labyrinth Zone:Pattern 03:05. Labyrinth Zone:Pattern 03:05. Labyrinth Zone:Pattern 06:05. Labyrinth Zone:Pattern 04:05. Labyrinth Zone:Pattern 08:05. Labyrinth Zone:Pattern 08:05. Labyrinth Zone:Pattern 08:05. Labyrinth Zone:Pattern 08:05. Labyrinth Zone:Pattern 08:05. Labyrinth Zone:Pattern 08:05. Labyrinth Zone:Pattern 08 * 1
+05. Labyrinth Zone:Pattern 09:05. Labyrinth Zone:Pattern 09:05. Labyrinth Zone:Pattern 09:05. Labyrinth Zone:Pattern 06:05. Labyrinth Zone:Pattern 05:05. Labyrinth Zone:Pattern 06:05. Labyrinth Zone:Pattern 06:05. Labyrinth Zone:Pattern 09:05. Labyrinth Zone:Pattern 07:05. Labyrinth Zone:Pattern 05:05. Labyrinth Zone:Pattern 05:05. Labyrinth Zone:Pattern 08:05. Labyrinth Zone:Pattern 06:05. Labyrinth Zone:Pattern 09:05. Labyrinth Zone:Pattern 09:05. Labyrinth Zone:Pattern 09:05. Labyrinth Zone:Pattern 09:05. Labyrinth Zone:Pattern 09:05. Labyrinth Zone:Pattern 09:05. Labyrinth Zone:Pattern 09 * 1
+
+[track "06. Star Light Zone"]
+rows = 224
+speed = 1
+tempo = 150
+
+[pattern 06. Star Light Zone:Pattern 00]
+noise_inst = hi hat
+noise = B-#(56,7) . B-#(63) . B-#(70)
+exp8 = G-3(0) . A-3(28) . G-4(56)
+exp12 = G-4(0) . A-4(28) . G-5(56)
+
+[pattern 06. Star Light Zone:Pattern 01]
+noise_inst = hi hat
+noise = B-#(0,7) . B-#(7) . B-#(14) . B-#(28) . B-#(35) . B-#(42) . B-#(56) . B-#(63) . B-#(70) . B-#(84) . B-#(91) . B-#(98) . B-#(112) . B-#(119) . B-#(126) . B-#(140) . B-#(147) . B-#(154) . B-#(168) . B-#(175) . B-#(182) . B-#(196) . B-#(203) . B-#(210)
+dpcm_inst = inst
+dpcm = C-4(0) . --- . C-4(28) . --- . C-4(56) . --- . C-4(84) . --- . C-4(112) . --- . C-4(140) . --- . C-4(168) . --- . C-4(196) . ---
+exp5 = G-4(0) . --- . G-4(21) . --- . G-4(42) . F-4(112) . --- . F-4(133) . --- . E-4(154)
+exp6 = E-4(0) . --- . E-4(21) . --- . E-4(42) . D-4(112) . --- . D-4(133) . --- . C#4(154)
+exp8 = E-4(0) . E-4(98) . F-4(105) . G-4(112) . A-4(133) . A#4(154) . A-4(168) . G-4(196)
+exp9 = C-3(0) . --- . C-3(21) . --- . C-3(42) . --- . C-3(98) --- C-3(105) --- A#2(112) . --- . A#2(133) . --- . A-2(154) . --- . A-2(210) --- A-2(217) ---
+exp10 = G-3(0) . --- . G-3(21) . --- . G-3(42) . F-3(112) . --- . F-3(133) . --- . E-3(154)
+exp11 = E-3(0) . --- . E-3(21) . --- . E-3(42) . D-3(112) . --- . D-3(133) . --- . C#3(154)
+exp12 = E-5(0) . E-5(98) . F-5(105) . G-5(112) . A-5(133) . A#5(154) . A-5(168) . G-5(196)
+
+[pattern 06. Star Light Zone:Pattern 02]
+noise_inst = hi hat
+noise = B-#(0,7) . B-#(7) . B-#(14) . B-#(28) . B-#(35) . B-#(42) . B-#(56) . B-#(63) . B-#(70) . B-#(84) . B-#(91) . B-#(98) . B-#(112) . B-#(119) . B-#(126) . B-#(140) . B-#(147) . B-#(154) . B-#(168) . B-#(175) . B-#(182) . B-#(196) . B-#(203) . B-#(210)
+dpcm_inst = inst
+dpcm = C-4(0) . --- . C-4(28) . --- . C-4(56) . --- . C-4(84) . --- . C-4(112) . --- . C-4(140) . --- . C-4(168) . --- . C-4(196) . ---
+exp5 = A-4(0) . G-4(21) . F-4(42) . A-4(56) . G-4(77) . F-4(98) . A-4(112) . G-4(133) . F-4(154)
+exp6 = F-4(0) . E-4(21) . D-4(42) . F-4(56) . E-4(77) . D-4(98) . F-4(112) . E-4(133) . D-4(154)
+exp8 = F-4(0) . F-4(70) . E-4(84) . F-4(98) . D-4(168) . E-4(196)
+exp9 = D-3(0) . --- . D-3(21) . --- . D-3(42) --- D-3(49) --- C#3(56) . --- . C#3(77) . --- . C#3(98) --- C#3(105) --- C-3(112) . --- . C-3(133) . --- . C-3(154) --- C-3(161) --- B-2(168) . --- . B-2(189) . --- . B-2(210) --- B-2(217) ---
+exp10 = A-3(0) . G-3(21) . F-3(42) . A-3(56) . G-3(77) . F-3(98) . A-3(112) . G-3(133) . F-3(154)
+exp11 = F-3(0) . E-3(21) . D-3(42) . F-3(56) . E-3(77) . D-3(98) . F-3(112) . E-3(133) . D-3(154)
+exp12 = F-5(0) . F-5(70) . E-5(84) . F-5(98) . D-5(168) . E-5(196)
+
+[pattern 06. Star Light Zone:Pattern 03]
+exp5 = F-4(0) . --- . F-4(21) . --- . F-4(42) . G#4(112) . --- . G#4(133) . --- . G#4(154)
+exp6 = D-4(0) . --- . D-4(21) . --- . D-4(42) . F-4(112) . --- . F-4(133) . --- . F-4(154)
+exp8 = F-4(0) . D-4(98) . E-4(105) . F-4(112) . G-4(133) . G#4(154) . G-4(168) . F-4(196)
+exp9 = G-2(0) . --- . G-2(21) . --- . G-2(42) . --- . G-2(98) --- G-2(105) --- B-2(112) . --- . B-2(133) . --- . B-2(154) . --- . B-2(210) --- B-2(217) ---
+exp10 = F-3(0) . --- . F-3(21) . --- . F-3(42) . G#3(112) . --- . G#3(133) . --- . G#3(154)
+exp11 = D-3(0) . --- . D-3(21) . --- . D-3(42) . F-3(112) . --- . F-3(133) . --- . F-3(154)
+exp12 = F-5(0) . D-5(98) . E-5(105) . F-5(112) . G-5(133) . G#5(154) . G-5(168) . F-5(196)
+
+[pattern 06. Star Light Zone:Pattern 04]
+exp5 = G-4(0) . --- . G-4(21) . --- . G-4(42) . B-4(98) . --- . B-4(126) . --- . A-4(140) . --- . G-4(168) . --- . F-4(182)
+exp6 = E-4(0) . --- . E-4(21) . --- . E-4(42) . G-4(98) . --- . G-4(126) . --- . F-4(140) . --- . E-4(168) . --- . D-4(182)
+exp8 = E-4(0) . F-4(70) . E-4(84) . D-4(98) . G-3(140) . A-3(168) . G-4(196)
+exp9 = C-3(0) . --- . C-3(21) . --- . C-3(42) . --- . C-3(98) --- C-3(105) --- D-3(112) . --- . D-3(133) . --- . G-2(154) . --- . D-3(210) --- G-2(217) ---
+exp10 = G-3(0) . --- . G-3(21) . --- . G-3(42) . B-3(98) . --- . B-3(126) . --- . A-3(140) . --- . G-3(168) . --- . F-3(182)
+exp11 = E-3(0) . --- . E-3(21) . --- . E-3(42) . G-3(98) . --- . G-3(126) . --- . F-3(140) . --- . E-3(168) . --- . D-3(182)
+exp12 = E-5(0) . F-5(70) . E-5(84) . D-5(98) . G-4(140) . A-4(168) . G-5(196)
+
+[pattern 06. Star Light Zone:Pattern 05]
+exp5 = --- . B-4(14) . === . --- . B-4(35) . === . --- . B-4(56) . === . --- . B-4(77) . === . --- . B-4(98) === B-4(105) . --- . C-5(126) . === . --- . C-5(147) . === . --- . C-5(168) . === . --- . C-5(189) . === . --- . C-5(210) === C-5(217)
+exp6 = --- . G-4(14) . === . --- . G-4(35) . === . --- . G-4(56) . === . --- . G-4(77) . === . --- . G-4(98) === G-4(105) . --- . A-4(126) . === . --- . A-4(147) . === . --- . A-4(168) . === . --- . A-4(189) . === . --- . A-4(210) === A-4(217)
+exp8 = E-4(0) . --- . E-5(70) . C-5(84) . ---
+exp9 = G-2(0) . --- . G-2(21) . --- . G-2(42) . --- . G-2(98) --- G-2(105) --- B-2(112) . --- . B-2(133) . --- . B-2(154) . --- . D-3(210) --- B-2(217) ---
+exp10 = --- . B-3(14) . === . --- . B-3(35) . === . --- . B-3(56) . === . --- . B-3(77) . === . --- . B-3(98) === B-3(105) . --- . C-4(126) . === . --- . C-4(147) . === . --- . C-4(168) . === . --- . C-4(189) . === . --- . C-4(210) === C-4(217)
+exp11 = --- . G-3(14) . === . --- . G-3(35) . === . --- . G-3(56) . === . --- . G-3(77) . === . --- . G-3(98) === G-3(105) . --- . A-3(126) . === . --- . A-3(147) . === . --- . A-3(168) . === . --- . A-3(189) . === . --- . A-3(210) === A-3(217)
+exp12 = E-5(0) . G-4(14) . A-4(21) . C-5(28) . --- C-5(35) . --- . A-4(49) . C-5(56) . --- C-5(63) . --- . E-6(84) . E-5(126) . --- . C-5(154) . --- . A-4(182) . C-5(196) . A-4(210)
+
+[pattern 06. Star Light Zone:Pattern 06]
+exp5 = --- . D-5(14) . === . --- . D-5(35) . === . --- . D-5(56) . === . --- . D-5(77) . === . --- . D-5(98) === D-5(105) . --- . E-5(126) . === . --- . E-5(147) . === . --- . E-5(168) . === . --- . D-5(189) . === . --- . B-4(210) . ===
+exp6 = --- . B-4(14) . === . --- . B-4(35) . === . --- . B-4(56) . === . --- . B-4(77) . === . --- . B-4(98) === B-4(105) . --- . C-5(126) . === . --- . C-5(147) . === . --- . C-5(168) . === . --- . B-4(189) . === . --- . G-4(210) . ===
+exp8 = E-5(70) . C-5(84) . ---
+exp9 = C-3(0) . --- . C-3(21) . --- . C-3(42) . --- . G-2(98) --- C-3(105) --- D-3(112) . --- . D-3(133) . --- . D-3(154) . --- . G-2(210) --- D-3(217) ---
+exp10 = --- . D-4(14) . === . --- . D-4(35) . === . --- . D-4(56) . === . --- . D-4(77) . === . --- . D-4(98) === D-4(105) . --- . E-4(126) . === . --- . E-4(147) . === . --- . E-4(168) . === . --- . D-4(189) . === . --- . B-3(210) . ===
+exp11 = --- . B-3(14) . === . --- . B-3(35) . === . --- . B-3(56) . === . --- . B-3(77) . === . --- . B-3(98) === B-3(105) . --- . C-4(126) . === . --- . C-4(147) . === . --- . C-4(168) . === . --- . B-3(189) . === . --- . G-3(210) . ===
+exp12 = --- . G-4(14) . A-4(21) . C-5(28) . --- C-5(35) . --- . A-4(49) . C-5(56) . --- C-5(63) . --- . E-6(84) . E-5(126) . F-5(140) . E-5(154) . F-5(168) . G-5(182) . --- . C-5(210)
+
+[pattern 06. Star Light Zone:Pattern 07]
+exp5 = --- . D-5(14) . === . --- . D-5(35) . === . --- . D-5(56) . === . --- . D-5(77) . === . --- . D-5(98) === D-5(105) . --- . A-4(140)
+exp6 = --- . B-4(14) . === . --- . B-4(35) . === . --- . B-4(56) . === . --- . B-4(77) . === . --- . B-4(98) === B-4(105) . --- . F-4(140)
+exp8 = E-5(70) . C-5(84) . G-3(140) . A-3(168) . G-4(196)
+exp9 = E-3(0) . --- . E-3(21) . --- . E-3(42) . --- . C-3(98) --- E-3(105) --- F-3(112) . --- . F-3(133) . --- . F-3(154) . --- . G-3(210) --- F-3(217) ---
+exp10 = --- . D-4(14) . === . --- . D-4(35) . === . --- . D-4(56) . === . --- . D-4(77) . === . --- . D-4(98) === D-4(105) . --- . A-3(140)
+exp11 = --- . B-3(14) . === . --- . B-3(35) . === . --- . B-3(56) . === . --- . B-3(77) . === . --- . B-3(98) === B-3(105) . --- . F-3(140)
+exp12 = --- . G-4(14) . A-4(21) . C-5(28) . --- C-5(35) . --- . A-4(49) . C-5(56) . --- C-5(63) . --- . E-6(84) . E-5(126) . --- . C-5(154) . --- . A-4(182) --- A-4(189) . C-5(196) . A-4(210)
+
+[pattern 06. Star Light Zone:Pattern 08]
+exp9 = E-3(0) . --- . E-3(21) . --- . E-3(42) . --- . E-3(98) --- F-3(105) --- G-3(112) . --- . G-2(140)
+exp12 = --- . G-4(14) . A-4(21) . C-5(28) . --- C-5(35) . --- . A-4(49) . C-5(56) . --- C-5(63) . --- . E-6(84) . E-5(98) . F-5(105) . G-5(112) . --- . B-5(140)
+
+[pattern 06. Star Light Zone:Pattern 09]
+
+[pattern 06. Star Light Zone:Pattern 0A]
+
+[pattern 06. Star Light Zone:Pattern 0B]
+
+[order 06. Star Light Zone]
+06. Star Light Zone:Pattern 00:06. Star Light Zone:Pattern 00:06. Star Light Zone:Pattern 00:06. Star Light Zone:Pattern 00:06. Star Light Zone:Pattern 00:06. Star Light Zone:Pattern 00:06. Star Light Zone:Pattern 00:06. Star Light Zone:Pattern 00:06. Star Light Zone:Pattern 00:06. Star Light Zone:Pattern 00:06. Star Light Zone:Pattern 00:06. Star Light Zone:Pattern 00:06. Star Light Zone:Pattern 00:06. Star Light Zone:Pattern 00:06. Star Light Zone:Pattern 00:06. Star Light Zone:Pattern 00:06. Star Light Zone:Pattern 00:06. Star Light Zone:Pattern 00:06. Star Light Zone:Pattern 00:06. Star Light Zone:Pattern 00 * 1
+06. Star Light Zone:Pattern 01:06. Star Light Zone:Pattern 01:06. Star Light Zone:Pattern 01:06. Star Light Zone:Pattern 01:06. Star Light Zone:Pattern 01:06. Star Light Zone:Pattern 01:06. Star Light Zone:Pattern 01:06. Star Light Zone:Pattern 01:06. Star Light Zone:Pattern 01:06. Star Light Zone:Pattern 01:06. Star Light Zone:Pattern 01:06. Star Light Zone:Pattern 01:06. Star Light Zone:Pattern 01:06. Star Light Zone:Pattern 01:06. Star Light Zone:Pattern 01:06. Star Light Zone:Pattern 01:06. Star Light Zone:Pattern 01:06. Star Light Zone:Pattern 01:06. Star Light Zone:Pattern 01:06. Star Light Zone:Pattern 01 * 1
+06. Star Light Zone:Pattern 02:06. Star Light Zone:Pattern 02:06. Star Light Zone:Pattern 02:06. Star Light Zone:Pattern 01:06. Star Light Zone:Pattern 01:06. Star Light Zone:Pattern 02:06. Star Light Zone:Pattern 02:06. Star Light Zone:Pattern 02:06. Star Light Zone:Pattern 02:06. Star Light Zone:Pattern 02:06. Star Light Zone:Pattern 02:06. Star Light Zone:Pattern 02:06. Star Light Zone:Pattern 02:06. Star Light Zone:Pattern 02:06. Star Light Zone:Pattern 02:06. Star Light Zone:Pattern 02:06. Star Light Zone:Pattern 02:06. Star Light Zone:Pattern 02:06. Star Light Zone:Pattern 02:06. Star Light Zone:Pattern 02 * 1
+06. Star Light Zone:Pattern 03:06. Star Light Zone:Pattern 03:06. Star Light Zone:Pattern 03:06. Star Light Zone:Pattern 01:06. Star Light Zone:Pattern 01:06. Star Light Zone:Pattern 03:06. Star Light Zone:Pattern 03:06. Star Light Zone:Pattern 03:06. Star Light Zone:Pattern 03:06. Star Light Zone:Pattern 03:06. Star Light Zone:Pattern 03:06. Star Light Zone:Pattern 03:06. Star Light Zone:Pattern 03:06. Star Light Zone:Pattern 03:06. Star Light Zone:Pattern 03:06. Star Light Zone:Pattern 03:06. Star Light Zone:Pattern 03:06. Star Light Zone:Pattern 03:06. Star Light Zone:Pattern 03:06. Star Light Zone:Pattern 03 * 1
+06. Star Light Zone:Pattern 04:06. Star Light Zone:Pattern 04:06. Star Light Zone:Pattern 04:06. Star Light Zone:Pattern 01:06. Star Light Zone:Pattern 01:06. Star Light Zone:Pattern 04:06. Star Light Zone:Pattern 04:06. Star Light Zone:Pattern 04:06. Star Light Zone:Pattern 04:06. Star Light Zone:Pattern 04:06. Star Light Zone:Pattern 04:06. Star Light Zone:Pattern 04:06. Star Light Zone:Pattern 04:06. Star Light Zone:Pattern 04:06. Star Light Zone:Pattern 04:06. Star Light Zone:Pattern 04:06. Star Light Zone:Pattern 04:06. Star Light Zone:Pattern 04:06. Star Light Zone:Pattern 04:06. Star Light Zone:Pattern 04 * 1
+06. Star Light Zone:Pattern 05:06. Star Light Zone:Pattern 05:06. Star Light Zone:Pattern 05:06. Star Light Zone:Pattern 01:06. Star Light Zone:Pattern 01:06. Star Light Zone:Pattern 01:06. Star Light Zone:Pattern 01:06. Star Light Zone:Pattern 05:06. Star Light Zone:Pattern 01:06. Star Light Zone:Pattern 01:06. Star Light Zone:Pattern 01:06. Star Light Zone:Pattern 01:06. Star Light Zone:Pattern 01:06. Star Light Zone:Pattern 05:06. Star Light Zone:Pattern 05:06. Star Light Zone:Pattern 05:06. Star Light Zone:Pattern 05:06. Star Light Zone:Pattern 05:06. Star Light Zone:Pattern 05:06. Star Light Zone:Pattern 05 * 1
+06. Star Light Zone:Pattern 06:06. Star Light Zone:Pattern 06:06. Star Light Zone:Pattern 06:06. Star Light Zone:Pattern 01:06. Star Light Zone:Pattern 01:06. Star Light Zone:Pattern 02:06. Star Light Zone:Pattern 02:06. Star Light Zone:Pattern 06:06. Star Light Zone:Pattern 02:06. Star Light Zone:Pattern 02:06. Star Light Zone:Pattern 02:06. Star Light Zone:Pattern 02:06. Star Light Zone:Pattern 02:06. Star Light Zone:Pattern 06:06. Star Light Zone:Pattern 06:06. Star Light Zone:Pattern 06:06. Star Light Zone:Pattern 06:06. Star Light Zone:Pattern 06:06. Star Light Zone:Pattern 06:06. Star Light Zone:Pattern 06 * 1
+06. Star Light Zone:Pattern 07:06. Star Light Zone:Pattern 07:06. Star Light Zone:Pattern 07:06. Star Light Zone:Pattern 01:06. Star Light Zone:Pattern 01:06. Star Light Zone:Pattern 03:06. Star Light Zone:Pattern 03:06. Star Light Zone:Pattern 07:06. Star Light Zone:Pattern 03:06. Star Light Zone:Pattern 05:06. Star Light Zone:Pattern 03:06. Star Light Zone:Pattern 03:06. Star Light Zone:Pattern 03:06. Star Light Zone:Pattern 07:06. Star Light Zone:Pattern 07:06. Star Light Zone:Pattern 07:06. Star Light Zone:Pattern 07:06. Star Light Zone:Pattern 07:06. Star Light Zone:Pattern 07:06. Star Light Zone:Pattern 07 * 1
+06. Star Light Zone:Pattern 08:06. Star Light Zone:Pattern 08:06. Star Light Zone:Pattern 08:06. Star Light Zone:Pattern 01:06. Star Light Zone:Pattern 01:06. Star Light Zone:Pattern 05:06. Star Light Zone:Pattern 05:06. Star Light Zone:Pattern 08:06. Star Light Zone:Pattern 05:06. Star Light Zone:Pattern 06:06. Star Light Zone:Pattern 05:06. Star Light Zone:Pattern 05:06. Star Light Zone:Pattern 05:06. Star Light Zone:Pattern 08:06. Star Light Zone:Pattern 08:06. Star Light Zone:Pattern 08:06. Star Light Zone:Pattern 08:06. Star Light Zone:Pattern 08:06. Star Light Zone:Pattern 08:06. Star Light Zone:Pattern 08 * 1
+06. Star Light Zone:Pattern 09:06. Star Light Zone:Pattern 09:06. Star Light Zone:Pattern 09:06. Star Light Zone:Pattern 01:06. Star Light Zone:Pattern 01:06. Star Light Zone:Pattern 06:06. Star Light Zone:Pattern 06:06. Star Light Zone:Pattern 09:06. Star Light Zone:Pattern 06:06. Star Light Zone:Pattern 07:06. Star Light Zone:Pattern 06:06. Star Light Zone:Pattern 06:06. Star Light Zone:Pattern 06:06. Star Light Zone:Pattern 09:06. Star Light Zone:Pattern 09:06. Star Light Zone:Pattern 09:06. Star Light Zone:Pattern 09:06. Star Light Zone:Pattern 09:06. Star Light Zone:Pattern 09:06. Star Light Zone:Pattern 09 * 1
+06. Star Light Zone:Pattern 0A:06. Star Light Zone:Pattern 0A:06. Star Light Zone:Pattern 0A:06. Star Light Zone:Pattern 01:06. Star Light Zone:Pattern 01:06. Star Light Zone:Pattern 05:06. Star Light Zone:Pattern 05:06. Star Light Zone:Pattern 0A:06. Star Light Zone:Pattern 06:06. Star Light Zone:Pattern 06:06. Star Light Zone:Pattern 05:06. Star Light Zone:Pattern 05:06. Star Light Zone:Pattern 07:06. Star Light Zone:Pattern 0A:06. Star Light Zone:Pattern 0A:06. Star Light Zone:Pattern 0A:06. Star Light Zone:Pattern 0A:06. Star Light Zone:Pattern 0A:06. Star Light Zone:Pattern 0A:06. Star Light Zone:Pattern 0A * 1
+06. Star Light Zone:Pattern 0B:06. Star Light Zone:Pattern 0B:06. Star Light Zone:Pattern 0B:06. Star Light Zone:Pattern 02:06. Star Light Zone:Pattern 02:06. Star Light Zone:Pattern 07:06. Star Light Zone:Pattern 07:06. Star Light Zone:Pattern 0B:06. Star Light Zone:Pattern 07:06. Star Light Zone:Pattern 08:06. Star Light Zone:Pattern 07:06. Star Light Zone:Pattern 07:06. Star Light Zone:Pattern 08:06. Star Light Zone:Pattern 0B:06. Star Light Zone:Pattern 0B:06. Star Light Zone:Pattern 0B:06. Star Light Zone:Pattern 0B:06. Star Light Zone:Pattern 0B:06. Star Light Zone:Pattern 0B:06. Star Light Zone:Pattern 0B * 1
+
+[track "07. Scrap Brain Zone"]
+rows = 240
+speed = 1
+tempo = 150
+
+[pattern 07. Scrap Brain Zone:Pattern 00]
+noise_inst = hi hat
+noise = E-#(0) . E-#(8) . --- . E-#(38) . --- . E-#(52) . --- . E-#(90) . --- . E-#(120) . --- . E-#(150) . --- . E-#(180) . ---
+dpcm_inst = inst
+dpcm = D-4(0) . D-4(8) . --- . D-4(22) . --- . D-4(38) . D-4(45) . D-4(52) . --- . C-4(90) . --- . C-4(150) . --- . C-4(180) . --- . D-4(195) . --- . D-4(210) . --- . D-4(225) . D-4(232)
+exp5 = E-4(0) . E-4(8) . --- . E-4(22) . --- . E-4(38) . E-4(45) . D-4(52)
+exp6 = C-4(0) . C-4(8) . --- . C-4(22) . --- . C-4(38) . C-4(45) . B-3(52)
+exp8 = --- . E-5(90) . D-5(98) . C-5(105) . B-4(112) . F-5(120) . E-5(128) . D-5(135) . C-5(142) . G-5(150) . F-5(158) . E-5(165) . D-5(172) . A-5(180) . G-5(188) . F-5(195) . E-5(202) . B-5(210) . A-5(218) . G-5(225) . F-5(232)
+exp9 = A-2(0) . B-2(8) . --- . C-3(22) . --- . D-3(38) . E-3(45) . G-3(52) . G-2(75) . G-3(90) . G-2(105) . G-3(120) . G-2(135) . G-3(150) . G-2(165) . G-3(180) . G-2(195) . G-3(210) . G-2(225)
+exp10 = A-4(0) . B-4(8) . --- . C-5(22) . --- . D-5(38) . E-5(45) . G-5(52) . === . ---
+exp11 = E-4(0) . E-4(8) . --- . E-4(22) . --- . E-4(38) . E-4(45) . D-4(52)
+exp12 = C-4(0) . C-4(8) . --- . C-4(22) . --- . C-4(38) . C-4(45) . B-3(52)
+
+[pattern 07. Scrap Brain Zone:Pattern 01]
+noise_inst = hi hat
+noise = E-#(0) . E-#(8) . E-#(15) . E-#(30) . E-#(38) . E-#(45) . E-#(60) . E-#(68) . E-#(75) . E-#(90) . E-#(98) . E-#(105) . E-#(120) . E-#(128) . E-#(135) . E-#(150) . E-#(158) . E-#(165) . E-#(180) . E-#(188) . E-#(195) . E-#(210) . E-#(218) . E-#(225)
+dpcm_inst = inst
+dpcm = C-4(0) . --- . D-4(30) . --- . C-4(60) . --- . D-4(90) . --- . C-4(120) . --- . D-4(150) F#4(152) . F-4(165) . C-4(180) F#4(182) . F-4(195) . D-4(210) F#4(212) . F-4(225)
+exp5 = ---
+exp6 = A-5(0) --- A-5(8) --- E-6(15) --- A-5(22) --- D-6(30) --- A-5(38) --- C-6(45) --- A-5(52) --- A-5(60) --- A-5(68) --- E-6(75) --- A-5(82) --- D-6(90) --- A-5(98) --- C-6(105) --- A-5(112) --- A-5(120) --- A-5(128) --- E-6(135) --- A-5(142) --- D-6(150) --- A-5(158) --- C-6(165) --- A-5(172) --- A-5(180) --- A-5(188) --- E-6(195) --- A-5(202) --- D-6(210) --- A-5(218) --- C-6(225) --- A-5(232) ---
+exp8 = A-5(0) . G-5(75) . F-5(90) . G-5(105) . E-5(120)
+exp9 = A-3(0) . A-3(8) . E-3(15) . E-3(22) . G-3(30) . G-3(38) . E-3(45) . E-3(52) . A-3(60) . A-3(68) . E-3(75) . E-3(82) . G-3(90) . G-3(98) . E-3(105) . E-3(112) . A-3(120) . A-3(128) . E-3(135) . E-3(142) . G-3(150) . G-3(158) . E-3(165) . E-3(172) . A-3(180) . A-3(188) . E-3(195) . E-3(202) . G-3(210) . G-3(218) . E-3(225) . E-3(232)
+exp10 = A-5(0) . G-5(75) . F-5(90) . G-5(105) . E-5(120)
+exp11 = ---
+exp12 = ---
+
+[pattern 07. Scrap Brain Zone:Pattern 02]
+noise_inst = hi hat
+noise = E-#(0) . E-#(8) . E-#(15) . E-#(30) . E-#(38) . E-#(45) . E-#(60) . E-#(68) . E-#(75) . E-#(90) . E-#(98) . E-#(105) . E-#(120) . E-#(128) . E-#(135) . E-#(150) . E-#(158) . E-#(165) . E-#(180) . E-#(188) . E-#(195) . E-#(210) . E-#(218) . E-#(225)
+dpcm_inst = inst
+dpcm = C-4(0) . --- . D-4(30) . --- . C-4(60) . --- . D-4(90) . --- . C-4(120) . --- . D-4(150) . --- . C-4(180) . --- . D-4(210) . F-4(225) . F-4(232)
+exp6 = G-5(0) --- G-5(8) --- D-6(15) --- G-5(22) --- C-6(30) --- G-5(38) --- B-5(45) --- G-5(52) --- G-5(60) --- G-5(68) --- D-6(75) --- G-5(82) --- C-6(90) --- G-5(98) --- B-5(105) --- G-5(112) --- G-5(120) --- G-5(128) --- D-6(135) --- G-5(142) --- C-6(150) --- G-5(158) --- B-5(165) --- G-5(172) --- G-5(180) --- G-5(188) --- D-6(195) --- G-5(202) --- C-6(210) --- G-5(218) --- B-5(225) --- G-5(232) ---
+exp8 = G-5(0) . F-5(75) . E-5(90) . F-5(105) . D-5(120)
+exp9 = G-3(0) . G-3(8) . D-3(15) . D-3(22) . F-3(30) . F-3(38) . D-3(45) . D-3(52) . G-3(60) . G-3(68) . D-3(75) . D-3(82) . F-3(90) . F-3(98) . D-3(105) . D-3(112) . G-3(120) . G-3(128) . D-3(135) . D-3(142) . F-3(150) . F-3(158) . D-3(165) . D-3(172) . G-3(180) . G-3(188) . D-3(195) . D-3(202) . F-3(210) . F-3(218) . D-3(225) . D-3(232)
+exp10 = G-5(0) . F-5(75) . E-5(90) . F-5(105) . D-5(120)
+
+[pattern 07. Scrap Brain Zone:Pattern 03]
+dpcm_inst = inst
+dpcm = C-4(0) . --- . D-4(30) . --- . C-4(60) . --- . D-4(90) . --- . C-4(120) . F-4(135) . D-4(150) F#4(152) . F-4(165) . C-4(180) F#4(182) . F-4(195) . C-4(210) F#4(212) . D-4(225) . D-4(232)
+exp5 = --- . E-4(30) . --- . E-4(52) . --- . A#4(150) . --- . A#4(172) . ---
+exp6 = A-5(0) --- A-5(8) --- D#6(15) --- A-5(22) --- D-6(30) --- A-5(38) --- C-6(45) --- A-5(52) --- A-5(60) --- A-5(68) --- D#6(75) --- A-5(82) --- D-6(90) --- A-5(98) --- C-6(105) --- A-5(112) --- A-5(120) --- A-5(128) --- D#6(135) --- A-5(142) --- D-6(150) --- A-5(158) --- C-6(165) --- A-5(172) --- A-5(180) --- A-5(188) --- D#6(195) --- A-5(202) --- D-6(210) --- A-5(218) --- C-6(225) --- A-5(232) ---
+exp8 = F-5(0) . D#5(75) . D-5(90) . D#5(105) . C-5(120) . D-5(180)
+exp9 = F-3(0) . F-3(8) . C-3(15) . C-3(22) . D#3(30) . D#3(38) . C-3(45) . C-3(52) . F-3(60) . F-3(68) . C-3(75) . C-3(82) . D#3(90) . D#3(98) . C-3(105) . C-3(112) . F-3(120) . F-3(128) . C-3(135) . C-3(142) . D#3(150) . D#3(158) . C-3(165) . C-3(172) . F-3(180) . F-3(188) . C-3(195) . C-3(202) . D#3(210) . D#3(218) . C-3(225) . C-3(232)
+exp10 = F-5(0) . D#5(75) . D-5(90) . D#5(105) . C-5(120) . D-5(180)
+exp11 = --- . G-4(30) . --- . G-4(52) . --- . C#5(150) . --- . C#5(172) . ---
+exp12 = --- . E-5(8) . C-5(15) . G-4(45) . C-5(60) . E-5(82) . --- . F-5(128) . C#5(135) . A#4(165) . C#5(180) . F-5(202) . ---
+
+[pattern 07. Scrap Brain Zone:Pattern 04]
+dpcm_inst = inst
+dpcm = D-4(0) . D-4(8) . C-4(15) . C-4(22) . C-4(30) . C-4(38) . D-4(45) . D-4(52) . C-4(60) . C-4(68) . C-4(75) . C-4(82) . D-4(90) . D-4(98) . D-4(105) . D-4(112) . D-4(120) . D-4(128) . C-4(135) . C-4(142) . C-4(150) . C-4(158) . D-4(165) . D-4(172) . C-4(180) . C-4(188) . C-4(195) . C-4(202) . D-4(210) . D-4(218) . D-4(225) . D-4(232)
+exp5 = A-4(30) . --- . A-4(52) . --- . F-4(150) . --- . F-4(188) . --- . F-4(210) . ---
+exp8 = E-5(0) . F-5(8) . E-5(15)
+exp9 = A-3(0) . A-3(8) . G#3(15) . G#3(22) . G-3(30) . G-3(38) . A-3(45) . A-3(52) . G#3(60) . G#3(68) . G-3(75) . G-3(82) . G-3(90) . G-3(98) . --- . A-3(120) . A-3(128) . G#3(135) . G#3(142) . G-3(150) . G-3(158) . A-3(165) . A-3(172) . G#3(180) . G#3(188) . G-3(195) . G-3(202) . ---
+exp10 = E-5(0) . F-5(8) . E-5(15)
+exp11 = C-5(30) . --- . C-5(52) . --- . A-4(150) . --- . A-4(188) . --- . A-4(210) . ---
+exp12 = E-5(8) . C-5(15) . A-4(45) . C-5(60) . E-5(82) . D-5(120) . E-5(150) . F-5(180) . G-5(210)
+
+[pattern 07. Scrap Brain Zone:Pattern 05]
+dpcm_inst = inst
+dpcm = C-4(0) . --- . D-4(30) . --- . C-4(52) . --- . C-4(68) . F-4(75) . F#4(82) . F-4(90) . --- . C-4(120) . --- . D-4(150) . --- . C-4(172) . --- . C-4(188) . F-4(195) . F#4(202) . F-4(210) . ---
+exp5 = A-4(30) . --- . A-4(52) . --- . F-4(120) . --- . F-4(165)
+exp6 = C-6(0) --- C-6(8) --- G-6(15) --- C-6(22) --- F-6(30) --- C-6(38) --- E-6(45) --- C-6(52) --- C-6(60) --- C-6(68) --- G-6(75) --- C-6(82) --- F-6(90) --- C-6(98) --- E-6(105) --- C-6(112) --- A#5(120) --- A#5(128) --- F-6(135) --- A#5(142) --- D#6(150) --- A#5(158) --- C#6(165) --- A#5(172) --- A#5(180) --- A#5(188) --- F-6(195) --- A#5(202) --- D#6(210) --- A#5(218) --- C#6(225) --- A#5(232) ---
+exp8 = A-2(0) . A-2(8) . G#2(15) . G#2(22) . G-2(30) . G-2(38) . A-2(45) . A-2(52) . G#2(60) . G#2(68) . G-2(75) . G-2(82) . A-2(120) . A-2(128) . G#2(135) . G#2(142) . G-2(150) . G-2(158) . A-2(165) . A-2(172) . G#2(180) . G#2(188) . G-2(195) . G-2(202) . ---
+exp9 = C-3(0) . C-3(8) . G-2(15) . G-2(22) . A-2(30) . A-2(38) . G-2(45) . G-2(52) . C-3(60) . C-3(68) . G-2(75) . G-2(82) . A-2(90) . A-2(98) . G-2(105) . G-2(112) . F#3(120) . F#3(128) . C#3(135) . C#3(142) . D#3(150) . D#3(158) . C#3(165) . C#3(172) . F#3(180) . F#3(188) . C#3(195) . C#3(202) . D#3(210) . D#3(218) . C#3(225) . C#3(232)
+exp10 = ---
+exp11 = C-5(30) . --- . C-5(52) . --- . A-4(120) . --- . A-4(165)
+exp12 = E-5(8) . C-5(15) . A-4(45) . C-5(60) . E-5(82) . D-5(120) . G-5(150) . F-5(180) . E-5(210)
+
+[pattern 07. Scrap Brain Zone:Pattern 06]
+dpcm_inst = inst
+dpcm = C-4(0) . --- . D-4(30) . --- . C-4(52) . --- . C-4(68) . F-4(75) . F#4(82) . F-4(90) . --- . C-4(120) . --- . D-4(150) . --- . C-4(172) . --- . F-4(188) . F#4(195) . F-4(210) . F#4(225)
+exp5 = A-4(30) . --- . A-4(52) . --- . F-4(120) . --- . F-4(165)
+exp6 = A-5(0) --- A-5(8) --- E-6(15) --- A-5(22) --- D-6(30) --- A-5(38) --- C-6(45) --- A-5(52) --- A-5(60) --- A-5(68) --- E-6(75) --- A-5(82) --- D-6(90) --- A-5(98) --- C-6(105) --- A-5(112) --- A-5(120) --- A-5(128) --- E-6(135) --- A-5(142) --- D-6(150) --- A-5(158) --- C-6(165) --- A-5(172) --- A-5(180) --- A-5(188) --- E-6(195) --- A-5(202) --- D-6(210) --- A-5(218) --- C-6(225) --- A-5(232) ---
+exp8 = G-5(0) . E-5(75) . C-5(90) . C-6(105) . A#5(120) . C-6(150) . A#5(165) . G-5(195) . A#5(210) . A-5(225)
+exp9 = F-3(0) . F-3(8) . C-3(15) . C-3(22) . D-3(30) . D-3(38) . C-3(45) . C-3(52) . F-3(60) . F-3(68) . C-3(75) . C-3(82) . D-3(90) . D-3(98) . C-3(105) . C-3(112) . G-3(120) . G-3(128) . D-3(135) . D-3(142) . E-3(150) . E-3(158) . D-3(165) . D-3(172) . G-3(180) . G-3(188) . D-3(195) . D-3(202) . E-3(210) . E-3(218) . D-3(225) . D-3(232)
+exp10 = G-5(0) . E-5(75) . C-5(90) . C-6(105) . A#5(120) . C-6(150) . A#5(165) . G-5(195) . A#5(210) . A-5(225)
+exp11 = --- . G-4(30) . --- . G-4(52) . --- . C#5(150) . --- . C#5(172) . ---
+exp12 = E-5(8) . C-5(15) . A-4(45) . C-5(60) . E-5(82) . D-5(120) . G-5(150) . F-5(180) . E-5(210)
+
+[pattern 07. Scrap Brain Zone:Pattern 07]
+dpcm_inst = inst
+dpcm = C-4(0) . --- . D-4(30) . --- . C-4(52) . --- . C-4(68) . F-4(75) . F#4(82) . F-4(90) . --- . C-4(120) . --- . D-4(150) . --- . C-4(172) . --- . F-4(188) . F#4(195) . F-4(210) . F#4(225)
+exp6 = A-5(0) --- A-5(8) --- E-6(15) --- A-5(22) --- D-6(30) --- A-5(38) --- C-6(45) --- A-5(52) --- A-5(60) --- A-5(68) --- E-6(75) --- A-5(82) --- D-6(90) --- A-5(98) --- C-6(105) --- A-5(112) --- A-5(120) --- A-5(128) --- E-6(135) --- A-5(142) --- D-6(150) --- A-5(158) --- C-6(165) --- A-5(172) --- A-5(180) --- A-5(188) --- E-6(195) --- A-5(202) --- D-6(210) --- A-5(218) --- C-6(225) --- A-5(232) ---
+exp8 = E-5(75) . F-5(90) . G-5(105) . A-5(150) . G-5(165) . E-5(210)
+exp9 = F-3(0) . F-3(8) . C-3(15) . C-3(22) . D-3(30) . D-3(38) . C-3(45) . C-3(52) . F-3(60) . F-3(68) . C-3(75) . C-3(82) . D-3(90) . D-3(98) . C-3(105) . C-3(112) . G-3(120) . G-3(128) . D-3(135) . D-3(142) . E-3(150) . E-3(158) . D-3(165) . D-3(172) . G-3(180) . G-3(188) . D-3(195) . D-3(202) . E-3(210) . E-3(218) . D-3(225) . D-3(232)
+exp10 = E-5(75) . F-5(90) . G-5(105) . A-5(150) . G-5(165) . E-5(210)
+exp11 = C-5(30) . --- . C-5(52) . --- . A-4(120) . --- . A-4(165)
+
+[pattern 07. Scrap Brain Zone:Pattern 08]
+exp8 = E-5(75) . F-5(90) . G-5(105)
+exp10 = E-5(75) . F-5(90) . G-5(105)
+
+[pattern 07. Scrap Brain Zone:Pattern 09]
+exp8 = E-5(75) . F-5(90) . G-5(105)
+exp10 = E-5(75) . F-5(90) . G-5(105)
+
+[order 07. Scrap Brain Zone]
+07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00 * 1
+07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 01:07. Scrap Brain Zone:Pattern 01:07. Scrap Brain Zone:Pattern 01:07. Scrap Brain Zone:Pattern 01:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 01:07. Scrap Brain Zone:Pattern 01:07. Scrap Brain Zone:Pattern 01:07. Scrap Brain Zone:Pattern 01:07. Scrap Brain Zone:Pattern 01:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00 * 1
+07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 01:07. Scrap Brain Zone:Pattern 01:02:02:07. Scrap Brain Zone:Pattern 00:02:02:02:02:02:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00 * 1
+07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 01:02:02:03:07. Scrap Brain Zone:Pattern 00:03:03:03:02:02:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00 * 1
+07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 01:03:02:07. Scrap Brain Zone:Pattern 01:07. Scrap Brain Zone:Pattern 00:04:07. Scrap Brain Zone:Pattern 01:04:02:02:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00 * 1
+07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 01:07. Scrap Brain Zone:Pattern 01:02:07. Scrap Brain Zone:Pattern 01:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 01:07. Scrap Brain Zone:Pattern 01:07. Scrap Brain Zone:Pattern 01:02:02:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00 * 1
+07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 01:07. Scrap Brain Zone:Pattern 01:02:02:07. Scrap Brain Zone:Pattern 00:02:02:02:02:02:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00 * 1
+07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 01:02:02:03:07. Scrap Brain Zone:Pattern 00:03:03:03:02:02:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00 * 1
+07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 01:03:02:07. Scrap Brain Zone:Pattern 01:07. Scrap Brain Zone:Pattern 00:04:07. Scrap Brain Zone:Pattern 01:04:02:02:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00 * 1
+07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 01:04:02:04:07. Scrap Brain Zone:Pattern 00:05:04:05:02:02:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00 * 1
+07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 01:05:03:05:07. Scrap Brain Zone:Pattern 00:06:05:06:03:03:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00 * 1
+07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 01:06:04:06:07. Scrap Brain Zone:Pattern 00:07:06:07:04:04:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00 * 1
+07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 01:05:03:05:07. Scrap Brain Zone:Pattern 00:06:05:06:03:03:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00 * 1
+07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 01:06:05:06:07. Scrap Brain Zone:Pattern 00:08:06:08:05:05:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00 * 1
+07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 01:05:03:05:07. Scrap Brain Zone:Pattern 00:06:05:06:06:03:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00 * 1
+07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 01:06:04:06:07. Scrap Brain Zone:Pattern 00:07:06:07:04:04:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00 * 1
+07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 01:05:03:05:07. Scrap Brain Zone:Pattern 00:06:05:06:03:03:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00:07. Scrap Brain Zone:Pattern 00 * 1
+07. Scrap Brain Zone:Pattern 01:07. Scrap Brain Zone:Pattern 01:07. Scrap Brain Zone:Pattern 01:02:07:06:07:07. Scrap Brain Zone:Pattern 01:09:07:09:07:06:07. Scrap Brain Zone:Pattern 01:07. Scrap Brain Zone:Pattern 01:07. Scrap Brain Zone:Pattern 01:07. Scrap Brain Zone:Pattern 01:07. Scrap Brain Zone:Pattern 01:07. Scrap Brain Zone:Pattern 01:07. Scrap Brain Zone:Pattern 01 * 1
+
+[track "08. Special Stage"]
+rows = 168
+speed = 1
+tempo = 150
+
+[pattern 08. Special Stage:Pattern 00]
+exp5 = E-6(0) . E-6(14) . C-6(28) . --- . A-5(56) . --- . D-6(84) . D-6(98) . B-5(112) . --- . G-5(140) . ---
+exp6 = --- . A-7(28) . A-7(56) . --- . A-7(112) . A-7(140)
+exp8 = E-4(0) . F-4(56) . G-4(84) . E-4(140)
+exp9 = F-2(0) . === . E-2(84) . ===
+exp10 = --- . E-4(28) . === . --- . E-4(56) . === . --- . D-4(112) . === . --- . D-4(140) . ===
+exp11 = --- . C-4(28) . === . --- . C-4(56) . === . --- . B-3(112) . === . --- . B-3(140) . ===
+exp12 = --- . A-3(28) . === . --- . A-3(56) . === . --- . G-3(112) . === . --- . G-3(140) . ===
+exp13 = E-5(0) . F-5(56) . G-5(84) . E-5(140)
+
+[pattern 08. Special Stage:Pattern 01]
+exp5 = C-6(0) . C-6(14) . A-5(28) . --- . F-5(56) . --- . B-5(84) . ---
+exp6 = --- . A-7(28) . A-7(56) . --- . A-7(112) . A-7(126) . A-7(140)
+exp8 = E-4(0) . C-4(56) . E-4(84) . C-4(140)
+exp9 = D-2(0) . === . C-2(84) . D-2(112) . E-2(140)
+exp10 = --- . C-4(28) . === . --- . C-4(56) . === . B-3(84) . C-4(112) . D-4(140)
+exp11 = --- . A-3(28) . === . --- . A-3(56) . === . G-3(84) . A-3(112) . B-3(140)
+exp12 = --- . F-3(28) . === . --- . F-3(56) . === . E-3(84) . F-3(112) . G-3(140)
+exp13 = E-5(0) . C-5(56) . E-5(84) . C-5(140)
+
+[pattern 08. Special Stage:Pattern 02]
+exp5 = C-6(0) . --- . D-6(56) . --- . C-6(84) . ---
+exp6 = --- . A-7(28) . A-7(56) . A-7(84)
+exp8 = C-4(0) . D-4(56) . C-4(84)
+exp9 = D-2(0) . === . E-2(42) . D-2(56) . C-2(84) . ===
+exp10 = --- . E-4(28) . === . --- . E-4(56) . === . --- . D-4(112) . === . --- . D-4(140) . ===
+exp11 = --- . C-4(28) . === . --- . C-4(56) . === . --- . B-3(112) . === . --- . B-3(140) . ===
+exp12 = --- . A-3(28) . === . --- . A-3(56) . === . --- . G-3(112) . === . --- . G-3(140) . ===
+exp13 = C-5(0) . D-5(56) . C-5(84)
+
+[pattern 08. Special Stage:Pattern 03]
+exp5 = A-6(0) . A-6(14) . F-6(28) . F-6(42) . D-6(56) . D-6(70) . A-6(84) . A-6(98) . F-6(112) . F-6(126) . D-6(140) . ---
+exp6 = --- . A-7(28) . A-7(56) . A-7(84)
+exp8 = --- . D-4(28) . E-4(56) . F-4(84) . E-4(112) . F-4(140)
+exp9 = A#1(0) . === . A#1(84) . ===
+exp10 = C-4(0) . D-4(42) . C-4(56) . B-3(84)
+exp11 = A-3(0) . B-3(42) . A-3(56) . G-3(84)
+exp12 = F-3(0) . G-3(42) . F-3(56) . E-3(84)
+exp13 = --- . D-5(28) . E-5(56) . F-5(84) . E-5(112) . F-5(140)
+
+[pattern 08. Special Stage:Pattern 04]
+exp5 = B-6(0) . B-6(14) . G-6(28) . G-6(42) . E-6(56) . E-6(70) . B-6(84) . B-6(98) . G-6(112) . G-6(126) . E-6(140) . ---
+exp8 = G-4(0) . E-4(56) . C-4(84)
+exp9 = C-2(0) . === . C-2(84) . ===
+exp10 = --- . A-3(28) . === . --- . A-3(56) . === . --- . A-3(112) . === . --- . A-3(140) . ===
+exp11 = --- . F-3(28) . === . --- . F-3(56) . === . --- . F-3(112) . === . --- . F-3(140) . ===
+exp12 = --- . D-3(28) . === . --- . D-3(56) . === . --- . D-3(112) . === . --- . D-3(140) . ===
+exp13 = G-5(0) . E-5(56) . C-5(84)
+
+[pattern 08. Special Stage:Pattern 05]
+exp5 = C-7(0) . C-7(14) . A-6(28) . A-6(42) . F-6(56) . F-6(70) . G-6(84) . ---
+exp8 = G-4(0) . A-4(56) . G-4(84)
+exp9 = D-2(0) . === . G-2(84) . ===
+exp10 = --- . B-3(28) . === . --- . B-3(56) . === . --- . B-3(112) . === . --- . B-3(140) . ===
+exp11 = --- . G-3(28) . === . --- . G-3(56) . === . --- . G-3(112) . === . --- . G-3(140) . ===
+exp12 = --- . E-3(28) . === . --- . E-3(56) . === . --- . E-3(112) . === . --- . E-3(140) . ===
+exp13 = G-5(0) . A-5(56) . G-5(84)
+
+[pattern 08. Special Stage:Pattern 06]
+exp10 = --- . C-4(28) . === . --- . C-4(56) . === . C-4(84)
+exp11 = --- . A-3(28) . === . --- . A-3(56) . === . A-3(84)
+exp12 = --- . F-3(28) . === . --- . F-3(56) . === . F-3(84)
+
+[order 08. Special Stage]
+08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00 * 1
+08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 01:08. Special Stage:Pattern 01:08. Special Stage:Pattern 00:08. Special Stage:Pattern 01:08. Special Stage:Pattern 01:08. Special Stage:Pattern 01:08. Special Stage:Pattern 01:08. Special Stage:Pattern 01:08. Special Stage:Pattern 01:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00 * 1
+08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:02:02:02:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00 * 1
+08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:02:02:08. Special Stage:Pattern 00:02:02:03:03:03:02:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00 * 1
+08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00 * 1
+08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 01:08. Special Stage:Pattern 01:08. Special Stage:Pattern 00:08. Special Stage:Pattern 01:08. Special Stage:Pattern 01:08. Special Stage:Pattern 01:08. Special Stage:Pattern 01:08. Special Stage:Pattern 01:08. Special Stage:Pattern 01:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00 * 1
+08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:02:02:02:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00 * 1
+08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:02:02:08. Special Stage:Pattern 00:02:02:03:03:03:02:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00 * 1
+08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:03:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:03:03:04:04:04:03:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00 * 1
+08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:04:08. Special Stage:Pattern 01:08. Special Stage:Pattern 00:04:04:05:05:05:04:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00 * 1
+08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:03:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:03:03:04:04:04:03:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00:08. Special Stage:Pattern 00 * 1
+08. Special Stage:Pattern 01:08. Special Stage:Pattern 01:08. Special Stage:Pattern 01:08. Special Stage:Pattern 01:08. Special Stage:Pattern 01:05:03:08. Special Stage:Pattern 01:05:05:06:06:06:05:08. Special Stage:Pattern 01:08. Special Stage:Pattern 01:08. Special Stage:Pattern 01:08. Special Stage:Pattern 01:08. Special Stage:Pattern 01:08. Special Stage:Pattern 01 * 1
+
+[track "09. Robotnik"]
+rows = 128
+speed = 1
+tempo = 150
+
+[pattern 09. Robotnik:Pattern 00]
+dpcm_inst = inst
+dpcm = F-4(0) . E-4(16) . F-4(32) . E-4(48) . F-4(64) . E-4(80) . F-4(96) . E-4(112)
+exp5 = ---
+exp6 = ---
+exp8 = ---
+exp9 = F#2(0) . F#3(16) . F#2(32) . F#3(48) . F#2(64) . F#3(80) . F#2(96) . F#3(112)
+exp10 = ---
+exp11 = ---
+exp12 = F#5(0) . F#5(32) . F#5(64) . F#5(96)
+
+[pattern 09. Robotnik:Pattern 01]
+dpcm_inst = inst
+dpcm = D-4(0) . --- . D-4(32) . D-4(43) . D-4(53) . D-4(64) . ---
+exp5 = B-5(0) . A-5(11) . C-6(21) . B-5(32)
+exp6 = --- . F#4(80) . --- . B-4(96) . --- . C#5(112) . ---
+exp8 = B-5(0,B) . A-5(11) . C-6(21) . B-5(32)
+exp9 = C-2(0) . C-2(16) . D-2(32) . D-2(48) . C#2(64) . C#2(80) . C-2(96) . C-2(112)
+exp10 = --- . F#4(80) . --- . B-4(96) . --- . C#5(112) . ---
+exp11 = B-5(0,B) . A-5(11) . C-6(21) . B-5(32)
+exp12 = B-4(0) . F#4(16) . D-5(32) . F#4(48) . B-4(64) . F#4(80) . E-4(96) . F#4(112)
+
+[pattern 09. Robotnik:Pattern 02]
+dpcm_inst = inst
+dpcm = D-4(0) . --- . D-4(48) . D-4(64) . --- . D-4(96) . ---
+exp5 = --- . F#5(32) . B-5(64) . C#6(96)
+exp6 = D-5(0)
+exp8 = --- . F#5(32) . B-5(64) . C#6(96)
+exp9 = B-1(0) . F#2(48) . B-2(64) . A-2(96)
+exp10 = D-5(0)
+exp11 = --- . F#5(32) . B-5(64) . C#6(96)
+exp12 = B-4(0) . F#4(16) . D-5(32) . F#4(48) . B-4(64) . F#4(80) . A-4(96) . F#4(112)
+
+[pattern 09. Robotnik:Pattern 03]
+dpcm_inst = inst
+dpcm = D-4(0) . D-4(16) . --- . D-4(48) . D-4(64) . D-4(80) . --- . D-4(112)
+exp5 = D-6(0)
+exp6 = --- . B-4(48) . --- . G-4(64) . --- . E-4(80)
+exp8 = D-6(0)
+exp9 = G-2(0) . G-2(16) . D-2(48) . G-2(64) . G-2(80) . F#2(112)
+exp10 = --- . B-4(48) . --- . G-4(64) . --- . E-4(80)
+exp11 = D-6(0)
+exp12 = G-4(0) . F#4(16) . A-4(32) . F#4(48) . G-4(64) . F#4(80) . E-4(96) . F#4(112)
+
+[pattern 09. Robotnik:Pattern 04]
+dpcm_inst = inst
+dpcm = F-4(0) . E-4(16) . F-4(32) . E-4(48) . F-4(64) . E-4(80) . F-4(96) . E-4(112)
+exp5 = E-6(0)
+exp6 = --- . D-5(48) . --- . C#5(64) . --- . A-4(80)
+exp8 = E-6(0)
+exp9 = E-2(0) . E-2(16) . C-2(48) . E-2(64) . E-2(80) . C-2(112)
+exp10 = --- . D-5(48) . --- . C#5(64) . --- . A-4(80)
+exp11 = E-6(0)
+exp12 = A-4(0) . F#4(16) . G-4(32) . F#4(48) . C#5(64) . F#4(80) . E-4(96) . F#4(112)
+
+[pattern 09. Robotnik:Pattern 05]
+exp5 = E-6(0) . F-6(64)
+exp6 = --- . B-4(48) . --- . G-4(64) . --- . E-4(80) . B-4(112) . ---
+exp8 = E-6(0) . F-6(64)
+exp9 = E-2(0) . E-2(16) . E-2(48) . D-2(64) . D-2(80) . D-2(112)
+exp10 = --- . B-4(48) . --- . G-4(64) . --- . E-4(80) . B-4(112) . ---
+exp11 = E-6(0) . F-6(64)
+exp12 = G-4(0) . F#4(16) . B-4(32) . F#4(48) . A-4(64) . F#4(80) . G-4(96) . F#4(112)
+
+[pattern 09. Robotnik:Pattern 06]
+exp5 = F#6(0)
+exp6 = E-5(0) . --- . E-5(16) . E-5(48) . --- . F-5(64) . --- . F-5(80) . F-5(112) . ---
+exp8 = F#6(0)
+exp9 = C#2(0)
+exp10 = E-5(0) . --- . E-5(16) . E-5(48) . --- . F-5(64) . --- . F-5(80) . F-5(112) . ---
+exp11 = F#6(0)
+exp12 = G-4(0) . F#4(16) . B-4(32) . F#4(48) . C#5(64) . B-4(80) . F-5(96) . C#5(112)
+
+[pattern 09. Robotnik:Pattern 07]
+exp6 = F#5(0)
+exp10 = F#5(0)
+exp12 = F#5(0) . D-5(8) . F#5(16) . D-5(24) . F#5(32) . D-5(40) . F#5(48) . D-5(56) . F#5(64) . D-5(72) . F#5(80) . D-5(88) . F#5(96) . D-5(104) . F#5(112) . D-5(120)
+
+[order 09. Robotnik]
+09. Robotnik:Pattern 00:09. Robotnik:Pattern 00:09. Robotnik:Pattern 00:09. Robotnik:Pattern 00:09. Robotnik:Pattern 00:09. Robotnik:Pattern 00:09. Robotnik:Pattern 00:09. Robotnik:Pattern 00:09. Robotnik:Pattern 00:09. Robotnik:Pattern 00:09. Robotnik:Pattern 00:09. Robotnik:Pattern 00:09. Robotnik:Pattern 00:09. Robotnik:Pattern 00:09. Robotnik:Pattern 00:09. Robotnik:Pattern 00:09. Robotnik:Pattern 00:09. Robotnik:Pattern 00:09. Robotnik:Pattern 00:09. Robotnik:Pattern 00 * 1
+09. Robotnik:Pattern 00:09. Robotnik:Pattern 00:09. Robotnik:Pattern 00:09. Robotnik:Pattern 00:09. Robotnik:Pattern 01:09. Robotnik:Pattern 01:09. Robotnik:Pattern 01:09. Robotnik:Pattern 00:09. Robotnik:Pattern 01:09. Robotnik:Pattern 01:09. Robotnik:Pattern 01:09. Robotnik:Pattern 01:09. Robotnik:Pattern 01:09. Robotnik:Pattern 00:09. Robotnik:Pattern 00:09. Robotnik:Pattern 00:09. Robotnik:Pattern 00:09. Robotnik:Pattern 00:09. Robotnik:Pattern 00:09. Robotnik:Pattern 00 * 1
+09. Robotnik:Pattern 00:09. Robotnik:Pattern 00:09. Robotnik:Pattern 00:09. Robotnik:Pattern 00:02:02:02:09. Robotnik:Pattern 00:02:02:02:02:02:09. Robotnik:Pattern 00:09. Robotnik:Pattern 00:09. Robotnik:Pattern 00:09. Robotnik:Pattern 00:09. Robotnik:Pattern 00:09. Robotnik:Pattern 00:09. Robotnik:Pattern 00 * 1
+09. Robotnik:Pattern 00:09. Robotnik:Pattern 00:09. Robotnik:Pattern 00:09. Robotnik:Pattern 00:09. Robotnik:Pattern 01:03:03:09. Robotnik:Pattern 00:03:03:03:03:03:09. Robotnik:Pattern 00:09. Robotnik:Pattern 00:09. Robotnik:Pattern 00:09. Robotnik:Pattern 00:09. Robotnik:Pattern 00:09. Robotnik:Pattern 00:09. Robotnik:Pattern 00 * 1
+09. Robotnik:Pattern 00:09. Robotnik:Pattern 00:09. Robotnik:Pattern 00:09. Robotnik:Pattern 00:02:04:04:09. Robotnik:Pattern 00:04:04:04:04:04:09. Robotnik:Pattern 00:09. Robotnik:Pattern 00:09. Robotnik:Pattern 00:09. Robotnik:Pattern 00:09. Robotnik:Pattern 00:09. Robotnik:Pattern 00:09. Robotnik:Pattern 00 * 1
+09. Robotnik:Pattern 00:09. Robotnik:Pattern 00:09. Robotnik:Pattern 00:09. Robotnik:Pattern 00:09. Robotnik:Pattern 01:09. Robotnik:Pattern 01:09. Robotnik:Pattern 01:09. Robotnik:Pattern 00:09. Robotnik:Pattern 01:09. Robotnik:Pattern 01:09. Robotnik:Pattern 01:09. Robotnik:Pattern 01:09. Robotnik:Pattern 01:09. Robotnik:Pattern 00:09. Robotnik:Pattern 00:09. Robotnik:Pattern 00:09. Robotnik:Pattern 00:09. Robotnik:Pattern 00:09. Robotnik:Pattern 00:09. Robotnik:Pattern 00 * 1
+09. Robotnik:Pattern 00:09. Robotnik:Pattern 00:09. Robotnik:Pattern 00:09. Robotnik:Pattern 00:02:02:02:09. Robotnik:Pattern 00:02:02:02:02:02:09. Robotnik:Pattern 00:09. Robotnik:Pattern 00:09. Robotnik:Pattern 00:09. Robotnik:Pattern 00:09. Robotnik:Pattern 00:09. Robotnik:Pattern 00:09. Robotnik:Pattern 00 * 1
+09. Robotnik:Pattern 00:09. Robotnik:Pattern 00:09. Robotnik:Pattern 00:09. Robotnik:Pattern 00:09. Robotnik:Pattern 01:03:05:09. Robotnik:Pattern 00:03:03:05:03:05:09. Robotnik:Pattern 00:09. Robotnik:Pattern 00:09. Robotnik:Pattern 00:09. Robotnik:Pattern 00:09. Robotnik:Pattern 00:09. Robotnik:Pattern 00:09. Robotnik:Pattern 00 * 1
+09. Robotnik:Pattern 00:09. Robotnik:Pattern 00:09. Robotnik:Pattern 00:09. Robotnik:Pattern 00:03:05:06:09. Robotnik:Pattern 00:05:05:06:05:06:09. Robotnik:Pattern 00:09. Robotnik:Pattern 00:09. Robotnik:Pattern 00:09. Robotnik:Pattern 00:09. Robotnik:Pattern 00:09. Robotnik:Pattern 00:09. Robotnik:Pattern 00 * 1
+09. Robotnik:Pattern 01:09. Robotnik:Pattern 01:09. Robotnik:Pattern 01:09. Robotnik:Pattern 01:04:06:07:09. Robotnik:Pattern 01:06:06:07:06:07:09. Robotnik:Pattern 01:09. Robotnik:Pattern 01:09. Robotnik:Pattern 01:09. Robotnik:Pattern 01:09. Robotnik:Pattern 01:09. Robotnik:Pattern 01:09. Robotnik:Pattern 01 * 1
+
+[track "10. Final Zone"]
+rows = 112
+speed = 1
+tempo = 150
+
+[pattern 10. Final Zone:Pattern 00]
+dpcm_inst = inst
+dpcm = F-4(0) . E-4(14) . E-4(28) . F-4(42) . F-4(49) . --- . D-4(70) . D-4(77) . D-4(84) . D-4(91) . E-4(98) . E-4(105)
+exp8 = B-6(0) . --- . G#6(14) . --- . G#6(28) . --- . B-6(42) . B-6(49) . ---
+exp9 = E-3(0) . --- . E-2(14) . --- . E-2(28) . --- . E-3(42) . E-3(49) . --- . C-3(98) . B-2(105)
+exp10 = E-6(0) . --- . E-5(14) . --- . E-5(28) . --- . E-6(42) . E-6(49) . ---
+exp11 = E-6(0) . --- . E-5(14) . --- . E-5(28) . --- . E-6(42) . E-6(49) . ---
+exp12 = B-6(0) . --- . G#6(14) . --- . G#6(28) . --- . B-6(42) . B-6(49) . ---
+
+[pattern 10. Final Zone:Pattern 01]
+dpcm_inst = inst
+dpcm = D-4(0) . --- . D-4(28) . --- . D-4(49) . D-4(56) . --- . D-4(70) . --- . F-4(84) . E-4(98)
+exp8 = --- . A-5(28) . B-5(56) . C-6(84)
+exp9 = A-2(0) . A-2(28) . A-2(49) . A-2(56) . A-2(70) . E-2(98)
+exp10 = --- . A-3(70) . --- . C-4(84) . --- . E-4(98) . ---
+exp11 = A-3(0) . E-3(14) . B-3(28) . E-3(42) . C-4(56) . E-3(70) . B-3(84) . E-3(98)
+exp12 = --- . A-5(28) . B-5(56) . C-6(84)
+
+[pattern 10. Final Zone:Pattern 02]
+dpcm_inst = inst
+dpcm = D-4(0) . --- . D-4(14) . --- . D-4(42) . --- . D-4(56) . --- . D-4(84) . ---
+exp8 = D-6(0) . C-6(28) . B-5(56) . C-6(84)
+exp9 = A-2(0) . E-2(7) . A-2(14) . E-2(42) . A-2(56) . G-2(84)
+exp10 = A-4(0) . G-4(7) . A-4(14)
+exp11 = A-3(0) . E-3(14) . B-3(28) . E-3(42) . C-4(56) . E-3(70) . A-3(84) . E-3(98)
+exp12 = D-6(0) . C-6(28) . B-5(56) . C-6(84)
+
+[pattern 10. Final Zone:Pattern 03]
+dpcm_inst = inst
+dpcm = D-4(0) . --- . D-4(28) . --- . D-4(49) . D-4(56) . --- . D-4(70) . --- . F-4(84) . F-4(91) . E-4(98)
+exp8 = E-6(0)
+exp9 = F-2(0) . F-2(28) . F-2(49) . F-2(56) . F-2(70) . C-2(98)
+exp10 = C-6(14) . --- . A-5(42) . --- . F-5(56) . --- . D-5(70)
+exp11 = B-3(0) . E-3(14) . D-4(28) . E-3(42) . C-4(56) . E-3(70) . B-3(84) . E-3(98)
+exp12 = E-6(0)
+
+[pattern 10. Final Zone:Pattern 04]
+dpcm_inst = inst
+dpcm = D-4(0) . --- . D-4(14) . --- . D-4(42) . --- . D-4(56) . --- . D-4(70) . --- . D-4(98) . ---
+exp9 = G-2(0) . G-2(14) . G-2(42) . G#2(56) . G#2(70) . C-3(98) . B-2(105)
+exp10 = D-6(14) . --- . C-6(42) . --- . B-5(56) . --- . G#5(70)
+exp11 = C-6(0) . B-5(7) . A#5(14) . A-5(21) . C-6(28) . B-5(35) . A#5(42) . A-5(49) . C-6(56) . B-5(63) . A#5(70) . A-5(77) . C-6(84) . B-5(91) . A#5(98) . A-5(105)
+
+[pattern 10. Final Zone:Pattern 05]
+dpcm_inst = inst
+dpcm = D-4(0) . --- . D-4(28) . --- . D-4(49) . D-4(56) . --- . D-4(70) . --- . D-4(98) . ---
+exp8 = --- . A-5(28) . B-5(56) . C-6(84)
+exp9 = G-2(0) . G-2(14) . G-2(42) . G#2(56) . G#2(70) . G#2(98)
+exp10 = --- . A-3(70) . --- . C-4(84) . --- . E-4(98) . ---
+exp11 = D-6(0) . C#6(7) . C-6(14) . B-5(21) . D-6(28) . C#6(35) . C-6(42) . B-5(49) . D-6(56) . C#6(63) . C-6(70) . B-5(77) . D-6(84) . C#6(91) . C-6(98) . B-5(105)
+exp12 = --- . A-5(28) . B-5(56) . C-6(84)
+
+[pattern 10. Final Zone:Pattern 06]
+dpcm_inst = inst
+dpcm = F-4(0) . E-4(14) . F-4(28) . E-4(42) . F-4(56) . E-4(70) . F-4(84) . E-4(98)
+exp8 = F-6(0)
+exp9 = G-2(0) . G-2(14) . G-2(42) . E-2(56) . E-2(70) . C-3(98) . B-2(105)
+exp10 = A-4(0) . B-4(56) . C-5(84)
+exp12 = F-6(0)
+
+[pattern 10. Final Zone:Pattern 07]
+exp8 = G-6(0) . G#6(56)
+exp10 = B-4(0) . C-5(56) . D-5(84)
+exp12 = G-6(0) . G#6(56)
+
+[pattern 10. Final Zone:Pattern 08]
+exp8 = A-5(0) . A-5(28) . A-5(56) . A-5(84)
+exp12 = A-5(0) . A-5(28) . A-5(56) . A-5(84)
+
+[pattern 10. Final Zone:Pattern 09]
+exp8 = B-5(0) . B-5(28) . B-5(56) . B-5(84)
+exp12 = B-5(0) . B-5(28) . B-5(56) . B-5(84)
+
+[order 10. Final Zone]
+10. Final Zone:Pattern 00:10. Final Zone:Pattern 00:10. Final Zone:Pattern 00:10. Final Zone:Pattern 00:10. Final Zone:Pattern 00:10. Final Zone:Pattern 00:10. Final Zone:Pattern 00:10. Final Zone:Pattern 00:10. Final Zone:Pattern 00:10. Final Zone:Pattern 00:10. Final Zone:Pattern 00:10. Final Zone:Pattern 00:10. Final Zone:Pattern 00:10. Final Zone:Pattern 00:10. Final Zone:Pattern 00:10. Final Zone:Pattern 00:10. Final Zone:Pattern 00:10. Final Zone:Pattern 00:10. Final Zone:Pattern 00:10. Final Zone:Pattern 00 * 1
+10. Final Zone:Pattern 00:10. Final Zone:Pattern 00:10. Final Zone:Pattern 00:10. Final Zone:Pattern 00:10. Final Zone:Pattern 01:10. Final Zone:Pattern 00:10. Final Zone:Pattern 00:10. Final Zone:Pattern 00:10. Final Zone:Pattern 01:10. Final Zone:Pattern 01:10. Final Zone:Pattern 01:10. Final Zone:Pattern 01:10. Final Zone:Pattern 01:10. Final Zone:Pattern 00:10. Final Zone:Pattern 00:10. Final Zone:Pattern 00:10. Final Zone:Pattern 00:10. Final Zone:Pattern 00:10. Final Zone:Pattern 00:10. Final Zone:Pattern 00 * 1
+10. Final Zone:Pattern 00:10. Final Zone:Pattern 00:10. Final Zone:Pattern 00:10. Final Zone:Pattern 00:02:10. Final Zone:Pattern 00:10. Final Zone:Pattern 00:10. Final Zone:Pattern 00:02:02:02:02:02:10. Final Zone:Pattern 00:10. Final Zone:Pattern 00:10. Final Zone:Pattern 00:10. Final Zone:Pattern 00:10. Final Zone:Pattern 00:10. Final Zone:Pattern 00:10. Final Zone:Pattern 00 * 1
+10. Final Zone:Pattern 00:10. Final Zone:Pattern 00:10. Final Zone:Pattern 00:10. Final Zone:Pattern 00:03:10. Final Zone:Pattern 00:10. Final Zone:Pattern 00:10. Final Zone:Pattern 00:03:03:03:02:03:10. Final Zone:Pattern 00:10. Final Zone:Pattern 00:10. Final Zone:Pattern 00:10. Final Zone:Pattern 00:10. Final Zone:Pattern 00:10. Final Zone:Pattern 00:10. Final Zone:Pattern 00 * 1
+10. Final Zone:Pattern 00:10. Final Zone:Pattern 00:10. Final Zone:Pattern 00:10. Final Zone:Pattern 00:04:10. Final Zone:Pattern 00:10. Final Zone:Pattern 00:10. Final Zone:Pattern 00:04:04:04:03:04:10. Final Zone:Pattern 00:10. Final Zone:Pattern 00:10. Final Zone:Pattern 00:10. Final Zone:Pattern 00:10. Final Zone:Pattern 00:10. Final Zone:Pattern 00:10. Final Zone:Pattern 00 * 1
+10. Final Zone:Pattern 00:10. Final Zone:Pattern 00:10. Final Zone:Pattern 00:10. Final Zone:Pattern 00:10. Final Zone:Pattern 01:10. Final Zone:Pattern 00:10. Final Zone:Pattern 00:10. Final Zone:Pattern 00:05:10. Final Zone:Pattern 01:05:10. Final Zone:Pattern 01:05:10. Final Zone:Pattern 00:10. Final Zone:Pattern 00:10. Final Zone:Pattern 00:10. Final Zone:Pattern 00:10. Final Zone:Pattern 00:10. Final Zone:Pattern 00:10. Final Zone:Pattern 00 * 1
+10. Final Zone:Pattern 00:10. Final Zone:Pattern 00:10. Final Zone:Pattern 00:10. Final Zone:Pattern 00:02:10. Final Zone:Pattern 00:10. Final Zone:Pattern 00:10. Final Zone:Pattern 00:02:02:02:02:02:10. Final Zone:Pattern 00:10. Final Zone:Pattern 00:10. Final Zone:Pattern 00:10. Final Zone:Pattern 00:10. Final Zone:Pattern 00:10. Final Zone:Pattern 00:10. Final Zone:Pattern 00 * 1
+10. Final Zone:Pattern 00:10. Final Zone:Pattern 00:10. Final Zone:Pattern 00:10. Final Zone:Pattern 00:03:10. Final Zone:Pattern 00:10. Final Zone:Pattern 00:10. Final Zone:Pattern 00:06:03:03:02:06:10. Final Zone:Pattern 00:10. Final Zone:Pattern 00:10. Final Zone:Pattern 00:10. Final Zone:Pattern 00:10. Final Zone:Pattern 00:10. Final Zone:Pattern 00:10. Final Zone:Pattern 00 * 1
+10. Final Zone:Pattern 00:10. Final Zone:Pattern 00:10. Final Zone:Pattern 00:10. Final Zone:Pattern 00:04:10. Final Zone:Pattern 00:10. Final Zone:Pattern 00:10. Final Zone:Pattern 00:07:05:04:03:07:10. Final Zone:Pattern 00:10. Final Zone:Pattern 00:10. Final Zone:Pattern 00:10. Final Zone:Pattern 00:10. Final Zone:Pattern 00:10. Final Zone:Pattern 00:10. Final Zone:Pattern 00 * 1
+10. Final Zone:Pattern 00:10. Final Zone:Pattern 00:10. Final Zone:Pattern 00:10. Final Zone:Pattern 00:05:10. Final Zone:Pattern 00:10. Final Zone:Pattern 00:10. Final Zone:Pattern 00:08:03:06:04:08:10. Final Zone:Pattern 00:10. Final Zone:Pattern 00:10. Final Zone:Pattern 00:10. Final Zone:Pattern 00:10. Final Zone:Pattern 00:10. Final Zone:Pattern 00:10. Final Zone:Pattern 00 * 1
+10. Final Zone:Pattern 01:10. Final Zone:Pattern 01:10. Final Zone:Pattern 01:10. Final Zone:Pattern 01:06:10. Final Zone:Pattern 01:10. Final Zone:Pattern 01:10. Final Zone:Pattern 01:09:06:07:05:09:10. Final Zone:Pattern 01:10. Final Zone:Pattern 01:10. Final Zone:Pattern 01:10. Final Zone:Pattern 01:10. Final Zone:Pattern 01:10. Final Zone:Pattern 01:10. Final Zone:Pattern 01 * 1
+
+[track "11. Stage Clear"]
+rows = 144
+speed = 1
+tempo = 150
+
+[pattern 11. Stage Clear:Pattern 00]
+dpcm_inst = inst
+dpcm = D-4(0) . D-4(9) . C-4(18) . --- . C-4(36) . --- . D-4(54) . D-4(63) . C-4(72) . --- . C-4(90) . --- . D-4(108) . D-4(117) . F-4(126) . F-4(135)
+exp5 = --- . G-3(18) . A-3(36) . B-3(54) . C-4(72) . D-4(90) . E-4(108) . F-4(126)
+exp6 = G-5(0,B) . C-6(18) . B-5(36) . G-5(54) . C-6(72) . B-5(90) . G-5(108) . C-6(126)
+exp8 = --- . G-2(18) . A-2(36) . B-2(54) . C-3(72) . D-3(90) . E-3(108) . F-3(126)
+exp9 = G-3(0,F) . G-3(9) . G-2(18) . --- . G-2(36) . --- . G-3(54) . G-3(63) . G-2(72) . --- . G-2(90) . --- . G-3(108) . G-3(117) . ---
+exp10 = C-5(0,F) --- . C-5(9) . --- . C-5(54) --- . C-5(63) . --- . C-5(108) --- . C-5(117) . ---
+exp11 = A-4(0,F) --- . A-4(9) . --- . A-4(54) --- . A-4(63) . --- . A-4(108) --- . A-4(117) . ---
+exp12 = G-3(0,F) . G-3(9) . C-4(18) . B-3(36) . G-3(54) . G-3(63) . C-4(72) . B-3(90) . G-3(108) . G-3(117) . C-4(126)
+
+[pattern 11. Stage Clear:Pattern 01]
+dpcm_inst = inst
+dpcm = E-4(0) . E-4(9) . E-4(18) . E-4(27) . D-4(36) . --- . D-4(63) . ---
+exp5 = G-4(0) . B-5(36) C-6(40) . B-5(45) . G-5(54) . A-5(63)
+exp6 = B-5(0) . C-6(36) . B-5(63)
+exp8 = G-3(0) . B-4(36) C-5(40) . B-4(45) . G-4(54) . A-4(63)
+exp9 = G-2(36) . --- . A-2(63)
+exp10 = C-5(36) . D-5(63)
+exp11 = A-4(36) . B-4(63)
+exp12 = B-3(0) . C-4(36) . B-3(63)
+
+[pattern 11. Stage Clear:Pattern 02]
+
+[order 11. Stage Clear]
+11. Stage Clear:Pattern 00:11. Stage Clear:Pattern 00:11. Stage Clear:Pattern 00:11. Stage Clear:Pattern 00:11. Stage Clear:Pattern 00:11. Stage Clear:Pattern 00:11. Stage Clear:Pattern 00:11. Stage Clear:Pattern 00:11. Stage Clear:Pattern 00:11. Stage Clear:Pattern 00:11. Stage Clear:Pattern 00:11. Stage Clear:Pattern 00:11. Stage Clear:Pattern 00:11. Stage Clear:Pattern 00:11. Stage Clear:Pattern 00:11. Stage Clear:Pattern 00:11. Stage Clear:Pattern 00:11. Stage Clear:Pattern 00:11. Stage Clear:Pattern 00:11. Stage Clear:Pattern 00 * 1
+11. Stage Clear:Pattern 00:11. Stage Clear:Pattern 00:11. Stage Clear:Pattern 00:11. Stage Clear:Pattern 00:11. Stage Clear:Pattern 01:11. Stage Clear:Pattern 01:11. Stage Clear:Pattern 01:11. Stage Clear:Pattern 00:11. Stage Clear:Pattern 01:11. Stage Clear:Pattern 01:11. Stage Clear:Pattern 01:11. Stage Clear:Pattern 01:11. Stage Clear:Pattern 01:11. Stage Clear:Pattern 00:11. Stage Clear:Pattern 00:11. Stage Clear:Pattern 00:11. Stage Clear:Pattern 00:11. Stage Clear:Pattern 00:11. Stage Clear:Pattern 00:11. Stage Clear:Pattern 00 * 1
+11. Stage Clear:Pattern 01:11. Stage Clear:Pattern 01:11. Stage Clear:Pattern 01:11. Stage Clear:Pattern 01:02:02:02:11. Stage Clear:Pattern 01:02:02:02:02:02:11. Stage Clear:Pattern 01:11. Stage Clear:Pattern 01:11. Stage Clear:Pattern 01:11. Stage Clear:Pattern 01:11. Stage Clear:Pattern 01:11. Stage Clear:Pattern 01:11. Stage Clear:Pattern 01 * 1
+
+[track "12. Ending Theme"]
+rows = 240
+speed = 1
+tempo = 150
+
+[pattern 12. Ending Theme:Pattern 00]
+dpcm_inst = inst
+dpcm = C-4(0) . D-4(15) . C-4(30) . D-4(45) . C-4(60) . D-4(75) . C-4(90) . D-4(100) D-4(102) D-4(105) . D-4(115)
+exp8 = ---
+exp9 = ---
+exp10 = ---
+exp11 = ---
+exp12 = ---
+
+[pattern 12. Ending Theme:Pattern 01]
+noise_inst = hi hat
+noise = A-#(0,8) . --- . A-#(15) . A-#(30) . --- . A-#(45) . A-#(60) . --- . A-#(75) . A-#(90) . --- . A-#(105) . A-#(120) . --- . A-#(135) . A-#(150) . --- . A-#(165) . A-#(180) . --- . A-#(195) . A-#(210) . --- . A-#(225)
+dpcm_inst = inst
+dpcm = C-4(0) . D-4(15) . C-4(30) . D-4(45) . C-4(60) . D-4(75) . C-4(90) . D-4(105) . C-4(120) . D-4(135) . C-4(150) . D-4(165) . C-4(180) . D-4(195) . C-4(210) . D-4(221) D-4(225) . D-4(236)
+exp5 = B-4(15) . --- . B-4(45) . --- . A-4(60) . B-4(82) . A-4(105) . E-4(120) . G#4(150) . B-4(180) . D-5(210)
+exp8 = C#5(15) . --- . C#5(45) . --- . D-5(60) . --- B-4(82) . --- . C#5(120) . --- . C#5(135) . --- . C#5(150) . --- . A-4(165) . --- . G-4(180) . --- . B-4(202) . ---
+exp9 = A-2(0,F) . --- . A-2(15) . --- . E-2(30) . --- . E-2(45) . --- . G-2(60) . F#2(82) . G-2(98) . F#2(105) . A-2(120) . --- . A-2(135) . --- . E-2(150) . --- . E-2(165) . --- . D-3(180) . C#3(202) . D-3(218) . C#3(225)
+exp10 = E-5(0,C) . --- . E-5(15) . --- . C#5(30) . --- . C#5(45) . --- . D-5(60) . --- D-5(82) . --- . E-5(120) . --- . E-5(135) . --- . C#5(150) . --- . C#5(165) . --- . G-5(180) . --- . G-5(202) . ---
+exp11 = C#5(0,C) . --- . C#5(15) . --- . A-4(30) . --- . A-4(45) . --- . B-4(60) . --- B-4(82) . --- . C#5(120) . --- . C#5(135) . --- . A-4(150) . --- . A-4(165) . --- . D-5(180) . --- . D-5(202) . ---
+exp12 = C#5(15) . --- . C#5(45) . --- . D-5(60) . --- B-4(82) . --- . C#5(120) . --- . C#5(135) . --- . C#5(150) . --- . A-4(165) . --- . G-4(180) . --- . B-4(202) . ---
+
+[pattern 12. Ending Theme:Pattern 02]
+noise_inst = longer noise
+noise = A-#(0) . --- . A-#(15) . A-#(30) . --- . A-#(45) . A-#(60) . A-#(68) . --- . A-#(90) . --- . A-#(105) . ---
+dpcm_inst = inst
+dpcm = C-4(0) . D-4(15) . C-4(30) . D-4(45) . C-4(60) . D-4(68) . --- . D-4(90) . --- . C-4(105) . ---
+exp5 = --- . C#5(15) . --- . C#5(45) . --- . C-5(68) . C#5(90) . ---
+exp8 = E-5(135) . --- . B-5(150) . E-5(158) . --- . E-5(180) . --- . B-5(195) . E-5(202) . ---
+exp9 = G-2(0) . --- . E-2(15) . --- . F-2(30) . --- . F#2(45) . --- . G-2(60) . G-2(68) . E-2(75) . --- . F-2(90) . --- . F#2(105) . --- . E-2(120) . --- . E-2(135) . --- . G#2(150) . --- . G#2(165) . --- . B-2(180) . --- . B-2(195) . --- . D-3(210) . --- . D-3(225) . ---
+exp10 = D-5(15) . --- . D-5(45) . --- . C#5(60) . D-5(82) . C#5(105) . G#4(120) . B-4(150) . D-5(180) . G#5(210)
+exp11 = G-5(15) . B-5(30) . D-6(45) . F#6(60) . --- . F#6(82) . G-6(98) . F#6(105) . G#6(120)
+exp12 = G-5(15) . B-5(30) . D-6(45) . F#6(60) . --- . F#6(82) . G-6(98) . F#6(105) . G#6(120)
+
+[pattern 12. Ending Theme:Pattern 03]
+exp8 = A-1(15) . --- . A-1(45) . --- . A-1(105)
+exp9 = A-1(15) . --- . A-1(45) . --- . G#2(68) . A-2(90) . --- . A-1(105)
+exp10 = --- . E-5(15) . --- . E-5(45) . --- . D#5(68) . E-5(90) . --- . A-1(105,7)
+exp11 = A-6(0) . --- . A-6(30) . --- . G#6(68) . A-6(90) . --- . A-1(105,7)
+exp12 = A-6(0) . --- . A-6(30) . --- . G#6(68) . A-6(90) . ---
+
+[pattern 12. Ending Theme:Pattern 04]
+
+[order 12. Ending Theme]
+12. Ending Theme:Pattern 00:12. Ending Theme:Pattern 00:12. Ending Theme:Pattern 00:12. Ending Theme:Pattern 00:12. Ending Theme:Pattern 00:12. Ending Theme:Pattern 00:12. Ending Theme:Pattern 00:12. Ending Theme:Pattern 00:12. Ending Theme:Pattern 00:12. Ending Theme:Pattern 00:12. Ending Theme:Pattern 00:12. Ending Theme:Pattern 00:12. Ending Theme:Pattern 00:12. Ending Theme:Pattern 00:12. Ending Theme:Pattern 00:12. Ending Theme:Pattern 00:12. Ending Theme:Pattern 00:12. Ending Theme:Pattern 00:12. Ending Theme:Pattern 00:12. Ending Theme:Pattern 00 * 1
+12. Ending Theme:Pattern 01:12. Ending Theme:Pattern 01:12. Ending Theme:Pattern 01:12. Ending Theme:Pattern 01:12. Ending Theme:Pattern 01:12. Ending Theme:Pattern 03:12. Ending Theme:Pattern 01:12. Ending Theme:Pattern 01:12. Ending Theme:Pattern 01:12. Ending Theme:Pattern 01:12. Ending Theme:Pattern 01:12. Ending Theme:Pattern 01:12. Ending Theme:Pattern 01:12. Ending Theme:Pattern 01:12. Ending Theme:Pattern 01:12. Ending Theme:Pattern 01:12. Ending Theme:Pattern 01:12. Ending Theme:Pattern 01:12. Ending Theme:Pattern 01:12. Ending Theme:Pattern 01 * 1
+12. Ending Theme:Pattern 02:12. Ending Theme:Pattern 02:12. Ending Theme:Pattern 02:12. Ending Theme:Pattern 01:12. Ending Theme:Pattern 01:12. Ending Theme:Pattern 04:12. Ending Theme:Pattern 02:12. Ending Theme:Pattern 02:12. Ending Theme:Pattern 01:12. Ending Theme:Pattern 01:12. Ending Theme:Pattern 01:12. Ending Theme:Pattern 01:12. Ending Theme:Pattern 01:12. Ending Theme:Pattern 02:12. Ending Theme:Pattern 02:12. Ending Theme:Pattern 02:12. Ending Theme:Pattern 02:12. Ending Theme:Pattern 02:12. Ending Theme:Pattern 02:12. Ending Theme:Pattern 02 * 1
+12. Ending Theme:Pattern 03:12. Ending Theme:Pattern 03:12. Ending Theme:Pattern 03:12. Ending Theme:Pattern 01:12. Ending Theme:Pattern 01:12. Ending Theme:Pattern 01:12. Ending Theme:Pattern 03:12. Ending Theme:Pattern 03:12. Ending Theme:Pattern 02:12. Ending Theme:Pattern 02:12. Ending Theme:Pattern 02:12. Ending Theme:Pattern 02:12. Ending Theme:Pattern 02:12. Ending Theme:Pattern 03:12. Ending Theme:Pattern 03:12. Ending Theme:Pattern 03:12. Ending Theme:Pattern 03:12. Ending Theme:Pattern 03:12. Ending Theme:Pattern 03:12. Ending Theme:Pattern 03 * 1
+12. Ending Theme:Pattern 04:12. Ending Theme:Pattern 04:12. Ending Theme:Pattern 04:12. Ending Theme:Pattern 02:12. Ending Theme:Pattern 02:12. Ending Theme:Pattern 02:12. Ending Theme:Pattern 04:12. Ending Theme:Pattern 04:12. Ending Theme:Pattern 03:12. Ending Theme:Pattern 03:12. Ending Theme:Pattern 03:12. Ending Theme:Pattern 03:12. Ending Theme:Pattern 03:12. Ending Theme:Pattern 04:12. Ending Theme:Pattern 04:12. Ending Theme:Pattern 04:12. Ending Theme:Pattern 04:12. Ending Theme:Pattern 04:12. Ending Theme:Pattern 04:12. Ending Theme:Pattern 04 * 1

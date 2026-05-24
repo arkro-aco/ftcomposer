@@ -1,0 +1,1343 @@
+[song]
+title = King Of Blades - CV3
+project_title = MM10 King Of Blades
+author = How2Bboss
+rows = 96
+speed = 1
+tempo = 150
+columns = 8 3 3 3 3 3 3 3 3
+expansion = 1
+
+[instruments]
+inst = 
+ewew = vol:9,7,10,9,9,9,8,8,8,6,6,6,5,5,5,4,4,4,3,3,3,3,3,3,2,2 loop:8
+iuytre = vol:8,6,9,8,8,8,7,7,7,5,5,5,4,4,4,3,3,3,2,2,2,2,2,2,1,1 loop:8 arp:0,1,4
+rewrew = vol:7,8,9,9,7,7,6,6,5,5,4,4,3,3,2 loop:3 arp:0,1,1,1,1,2,1,2,1,2,1
+s0-2a03 noise 1 = vol:10,9,9,9,7,7,6,6,5,5,4,4,3,3,2 loop:3
+s0-2a03 noise (f3) = vol:10,9,8,8,8,7,7,6,6,6,5,5,4,4,3,3,3,2 loop:7 arp:0,1,4
+s0-2a03 noise (g#3) = vol:9,6,5,4,4,3,3,3,3,2,2,2,1 loop:5 arp:0,1,1,1,1,2,1,2,1,2,1
+s1-2a03 ins 5 (r) = vol:8,6,9,8,8,8,7,7,7,6,6,6,5,5,5,4,4,4,3,3,3,3,3,3,2,2 loop:8
+s1-2a03 ins 5 (r) 1 = vol:5,6,6,5,3,2 loop:3
+s1-2a03 ins 6 = vol:7,8,8,7,7,6,5,5,5,4,4,4,3,3,3,3,3,3,3,2,2,2,2,2,2,1 loop:6
+s3-2a03 ins 1 (r) = vol:9,7,6,5,4,3,2,2 loop:3 duty:0,1,1,2
+s3-2a03 ins 5 = vol:12,10,8,7,6,5,4,4,3,3,2,2
+tretertert = vol:8,4,3
+tri = vol:15,15,15,15,15,0,0,0 loop:1 arp:12,0,0,0,0,0,0,0
+tri drums = vol:15,15,15,15,15,0 arp:-1
+1 = 
+2 = 
+3 = 
+4 = 
+5 = 
+6 = 
+7 = 
+s1-vrc7 ins 1 = 
+s1-vrc7 ins 2 = 
+s1-vrc7 ins 3 = 
+s1-vrc7 ins 9 = 
+s2-vrc7 ins 5 saw (r) = 
+s3-vrc7 ins 4 (r) 1 = 
+
+[raw]
+MACRO       0    0    4    4   0 : 6 6 5 5 4 4 4 4 4 4 3 3 3 3 3 2 2 2 2 2 1 1 1
+MACRO       0    1   -1   -1   0 : 6 4 3 2 1 0
+MACRO       0    2   -1   -1   0 : 8 8 5 4 4 3 3 3 3 3 2 0
+MACRO       0    3   -1   -1   0 : 7 4 3
+MACRO       0    4   -1   -1   0 : 6 2 2 1 0
+MACRO       0    5   -1   -1   0 : 10 10 7 6 6 5 5 5 5 5 4 0
+MACRO       0    6    3    3   0 : 8 7 6 5 3 2
+MACRO       0    7    3    3   0 : 5 6 6 5 3 2
+MACRO       0    8    6    6   0 : 7 8 8 7 7 6 5 5 5 4 4 4 3 3 3 3 3 3 3 2 2 2 2 2 2 1
+MACRO       0    9    3    3   0 : 9 7 6 5 4 3 2 2
+MACRO       0   10   -1   -1   0 : 12 10 8 7 6 5 4 4 3 3 2 2
+MACRO       0   11   -1   -1   0 : 8 4 3
+MACRO       0   12    1    1   0 : 15 15 15 15 15 0 0 0
+MACRO       0   13   -1   -1   0 : 15 15 15 15 15 0
+MACRO       1    0   -1   -1   0 : 0 1 4
+MACRO       1    1   -1   -1   0 : 0 1 1 1 1 2 1 2 1 2 1
+MACRO       1    2   -1   -1   0 : 12 0 0 0 0 0 0 0
+MACRO       1    3   -1   -1   0 : -1
+MACRO       2    0   23   -1   0 : 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 -1 -1 -1 -1 1 1
+MACRO       2    1    0   -1   0 : 26
+MACRO       4    0   -1   -1   0 : 0 1
+MACROVRC6       0    0    8    8   0 : 9 7 10 9 9 9 8 8 8 6 6 6 5 5 5 4 4 4 3 3 3 3 3 3 2 2
+MACROVRC6       0    1    8    8   0 : 8 6 9 8 8 8 7 7 7 5 5 5 4 4 4 3 3 3 2 2 2 2 2 2 1 1
+MACROVRC6       0    2    3    3   0 : 7 8 9 9 7 7 6 6 5 5 4 4 3 3 2
+MACROVRC6       0    3    3    3   0 : 10 9 9 9 7 7 6 6 5 5 4 4 3 3 2
+MACROVRC6       0    4    7    7   0 : 10 9 8 8 8 7 7 6 6 6 5 5 4 4 3 3 3 2
+MACROVRC6       0    5    5    5   0 : 9 6 5 4 4 3 3 3 3 2 2 2 1
+MACROVRC6       0    6    8    8   0 : 8 6 9 8 8 8 7 7 7 6 6 6 5 5 5 4 4 4 3 3 3 3 3 3 2 2
+MACROVRC6       4    0   -1   -1   0 : 0 1 1 2
+MACROVRC6       4    1   -1   -1   0 : 7 3 3 6
+MACROVRC6       4    2    1   -1   0 : 7 2 2 2 2 3 3 4 4 5 5 6 6 7 7 6 6 5 5 4 4
+MACROVRC6       4    3    1   -1   0 : 7 3 3 4 4 5 5 6 6 5 5 4 4 3 3 2 2 1 1 2 2
+MACROVRC6       4    4   -1   -1   0 : 5 6
+MACROVRC6       4    5    1   -1   0 : 0 2 3 3 4 4 5 5 6 6 7 7 6 6 5 5 4 4 3 3 2
+MACROVRC6       4    6   -1   -1   0 : 0 6
+MACROVRC6       4    7    1   -1   0 : 2 4 4
+MACROVRC6       4    8   -1   -1   0 : 0 3
+MACROVRC6       4    9   -1   -1   0 : 0 4
+MACROVRC6       4   10    1   -1   0 : 1 2 2
+MACROVRC6       4   11   -1   -1   0 : 4 5
+INST2A03   0    -1  -1  -1  -1  -1 "DPCM Instrument"
+KEYDPCM   0   1   0     5  15   0     0  -1
+KEYDPCM   0   1   1     5  14   0     0  -1
+KEYDPCM   0   1   2     5  13   0     0  -1
+KEYDPCM   0   1   3     2   8   0     0  -1
+KEYDPCM   0   1   4     3  15   0     0  -1
+KEYDPCM   0   1   5     1  15   0     0  -1
+KEYDPCM   0   1   6     4  15   0     0  -1
+KEYDPCM   0   1   7     0  13   0     0  -1
+KEYDPCM   0   1   8     0  14   0     0  -1
+KEYDPCM   0   1   9     0  15   0     0  -1
+INST2A03   1     0  -1  -1  -1  -1 "ewew"
+INST2A03   2     1   0  -1  -1  -1 "iuytre"
+INST2A03   3     2   1  -1  -1  -1 "rewrew"
+INST2A03   4     3  -1  -1  -1  -1 "s0-2A03 Noise 1"
+INST2A03   5     4   0  -1  -1  -1 "s0-2A03 Noise (F3)"
+INST2A03   6     5   1  -1  -1  -1 "s0-2A03 Noise (G#3)"
+INST2A03   7     6  -1  -1  -1  -1 "s1-2A03 Ins 5 (r)"
+INST2A03   8     7  -1  -1  -1  -1 "s1-2A03 Ins 5 (r) 1"
+INST2A03   9     8  -1  -1  -1  -1 "s1-2A03 Ins 6"
+INST2A03  10     9  -1  -1  -1   0 "s3-2A03 Ins 1 (r)"
+INST2A03  11    10  -1  -1  -1  -1 "s3-2A03 Ins 5"
+INST2A03  12    11  -1  -1  -1  -1 "tretertert"
+INST2A03  13    12   2   0  -1  -1 "Tri"
+INST2A03  14    13   3   1  -1  -1 "Tri Drums"
+INSTVRC6  15     0  -1  -1  -1   0 "1"
+INSTVRC6  16     1  -1  -1  -1   1 "2"
+INSTVRC6  17     2  -1  -1  -1   2 "3"
+INSTVRC6  18     2  -1  -1  -1   3 "4"
+INSTVRC6  19     3  -1  -1  -1   4 "5"
+INSTVRC6  20     2  -1  -1  -1   5 "6"
+INSTVRC6  21     4  -1  -1  -1   6 "7"
+INSTVRC6  22     2  -1  -1  -1   7 "s1-VRC7 Ins 1"
+INSTVRC6  23     2  -1  -1  -1   8 "s1-VRC7 Ins 2"
+INSTVRC6  24     3  -1  -1  -1   9 "s1-VRC7 Ins 3"
+INSTVRC6  25     2  -1  -1  -1  10 "s1-VRC7 Ins 9"
+INSTVRC6  26     5  -1  -1  -1  -1 "s2-VRC7 Ins 5 Saw (r)"
+INSTVRC6  27     6  -1  -1  -1  11 "s3-VRC7 Ins 4 (r) 1"
+
+[dpcm]
+43 = F0 03 02 FE EC BF E7 3E 80 00 EA BF 1F A8 00 82 EF BF FF C0 0F F8 6D 8E 00 02 A8 FF 1E EA BF FF 02 08 18 DD CF 12 A0 00 8A 9B FB 83 CF 8C ED BF 0F 02 FC 03 08 0C 02 08 FA BE EF BF FF 8E 00 3A 4F A8 00 82 A0 FE ED EF A6 EA FC FB 0B 08 88 D2 AA 02 08 20 2B EE BF FF FE B9 7E 23 98 1D 99 00 02 8C FA FC AA A3 E3 1F F3 CA 4A 83 C3 81 08 A1 02 63 B7 EB F3 3B 93 A9 B4 AA E8 2A 02 29 38 82 D3 8F E7 CA BA CF EB 68 A9 00 82 18 33 A6 AA 82 F1 EB FD EA F3 6B E6 A8 AA 60 60 CA 18 CC 8F E3 B8 7E BE 3A A6 8D 99 0A 03 C9 4A E4 E0 71 FC 6C FF EA CE 3C 1C 98 10 1A 2A 58 B0 69 1E 4F 6F BE 79 C6 AB 8E 26 E3 B2 48 C4 A8 20 E3 CF 6E 9E AF 6C E3 38 A3 8A 03 13 87 AA AA 6A A9 63 9E 1D FD 6A F6 CC 88 26 18 4C 32 AD 6A AA E3 B2 9B 67 6C BA AA 38 66 33 30 61 26 CB 9A D9 F1 D9 C8 E6 BB
+kick15.dmc = AA AA 5A 55 55 55 55 55 71 91 2A 09 0F B2 09 D3 2A 32 29 87 C1 8E E3 E0 7F 9C E7 FF BF EF FE 7C 4B 93 58 A5 A9 2A 6B 71 4B C7 B2 C0 70 20 08 1C 90 00 47 80 44 B0 53 41 45 54 22 AA 4A B4 A4 CA 4A 55 55 37 D5 A6 DA AD DA 76 59 B5 B5 AD 6D 57 BB 96 B4 92 2E 6D D1 1A A1 5A 95 42 29 AD AA 6A A5 5A 55 55 55 55 55 29 55 A5 52 41 29 55 2A 55 4A A5 4A A5 4A 55 49 D5 4A 55 A5 54 A5 AA 54 A9 AA AA D4 AA AA AA AA 56 55 D5 AA 6A 55 B5 AA 6A AD 5A D5 6A D5 AA 55 AB 55 B5 AA D6 AA 6A 55 B5 AA 5A 55 55 D5 AA AA AA AA 54 55 55 55 AA 2A 55 A5 AA 54 A5 AA 54 A5 AA 54 95 AA 54 95 AA 2A 55 55 95 AA AA AA 4C 55 55 55 95 5A A9 AA AA AA AA AA 54 55 55 55 95 AA AA AA AA AA AA AA AA AA AA AA AA AA AA 5A 55 55 15 B5 AA 2A AA 6A 55 54 55 D5 A8 AA AA AA A8 6A 55 51 55 45 A5 AA 8A AA 5A 55 55 55 55 AB AA AA 2A AA AA AA AA 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 AA AA 55
+S1 = 3F FC 7F DC E1 F9 0F DF F7 00 00 00 80 FD FF FF FF FE FE 7E 00 00 04 21 12 FC FF FF FF 07 00 00 00 00 C0 B7 FB FF FF FF FF FE FE FE 02 00 80 20 44 21 49 32 46 19 23 F8 FF FF FF FF 00 00 00 00
+S2 = FE FF DE FF E3 EF 8C 44 40 31 37 09 80 18 60 00 C0 20 2F 3A A3 EE 3C EF 77 57 EF 9F AF FF DE BF 9E C9 24 41 09 09 09 29 00 00 04 00 18 74 9B BF 76 EB CF 7B DF FD F3 E7 C6 F3 81 E2 68 31 1C 31 88 6A C0 8F 06 0A 61 C6 38 D4 C5 C7 2F 1D 63 A7 D0 FC 63 CF B8 F1 B1 CF F1 DC 76 33 EE 30 E2 D0 08 38 84 01 42 0E 07 0C 1D 1E 7D 9E 7F E7 EF 3F 7F 3F 87 DC 63 18 73 0C 23 18 88 53 11 06 0D 62 03 3C 33 24 E7 7C AE F3 E7 1F F8 F0 F3 CF 71 AE 1C 8E CF 08 CE 0C CC 18 31 C2 40 E1 8E 18 2C D1 91 ED 9F 0F CF A7 3C FF 93 C7 CC F5 38 39 B8 19 47 88 46 D6 04 76 31 85 1C 58 63 9C 61 79 8C F3 98 F7 78 27 C7 9F 64 77 39 0F 8C F5 86 2F 91 8C 71 C7 21 E1 C4 19 8C 41 66 07 A6 2E 8A E7 43 CF 9E 1F 9E 71 F3 E3 B7 18 FC 63 C3 18 C3 B0 E0 E3 0F 08 E0 71 8C C1 8F 19 C3 39 39 99 F1 BC 74 76 E2 F3 C7 97 19 E3 63 39 87 C6 37 0F 09 C6 71 23 88 E0 A9 83 8B 19 87 66 71 8C EF 0D DA F4 73 EE 1C DB 8E 76 1A 39 0E 71 C6 2E 31 C3 9C 59 07 A1 C0 F1 19 9C 58 CE 2E 2D 6E 3C E3 39 E3 8E B8 E7 1C E3 A7 0D 8E 47 94 B7 05 C2 39 E6 26 36 19 8C 74 98 CD 47 38 59 E8 D3 53 B8 F2 6E AC B3 B4 E5 71 27 8E 8C 8F 1A 3C 8A 73 8E 1C 6B 29 8E 1C 2C 68 D9 31 E3 55 47 39 AB 2D 97 38 D3 B1 CE 38 F1 D4 B3 4E A9 62 AD 54 B2 38 C9 A8 AC A9 18 E6 51 9A 73 29 9E 39 9A D5 A7 96 D3 65 9D 58 BA 61 DA 46 AA 3C 52 B1 A5 66 63 8D 31 E0 E5 95 2A CC B2 9C AC AB 39 66 A7 4B 99 5A 6A CC AB 8B 55 A6 A6 AA 3C 5A 39 38 E2 A4 B9 30 B9 54 AA 95 AA 65 5A 9C C7 59 B2 AE 6B 34 DC B2 D4 B1 D4 63 C5 34 6A 65 69 65 4C E3 35 4C 71 A5 54 D6 33 4D 71 92 EA 9A AB 56 55 5A CA 6A CE 33 3A 3C 65 56 39 8D 62
+snare15.dmc = 75 17 28 52 14 82 07 30 7E FC FF FF FF FF 93 14 75 17 28 52 14 82 07 30 7E FC FF FF FF FF 93 14 60 00 00 0D 00 07 80 00 54 55 AD FF FF FF FF FF FF FF FF FF FF 7F 00 00 00 00 00 00 00 20 55 ED FB FF FF FF FF EF 1E 18 C3 06 27 5A 1F 49 B4 0C 3C 40 04 C0 0A 80 F0 D1 A9 7D DE F6 5D DF 6F F9 BE 46 7B 0B 65 82 00 00 01 02 41 80 86 BD E1 F3 E7 78 FB 54 5F BF B5 72 FD 14 46 60 00 2C 04 81 04 0C 63 00 BC FB F6 7E 58 FB B7 EF DE FB C1 E3 A6 2D 04 18 04 00 2C 00 D8 88 E8 77 B4 E3 FE FE E5 F7 9C E5 24 A9 01 8F 00 8F 43 07 EA 10 C5 82 94 5C 30 D2 B9 7D DA 7F 6B 1E 5F 38 1A C9 95 58 3E C1 24 EC 05 00 70 B8 2C F0 9D 7D B7 D7 06 F7 4F 05 E6 3A 7C EC 87 A4 D5 0C 8C 59 02 18 53 58 32 54 17 FE C6 7F BD 47 72 7E F0 0A 8C B2 51 82 C9 A0 14 63 11 71 FC 71 94 EE 9B 78 F2 3A 3A FA 78 0D BB 42 9F 8C 5C 52 4A 07 24 E4 C1 A1 36 8D 97 F8 CC 73 D0 E7 7A F0 CA 3B 16 A6 AC 42 07 16 18 A2 47 C8 A2 B4 C3 39 7D 72 E8 9F 33 1E F9 B6 C4 33 39 E6 2C 46 F3 88 32 26 8C C5 85 5C 2C B3 F4 F8 50 C7 35 93 1B FC 11 F6 99 D1 5A 60 94 C6 04 8B 30 8D CA C9 AA 6B A9 E7 B9 9C 35 C7 56 8D C3 76 C4 93 52 B2 D4 31 19 46 33 36 4D B5 CC 22 E7 56 32 DB 6A 6D 66 9B 6C 3A B2 5A 32 4C 6A A2 52 26 85 A1 AC A5 AD D9 CA BC EC 94 66 D5 8C 99 A6 59 63 34 9A 84 61 1C 4B 1A B3 6C 1A 5B 2B AB E6 34 57 95 9A D9 44 53 35 4B A5 AA 54 71 4C 46 55 AA 52 97 59 B5 6C 6A 64 B3 3A 4E 34 B3 A9 B0 AA
+T = F0 03 02 FE EC BF E7 3E 80 00 EA BF 1F A8 00 82 EF BF FF C0 0F F8 6D 8E 00 02 A8 FF 1E EA BF FF 02 08 18 DD CF 12 A0 00 8A 9B FB 83 CF 8C ED BF 0F 02 FC 03 08 0C 02 08 FA BE EF BF FF 8E 00 3A 4F A8 00 82 A0 FE ED EF A6 EA FC FB 0B 08 88 D2 AA 02 08 20 2B EE BF FF FE B9 7E 23 98 1D 99 00 02 8C FA FC AA A3 E3 1F F3 CA 4A 83 C3 81 08 A1 02 63 B7 EB F3 3B 93 A9 B4 AA E8 2A 02 29 38 82 D3 8F E7 CA BA CF EB 68 A9 00 82 18 33 A6 AA 82 F1 EB FD EA F3 6B E6 A8 AA 60 60 CA 18 CC 8F E3 B8 7E BE 3A A6 8D 99 0A 03 C9 4A E4 E0 71 FC 6C FF EA CE 3C 1C 98 10 1A 2A 58 B0 69 1E 4F 6F BE 79 C6 AB 8E 26 E3 B2 48 C4 A8 20 E3 CF 6E 9E AF 6C E3 38 A3 8A 03 13 87 AA AA 6A A9 63 9E 1D FD 6A F6 CC 88 26 18 4C 32 AD 6A AA E3 B2 9B 67 6C BA AA 38 66 33 30 61 26 CB 9A D9 F1 D9 C8 E6 BB
+
+[keydpcm]
+Inst = 1,0=T,15,0
+Inst = 1,1=T,14,0
+Inst = 1,2=T,13,0
+Inst = 1,3=S1,8,0
+Inst = 1,4=S2,15,0
+Inst = 1,5=kick15.dmc,15,0
+Inst = 1,6=snare15.dmc,15,0
+Inst = 1,7=43,13,0
+Inst = 1,8=43,14,0
+Inst = 1,9=43,15,0
+
+[track "King Of Blades - CV3"]
+rows = 96
+speed = 1
+tempo = 150
+
+[pattern King Of Blades - CV3:Pattern 00]
+sq2_inst = s1-2a03 ins 5 (r)
+sq2 = F-3(21) === F#3(27) === G#3(33)
+dpcm_inst = inst
+dpcm = C-1(12) . C-1(18) . C#1(24) . D-1(30)
+exp5_inst = 4
+exp5 = F-3(12) === F#3(18) === G#3(24) === C-4(30) ===
+exp6_inst = 
+exp6 = C-3(12) === D#3(18) === F-3(24) === G#3(30) ===
+
+[pattern King Of Blades - CV3:Pattern 01]
+sq1_inst = 
+sq1 = C-4(24) === C#4(30) === D#4(36) === F#4(42) === G#4(48) === F#4(54) === C-4(60) === D#4(66) === C-4(72) === D#4(78) === F-4(84) === G#4(90) ===
+sq2_inst = s1-2a03 ins 5 (r)
+sq2 = === C-4(3) === F-4(9) . === . D#4(45) === C#4(51) === C-4(57) . C#4(75) . === . F-3(93)
+noise_inst = s0-2a03 noise (f3)
+noise = 7-#(0) . === . A-#(48) . A-#(54) . A-#(60) . 7-#(66) . A-#(72) . --- . 7-#(84)
+dpcm_inst = inst
+dpcm = D#1(0) . --- . C-1(48) . C-1(54) . C-1(60) . C#1(66) . --- . D#1(84) . ---
+exp5_inst = 4
+exp5 = F-4(0,F) . === . D#4(36) === C#4(42) === C-4(48) . C#4(66) . === . F-3(84)
+exp6_inst = 
+exp6 = C#4(0) . === . A#3(36) === A-3(42) === G#3(48) . A-3(66) . === . C-3(84)
+exp7_inst = 
+exp7 = B-1(0) . B-0(48) . --- B-0(66) . --- . A#0(84)
+
+[pattern King Of Blades - CV3:Pattern 02]
+sq1 = ---
+sq2_inst = 
+sq2 = === . F-3(81) === F#3(87) === G#3(93)
+noise_inst = s0-2a03 noise (f3)
+noise = === . --- . A-#(48) . A-#(54) . 7-#(60) . --- . 7-#(72) . A-#(78) . A-#(84) . A-#(90)
+dpcm_inst = inst
+dpcm = C-1(48) . C-1(54) . C#1(60) . --- . D#1(72) . --- . D#1(84) . D#1(90)
+exp5_inst = 
+exp5 = === . F-3(72) === F#3(78) === G#3(84) === C-4(90) ===
+exp6_inst = 
+exp6 = C-3(24) === C#3(30) === D#3(36) === F#3(42) === G#3(48) === F#3(54) === C-3(60) === D#3(66) === C-3(72) === D#3(78) === F-3(84) === G#3(90) ===
+exp7_inst = 
+exp7 = A#1(72)
+
+[pattern King Of Blades - CV3:Pattern 03]
+sq1_inst = 
+sq1 = F-4(24) === D#4(30) === F-4(36) === G#4(42) === A#4(48) === A#4(54) === G#4(60) === G#4(66) === C#4(72) === C#4(78) === F-4(84) === F-4(90) ===
+sq2_inst = s1-2a03 ins 5 (r)
+sq2 = === C-4(3) === F-4(9) . === . D#4(45) === C#4(51) === C-4(57) . C#4(75) . === . A#3(93)
+noise_inst = s0-2a03 noise (f3)
+noise = 7-#(0) . === . A-#(48) . A-#(54) . A-#(60) . 7-#(66) . A-#(72) . --- . 7-#(84)
+dpcm_inst = inst
+dpcm = E-1(24) . --- . D#1(36) . --- . D#1(48) . --- . E-1(60) . --- . E-1(72) . --- . E-1(90)
+exp5_inst = 4
+exp5 = F-4(0) . === . D#4(36) === C#4(42) === C-4(48) . C#4(66) . === . A#3(84)
+exp6_inst = 
+exp6 = C#4(0) . === . A#3(36) === A-3(42) === G#3(48) . A-3(66) . === . F-3(84)
+exp7_inst = 
+exp7 = B-1(0) . B-0(48) . --- B-0(54) . --- . B-0(66) . --- B-0(72) . --- . C#1(84)
+
+[pattern King Of Blades - CV3:Pattern 04]
+sq1 = ---
+sq2_inst = s1-2a03 ins 5 (r)
+sq2 = === . C#4(57) . C-4(69) . G#3(81) . A#3(93)
+noise_inst = s0-2a03 noise 1
+noise = === . 7-#(24) . A-#(30) . 0-#(36) . A-#(42) . 0-#(48) . A-#(54) . 7-#(60) . A-#(66) . A-#(72)
+dpcm_inst = inst
+dpcm = D#1(0) . --- . E-1(24) . --- . D#1(36) . --- . D#1(60) . --- . E-1(72) . --- . D#1(84) . ---
+exp5_inst = 4
+exp5 = === . C#4(48) . C-4(60) . G#3(72) . A#3(84)
+exp6_inst = 
+exp6 = F-3(24) === D#3(30) === F-3(36) === G#3(42) === A#3(48) . G#3(60) . C#3(72) . F-3(84)
+exp7_inst = 
+exp7 = C#2(48) . C#1(72)
+
+[pattern King Of Blades - CV3:Pattern 05]
+sq1_inst = 
+sq1 = A#3(24) === G#3(30) === A#3(36) === C-4(42) === C#4(48) === C-4(54) === C#4(60) === D#4(66) === F-4(72) === D#4(78) === F-4(84) === F#4(90) ===
+sq2_inst = s1-2a03 ins 5 (r)
+sq2 = F-4(9) . === . D#4(45) === C#4(51) === C-4(57) . C#4(75) . === . F-3(93)
+noise_inst = s0-2a03 noise 1
+noise = 7-#(0) . === . 7-#(24) . A-#(30) . 0-#(36) . A-#(42) . A-#(48) . A-#(54) . 0-#(60) . A-#(66) . 7-#(72) . A-#(78) . 0-#(84) . A-#(90)
+dpcm_inst = inst
+dpcm = D#1(0) . --- . E-1(24) . --- . D#1(36) . --- . D#1(60) . --- . E-1(72) . --- . D#1(84) . E-1(90)
+exp5_inst = 4
+exp5 = F#3(24) . G#3(48) . C-4(72)
+exp6_inst = 
+exp6 = A#2(24) === G#2(30) === A#2(36) === C-3(42) === C#3(48) === C-3(54) === C#3(60) === D#3(66) === F-3(72) === D#3(78) === F-3(84) === F#3(90) ===
+exp7_inst = 
+exp7 = B-0(0) . === --- B-0(12) . === --- B-0(24) . === --- B-0(36) . === --- B-1(48) . === --- B-1(60) . === --- B-1(72) . === --- A#1(84)
+
+[pattern King Of Blades - CV3:Pattern 06]
+sq1_inst = 
+sq1 = G#4(0) . F#4(36) . E-4(42) . F#4(48) . E-4(78) === F#4(84) === G#4(90) ===
+sq2_inst = s1-2a03 ins 5 (r)
+sq2 = F#3(33) . G#3(57) . C-4(81)
+noise_inst = s0-2a03 noise 1
+noise = 0-#(0) . A-#(6) . A-#(12) . A-#(18) . 7-#(24) . A-#(30) . 0-#(36) . A-#(42) . A-#(48) . A-#(54) . 7-#(60) . A-#(66) . 7-#(72) . A-#(78) . 0-#(84) . 7-#(90)
+dpcm_inst = inst
+dpcm = D#1(0) . --- . E-1(24) . --- . D#1(36) . --- . D#1(60) . --- . C-1(72) . C-1(78) . C#1(84) . D-1(90)
+exp5_inst = 4
+exp5 = D#4(0) . === . C#4(36) === B-3(42) === A#3(48)
+exp6_inst = 
+exp6 = G#3(0) . === . F#3(36) === E-3(42) === F#3(48) . E-3(78) === F#3(84) === G#3(90) ===
+exp7_inst = 
+exp7 = === --- A#1(12) . === --- A#1(24) . === --- A#1(36) . === --- A#1(48) . === --- A#0(60) . === --- A#0(72) . === --- A#0(84) . === ---
+
+[pattern King Of Blades - CV3:Pattern 07]
+sq1_inst = 
+sq1 = A#4(0) === G#4(6) === A#4(12) === B-4(18) === C#5(24) === B-4(30) === C#5(36) === D#5(42) === E-5(48) === D#5(54) === E-5(60) === F#5(66) === G#5(72) === A#5(78) === B-5(84) === D#6(90) ===
+sq2_inst = s1-2a03 ins 5 (r)
+sq2 = D#4(9) . === . C#4(45) === B-3(51) === A#3(57)
+noise_inst = s0-2a03 noise (f3)
+noise = 0-#(0) . A-#(6) . A-#(12) . A-#(18) . 7-#(24) . A-#(30) . 0-#(36) . A-#(42) . A-#(48) . A-#(54) . 0-#(60) . A-#(66) . 7-#(72) . A-#(78) . 0-#(84) . A-#(90)
+dpcm_inst = inst
+dpcm = C-1(0) . --- . C-1(12) . --- . D#1(36) . D#1(42) . C-1(48) . --- . C-1(60) . --- . D#1(84) . D#1(90)
+exp5_inst = 
+exp5 = === . G#3(48) . ===
+exp6_inst = 
+exp6 = A#3(0) === G#3(6) === A#3(12) === B-3(18) === C#4(24) === B-3(30) === C#4(36) === D#4(42) === E-4(48) === D#4(54) === E-4(60) === F#4(66) === G#4(72) === A#4(78) === B-4(84) === D#5(90) ===
+exp7_inst = 
+exp7 = E-1(0) . === --- E-1(12) . === --- E-1(24) . === --- E-1(36) . === --- E-1(48) . === --- E-1(60) . === --- E-1(72) . === --- E-2(84)
+
+[pattern King Of Blades - CV3:Pattern 08]
+sq1 = ---
+sq2_inst = 
+sq2 = === . G#3(57) . ===
+noise_inst = s0-2a03 noise (f3)
+noise = 0-#(0) . A-#(6) . A-#(12) . A-#(18) . 7-#(24) . A-#(30) . 0-#(36) . A-#(42) . A-#(48) . A-#(54) . 0-#(60) . A-#(66) . A-#(72)
+dpcm_inst = inst
+dpcm = C-1(0) . --- . C-1(12) . --- . D#1(36) . D#1(42) . C-1(48) . --- . C-1(60) . --- . C-1(72) . C#1(80) . D-1(88)
+exp5_inst = 
+exp5 = C#3(0) . === . B-2(36) . ===
+exp6_inst = 
+exp6 = G#2(0,A) . === . F#2(36) . ===
+exp7_inst = 
+exp7 = === --- E-2(12) . === --- E-2(24) . === --- E-2(36) . === --- E-2(48) . === --- E-1(60) . === --- E-1(84) --- E-1(90) ---
+
+[pattern King Of Blades - CV3:Pattern 09]
+sq1_inst = 
+sq1 = D#3(48) . F-3(54) . F#3(60) . F-3(66) . D#3(72) . A#3(78) . G#3(84) . A#3(90)
+sq2_inst = s1-2a03 ins 5 (r)
+sq2 = C#3(9) . === . B-2(45) . ===
+noise_inst = s0-2a03 noise (f3)
+noise = D-#(0) . --- . 7-#(12) . --- . 7-#(24,5) 7-#(27) 7-#(30) 7-#(33) 7-#(36) 7-#(39) 7-#(42) 7-#(45) 7-#(48,F) . --- . 7-#(60) . --- . 1-#(72) . D-#(84) --- D-#(90) ---
+dpcm_inst = inst
+dpcm = C-1(0) . --- . C-1(12) . --- . D#1(36) . D#1(42) . C-1(48) . --- . C-1(60) . --- . E-1(72) . E-1(80) . D#1(88)
+exp5_inst = 
+exp5 = A#2(12) . === . B-2(48) . === . G#2(72) . ===
+exp6_inst = 
+exp6 = F-2(12) . === . F#2(48) . === . D#2(72) . ===
+exp7_inst = 
+exp7 = D#1(0) . === . D#1(36) . === . C#1(72) . D#1(78) . F#1(84) . G#1(90)
+
+[pattern King Of Blades - CV3:Pattern 0A]
+sq1_inst = 
+sq1 = F-3(0) . ---
+sq2_inst = s1-2a03 ins 5 (r)
+sq2 = A#2(21) . === . B-2(57) . === . G#2(81) . ===
+noise_inst = s0-2a03 noise (f3)
+noise = 7-#(0) . --- . 7-#(12) . --- . 7-#(24,5) 7-#(27) 7-#(30) 7-#(33) 7-#(36) 7-#(39) 7-#(42) 7-#(45) 7-#(48,F) . --- . 7-#(60) . --- . 3-#(72) . 2-#(80) . 1-#(88)
+dpcm_inst = inst
+dpcm = D#1(0) . --- . D#1(12) . --- . D#1(36) . D#1(42) . E-1(48) . --- . D#1(72) . --- . D#1(84) . ---
+exp5_inst = 
+exp5 = A#2(12) . === . B-2(48) . === . D-3(72) . ===
+exp6_inst = 
+exp6 = G#2(0) . === . F#2(36) . ===
+exp7_inst = 
+exp7 = D#1(0) . === . D#1(36) . === . B-1(72)
+
+[pattern King Of Blades - CV3:Pattern 0B]
+sq1_inst = 
+sq1 = D#2(48) . A#2(54) . F#3(60) . F-3(66) . D#3(72) . A#3(78) . C#4(84) . B-3(90)
+sq2_inst = s1-2a03 ins 5 (r)
+sq2 = A#2(21) . === . B-2(57) . === . D-3(81) . ===
+noise_inst = s0-2a03 noise (f3)
+noise = 7-#(0) . --- . 7-#(12) . --- . 7-#(24,5) 7-#(27) 7-#(30) 7-#(33) 7-#(36) 7-#(39) 7-#(42) 7-#(45) 7-#(48,F) . --- . 7-#(60) . --- . 6-#(72) . 5-#(80) . 4-#(88)
+dpcm_inst = inst
+dpcm = D#1(0) . --- . D#1(12) . --- . D#1(36) . D#1(42) . E-1(48) . --- . E-1(60) . --- . D#1(72) . --- . E-1(84) . E-1(90)
+exp5_inst = 
+exp5 = E-3(0) . === . D-3(36) . ===
+exp6_inst = 
+exp6 = F-2(12) . === . F#2(48) . === . A-2(72) . ===
+exp7_inst = 
+exp7 = F#1(0) . === . F#1(36) . === . E-1(72) . F#1(78) . A-1(84) . B-1(90)
+
+[pattern King Of Blades - CV3:Pattern 0C]
+sq1_inst = 
+sq1 = A#3(0) . ---
+sq2_inst = 
+sq2 = --- . D#2(48) . F-2(54) . F#2(60) . F-2(66) . D#2(72) . A#2(78) . G#2(84) . A#2(90)
+noise_inst = s0-2a03 noise (f3)
+noise = D-#(0) . --- . 7-#(12) . --- . 7-#(24,5) 7-#(27) 7-#(30) 7-#(33) 7-#(36) 7-#(39) 7-#(42) 7-#(45) 7-#(48,F) . A-#(54) . C-#(60) . A-#(66) . 1-#(72) . A-#(78) . 1-#(84) . A-#(90)
+dpcm_inst = inst
+dpcm = D#1(0) . --- . E-1(24) . --- . D#1(42) . D#1(48) . --- . D#1(60) . E-1(66) . --- . D#1(84) . E-1(90)
+exp5_inst = 
+exp5 = C#3(12) . === . D-3(48) . === . B-2(72) . ===
+exp6_inst = 
+exp6 = B-2(0,A) . === . A-2(36) . ===
+exp7_inst = 
+exp7 = F#1(0) . === . F#1(36) . === . D-2(72)
+
+[pattern King Of Blades - CV3:Pattern 0D]
+sq1_inst = s1-2a03 ins 6
+sq1 = F-5(48) F#5(52) . === . E-5(66) . === . D-5(84)
+sq2_inst = 
+sq2 = F-2(0) . ---
+noise_inst = s0-2a03 noise (f3)
+noise = D-#(0) . --- . 7-#(12) . --- . 7-#(24,5) 7-#(27) 7-#(30) 7-#(33) 7-#(36) 7-#(39) 7-#(42) 7-#(45) 7-#(48,F) . A-#(54) . 7-#(60) . A-#(66) . 1-#(72) . A-#(78) . 7-#(84) . 7-#(90)
+dpcm_inst = inst
+dpcm = E-1(0) . --- . D#1(24) . D#1(30) . E-1(36) . --- . C-1(60) . C-1(66) . C#1(72) . C#1(78) . D-1(84) . D-1(90)
+exp5_inst = 
+exp5 = C#3(12) . === . D-3(48) . === . F-3(72) . ===
+exp6_inst = 
+exp6 = G#2(12) . === . A-2(48) . === . F#2(72) . ===
+exp7_inst = 
+exp7 = G-1(0) . === . G-1(36) . === . G#1(72) . A-1(84)
+
+[pattern King Of Blades - CV3:Pattern 0E]
+sq1_inst = s1-2a03 ins 6
+sq1 = C#5(0) . D-5(8) C#5(12) D-5(16) C#5(20) D-5(24) === C#5(28) D-5(32) C#5(36) D-5(40) C#5(44) D-5(48) C#5(52) ---
+sq2_inst = 
+sq2 = D#1(48) . A#1(54) . F#2(60) . F-2(66) . D#2(72) . A#2(78) . C#3(84) . B-2(90)
+noise_inst = s0-2a03 noise 1
+noise = 1-#(0) . A-#(6) . A-#(12) . C-#(18) . 7-#(24) . --- . A-#(36) . 1-#(42) . C-#(48) . A-#(54) . C-#(60) . 7-#(66) . A-#(72) . A-#(78) . A-#(84) . 7-#(90)
+dpcm_inst = inst
+dpcm = D#1(0) . --- . E-1(24) . --- . D#1(36) . --- . E-1(60) . --- . E-1(72) . --- . D#1(84) . ---
+exp5_inst = 
+exp5 = F#3(0) . === . E-3(36) . ===
+exp6_inst = 
+exp6 = B-2(0) . === . A-2(36) . ===
+exp7_inst = 
+exp7 = A#1(0) . === . A#1(36) . === . A#2(72) . G-2(78) . F-2(84) . C#2(90)
+
+[pattern King Of Blades - CV3:Pattern 0F]
+sq1_inst = s1-2a03 ins 6
+sq1 = G-4(48) G#4(52) . === . A-4(66) . === . B-4(84)
+sq2_inst = 
+sq2 = A#2(0) . ---
+noise_inst = ewew
+noise = A-#(0) . === . 4-#(24) --- 4-#(30) --- A-#(36) . === . A-#(60)
+dpcm_inst = inst
+dpcm = D#1(0) . --- . E-1(24) . --- . D#1(36) . --- . E-1(60) . --- . E-1(72) . --- . E-1(84) . E-1(90)
+exp5_inst = 
+exp5 = A-3(0) . === . G-3(36) . ===
+exp6_inst = 
+exp6 = G#2(12) . === . A-2(48) . === . C-3(72) . ===
+exp7_inst = 
+exp7 = G#1(0) . === . G#1(36) . === . F#1(72) . G#1(78) . B-0(84) . C#1(90)
+
+[pattern King Of Blades - CV3:Pattern 10]
+sq1_inst = s1-2a03 ins 6
+sq1 = F#4(0) . G-4(8) F#4(12) G-4(16) F#4(20) G-4(24) === F#4(28) G-4(32) F#4(36) G-4(40) F#4(44) G-4(48) F#4(52) ---
+sq2_inst = s1-2a03 ins 6
+sq2 = F-5(54) F#5(58) . === . E-5(72) . === . D-5(90)
+noise_inst = s0-2a03 noise 1
+noise = 7-#(0) . === . 7-#(24) . B-#(30) . 1-#(36) . C-#(42) . B-#(48) . B-#(54) . 7-#(60) . B-#(66) . 7-#(72) . B-#(78) . 1-#(84) . B-#(90)
+dpcm_inst = inst
+dpcm = D#1(0) . --- . E-1(24) . --- . D#1(36) . --- . E-1(60) . --- . E-1(72) . E-1(78) E-1(81) D#1(84) D#1(87) D#1(90) D#1(93)
+exp5_inst = 1
+exp5 = A-3(0) . G#3(18) . C-4(36) . E-4(48) . D#4(66) . C#5(84)
+exp6_inst = 
+exp6 = C-3(0) . === . A#2(36) . ===
+exp7_inst = 
+exp7 = G#0(0) . === . G#1(18) . === . G#0(36) . --- . G#0(48) . G#0(54) . --- . G#0(72) . ===
+
+[pattern King Of Blades - CV3:Pattern 11]
+sq1_inst = s1-2a03 ins 5 (r)
+sq1 = C-4(48) . === . G#3(60) . === . A#3(72) . === . D-4(84) . ===
+sq2_inst = s1-2a03 ins 6
+sq2 = C#5(6) . D-5(14) C#5(18) D-5(22) C#5(26) D-5(30) === C#5(34) D-5(38) C#5(42) D-5(46) C#5(50) D-5(54) C#5(58) ---
+noise_inst = s0-2a03 noise 1
+noise = 1-#(0) . B-#(6) . B-#(12) . B-#(18) . 7-#(24) . B-#(30) . 1-#(36) . C-#(42) . B-#(48) . B-#(54) . 7-#(60) . B-#(66) . 7-#(72) . B-#(78) . 7-#(84) . 7-#(90)
+dpcm_inst = inst
+dpcm = D#1(0) . --- . E-1(24) . --- . D#1(36) . --- . C-1(48) . C#1(54) . E-1(60) . C-1(66) C-1(69) C-1(72) . C-1(78) . C#1(84) . D-1(90)
+exp5_inst = 
+exp5 = C-5(0) . === . --- . G#3(48,E) . === . D#4(66) . === . F#4(84)
+exp6_inst = 
+exp6 = A#2(0) . === . C#3(36) . ===
+exp7_inst = 
+exp7 = C#1(0) . === . --- . C-1(36) . C#1(48) . === . G#1(66) . === . C#1(84)
+
+[pattern King Of Blades - CV3:Pattern 12]
+sq1_inst = s1-2a03 ins 5 (r)
+sq1 = D#4(0) . === . B-3(12) . === . C#4(24) . === . C#3(36) . === . ---
+sq2_inst = s1-2a03 ins 6
+sq2 = G-4(54) G#4(58) . === . A-4(72) . === . B-4(90)
+noise_inst = s0-2a03 noise (f3)
+noise = 1-#(0) . B-#(6) . B-#(12) . B-#(18) . 7-#(24) . B-#(30) . 1-#(36) . C-#(42) . B-#(48) . B-#(54) . 7-#(60) . B-#(66) . 7-#(72) . B-#(78) . 1-#(84) . B-#(90)
+dpcm_inst = inst
+dpcm = D#1(0) . --- . E-1(24) . --- . D#1(36) . --- . D#1(60) . --- . C-1(72) . C-1(78) . C#1(84) . D-1(90)
+exp5_inst = 5
+exp5 = G#4(0) . === . D#4(18) . === . F#4(36) . === . E-4(60) . D#4(72) . E-4(84)
+exp6_inst = 1
+exp6 = C-3(0) . C-3(18) . D#3(36) . D#3(48) . C-3(66) . D#3(84)
+exp7_inst = 
+exp7 = B-0(0) === B-0(6) . --- . B-0(18) . --- . E-1(36) . F#1(42) . A#0(48) . B-0(54) . --- . B-1(66) . --- . B-0(84)
+
+[pattern King Of Blades - CV3:Pattern 13]
+sq1_inst = s1-2a03 ins 5 (r)
+sq1 = D#3(24) . D-3(30) . D#3(36) . F#3(42) . G#3(48) . G-3(54) . C-4(60) . B-3(66) . E-4(72) . D#4(78) . G#4(84) . B-4(90)
+sq2_inst = s1-2a03 ins 6
+sq2 = F#4(6) . G-4(14) F#4(18) G-4(22) F#4(26) G-4(30) === F#4(34) G-4(38) F#4(42) G-4(46) F#4(50) G-4(54) F#4(58) ---
+noise_inst = s0-2a03 noise (f3)
+noise = 1-#(0) . B-#(6) . B-#(12) . B-#(18) . 7-#(24) . B-#(30) . 1-#(36) . C-#(42) . 7-#(48) . B-#(54) . 7-#(60) . B-#(66) . 7-#(72) . 7-#(78) 7-#(81) 7-#(84) 7-#(87) 7-#(90) 7-#(93)
+exp5_inst = 5
+exp5 = D#4(0) . === . E-4(18) . === . B-4(36) . === . B-4(84)
+exp6_inst = 
+exp6 = G#3(0) . === . --- . D#3(48) . === . G#3(66) . === . C-4(84)
+exp7_inst = 
+exp7 = A-0(0) . --- . A-0(18) . --- . A-1(36) . G#0(48) . A-0(54) . --- . A-1(66) . --- . A-0(84)
+
+[pattern King Of Blades - CV3:Pattern 14]
+sq1_inst = s1-2a03 ins 5 (r)
+sq1 = D#5(0) . F#5(6) . D#5(12) . C#5(18) . C-5(24) . D#5(30) . C-5(36) . A-4(42) . G#4(48) . G#4(66) . D#4(84)
+sq2_inst = s1-2a03 ins 5 (r)
+sq2 = C-4(54) . --- . G#3(66) . --- . A#3(78) . --- . D-4(90)
+noise_inst = s0-2a03 noise 1
+noise = 8-#(0) . === . 7-#(24) . B-#(30) . 1-#(36) . C-#(42) . B-#(48) . B-#(54) . 7-#(60) . B-#(66) . 7-#(72) . B-#(78) . 1-#(84) . B-#(90)
+exp5_inst = 5
+exp5 = C#5(0) . === . B-4(36) . === . A-4(48) . === . G#4(66) . === . F#4(84) . ===
+exp6_inst = 3
+exp6 = C#4(0) . === . G#3(36) . G#3(66) . A-3(72) . G#3(78) . C#4(84) . D#4(90)
+exp7_inst = 
+exp7 = C#1(0) . --- . C#1(18) . --- . C#1(30) . G-0(36) . G#0(42) . C-1(48) . C#1(54) . --- . C#1(66) . --- . C#0(84)
+
+[pattern King Of Blades - CV3:Pattern 15]
+sq1 = ---
+sq2_inst = s1-2a03 ins 5 (r)
+sq2 = --- . D#4(6) . --- . B-3(18) . --- . C#4(30) . --- . C#3(42) . ---
+noise_inst = s0-2a03 noise (f3)
+noise = D-#(0) . --- . 7-#(12) . --- . 7-#(24,5) 7-#(27) 7-#(30) 7-#(33) 7-#(36) 7-#(39) 7-#(42) 7-#(45) 7-#(48,F) . --- . 7-#(60) . --- . 1-#(72) . D-#(84) --- D-#(90) ---
+exp5_inst = 5
+exp5 = F#4(0) . === . E-4(36) . D#4(42) . E-4(48) . === . G#4(72) . ===
+exp6_inst = 3
+exp6 = B-3(0) . === . D#4(36) . === . D#4(84)
+exp7_inst = 
+exp7 = C#0(0) . --- . C#0(18) . --- . C#0(30) . C#1(36) . G#0(42) . C-0(48) . C#0(54) . --- . C#1(66) . --- . G#0(84)
+
+[pattern King Of Blades - CV3:Pattern 16]
+sq1_inst = s1-2a03 ins 5 (r) 1
+sq1 = C#4(9) . === . C#4(57) . === . E-4(75) . === . G#4(93)
+sq2_inst = s1-2a03 ins 5 (r)
+sq2 = D#3(27) --- D-3(33) --- D#3(39) --- F#3(45) --- G#3(51) --- G-3(57) --- C-4(63) --- B-3(69) --- E-4(75) --- D#4(81) --- G#4(87) --- B-4(93)
+noise_inst = s0-2a03 noise (f3)
+noise = D-#(0) . --- . 7-#(12) . --- . 7-#(24,5) 7-#(27) 7-#(30) 7-#(33) 7-#(36) 7-#(39) 7-#(42) 7-#(45) 7-#(48,F) . --- . 7-#(60) . --- . 1-#(72) . D-#(84) --- D-#(90) ---
+exp5_inst = 5
+exp5 = C#4(0) . === . C#4(48) . === . E-4(66) . === . G#4(84)
+exp6_inst = 3
+exp6 = A-4(0) . === . G#4(36) . === . F#4(48) . === . E-4(66) . === . D#4(84) . ===
+exp7_inst = 
+exp7 = A#0(0) . --- . A#0(18) . --- . A#0(30) . A#1(36) . E-1(42) . A-0(48) . A#0(54) . --- . A#1(66) . --- . F-1(84)
+
+[pattern King Of Blades - CV3:Pattern 17]
+sq1_inst = s1-2a03 ins 5 (r) 1
+sq1 = F#4(9) . E-4(33) . D#4(57) . B-3(81)
+sq2_inst = s1-2a03 ins 5 (r)
+sq2 = --- D#5(3) --- F#5(9) --- D#5(15) --- C#5(21) --- C-5(27) --- D#5(33) --- C-5(39) --- A-4(45) --- G#4(51) . --- G#4(69) . --- D#4(87)
+noise_inst = s0-2a03 noise (f3)
+noise = D-#(0) . --- . 7-#(12) . --- . 7-#(24,5) 7-#(27) 7-#(30) 7-#(33) 7-#(36) 7-#(39) 7-#(42) 7-#(45) 7-#(48,F) . --- . 7-#(60) . --- . 1-#(72) . D-#(84) --- D-#(90) ---
+exp5_inst = 5
+exp5 = F#4(0) . E-4(24) . D#4(48) . B-3(72)
+exp6_inst = 3
+exp6 = C#4(0) . === . G#3(36) . === . B-3(48) . === . E-4(72) . ===
+exp7_inst = 
+exp7 = A-0(0) . --- . A-0(18) . --- . A-0(30) . A-1(36) . D-1(42) . B-0(48) . C-1(54) . --- . C-2(66) . --- . G-1(84)
+
+[pattern King Of Blades - CV3:Pattern 18]
+sq1_inst = s1-2a03 ins 5 (r) 1
+sq1 = C#4(9) . === . G#4(81)
+sq2_inst = s1-2a03 ins 5 (r) 1
+sq2 = --- . G#4(9) . === . D#4(27) . === . F#4(45) . === . E-4(69) . D#4(81) . E-4(93)
+noise_inst = s0-2a03 noise (f3)
+noise = D-#(0) . --- . 7-#(12) . --- . 7-#(24,5) 7-#(27) 7-#(30) 7-#(33) 7-#(36) 7-#(39) 7-#(42) 7-#(45) 7-#(48,F) . --- . 7-#(60) . --- . 1-#(72) . D-#(84) --- D-#(90) ---
+exp5_inst = 5
+exp5 = C#4(0) . === . G#4(72)
+exp6_inst = 3
+exp6 = A-3(0) . === . A-3(48) . === . C#4(66) . === . E-4(84)
+exp7_inst = 
+exp7 = A-0(0) . --- . A-0(18) . --- . A-1(36) . C#0(48) . D#0(54) . --- . E-1(66) . --- . E-1(84)
+
+[pattern King Of Blades - CV3:Pattern 19]
+sq1 = ---
+sq2_inst = s1-2a03 ins 5 (r) 1
+sq2 = D#4(9) . === . E-4(27) . === . B-4(45) . === . B-4(93)
+noise_inst = s0-2a03 noise (f3)
+noise = D-#(0) . --- . 7-#(12) . --- . 7-#(24,5) 7-#(27) 7-#(30) 7-#(33) 7-#(36) 7-#(39) 7-#(42) 7-#(45) 7-#(48,F) . --- . 7-#(60) . --- . 1-#(72) . D-#(84) --- D-#(90) ---
+exp5_inst = 2
+exp5 = F#4(0) . B-4(36) . A-4(42) . G#4(48) . D#4(66) . F#4(84)
+exp6_inst = 3
+exp6 = C#4(0) . G#3(24) . G#3(48) . E-3(72)
+exp7_inst = 
+exp7 = C#1(0) . --- . C#1(18) . --- . C#1(30) . G-0(36) . G#0(42) . C-1(48) . C#1(54) . --- . C#1(66) . --- . G#0(84)
+
+[pattern King Of Blades - CV3:Pattern 1A]
+sq1_inst = s1-2a03 ins 5 (r)
+sq1 = A-2(24) . E-2(30) . A-2(36) . B-2(42) . C#3(48) . A-2(54) . C#3(60) . E-3(66) . A-3(72) . C#4(78) . E-4(84) . A-4(90)
+sq2_inst = s1-2a03 ins 5 (r) 1
+sq2 = C#5(9) . === . B-4(45) . === . A-4(57) . === . G#4(75) . === . F#4(93)
+noise_inst = s0-2a03 noise 1
+noise = 7-#(0) . === . 7-#(24) . B-#(30) . 1-#(36) . C-#(42) . B-#(48) . B-#(54) . 7-#(60) . B-#(66) . 7-#(72) . B-#(78) . 1-#(84) . B-#(90)
+exp5_inst = 2
+exp5 = G#4(0) . === . D#4(18) . === . F#4(36) . === . E-4(60) . D#4(72) . E-4(84)
+exp6_inst = 3
+exp6 = G#3(0) . === . C#4(72)
+exp7_inst = 
+exp7 = A-0(0) === A-0(6) . --- . A-0(18) . --- . E-1(30) . A-1(36) . G#0(48) . A-0(54) . --- . A-1(66) . --- . A-0(84)
+
+[pattern King Of Blades - CV3:Pattern 1B]
+sq1 = ---
+sq2_inst = s1-2a03 ins 5 (r) 1
+sq2 = === . F#4(9) . === . E-4(45) . D#4(51) . E-4(57) . === . G#4(81)
+noise_inst = s0-2a03 noise 1
+noise = 7-#(0) . === . 7-#(24) . B-#(30) . 1-#(36) . C-#(42) . B-#(48) . B-#(54) . 7-#(60) . B-#(66) . 7-#(72) . B-#(78) . 1-#(84) . B-#(90)
+exp5_inst = 2
+exp5 = D#4(0) . === . E-4(18) . === . B-4(36) . === . B-4(84)
+exp6_inst = 3
+exp6 = A-4(0) . === . G#3(48) . === . G#3(66) . A-3(72) . G#3(78) . C-4(84) . D#4(90)
+exp7_inst = 
+exp7 = F#0(0) . --- . F#0(18) . --- . F#0(30) . F#1(36) . B-0(42) . G-0(48) . G#0(54) . --- . G#1(66) . --- . D#1(84)
+
+[pattern King Of Blades - CV3:Pattern 1C]
+sq1_inst = s1-2a03 ins 5 (r)
+sq1 = E-2(54) . A-2(60) . C#3(66) . E-3(72) . A-3(78) . C#4(84) . E-4(90)
+sq2_inst = s1-2a03 ins 5 (r)
+sq2 = === . --- . A-2(24) . E-2(30) . A-2(36) . B-2(42) . C#3(48) . A-2(54) . C#3(60) . E-3(66) . A-3(72) . C#4(78) . E-4(84) . G#4(90)
+noise_inst = s0-2a03 noise 1
+noise = 7-#(0) . === . 7-#(24) . A-#(30) . 0-#(36) . A-#(42) . A-#(48) . A-#(54) . 0-#(60) . A-#(66) . 7-#(72) . A-#(78) . 0-#(84) . A-#(90)
+exp5_inst = 2
+exp5 = C#5(0) . === . B-4(36) . === . A-4(48) . === . G#4(66) . === . F#4(84) . ===
+exp6_inst = 3
+exp6 = F#4(0) . === . F#4(84) . A-4(90)
+exp7_inst = 
+exp7 = A-0(0) . --- . A-0(18) . --- . A-0(30) . A-1(36) . A-0(42) . G#0(48) . A-0(54) . --- . A-1(66) . --- . E-1(84)
+
+[pattern King Of Blades - CV3:Pattern 1D]
+sq1_inst = s1-2a03 ins 5 (r)
+sq1 = B-3(0) . F#3(6) . B-3(12) . D#4(18) . F#4(24) . B-4(30) . D#5(36) . E-5(42) . F#5(48) . === F#5(54,E) . === . F#5(66) . ===
+sq2_inst = s1-2a03 ins 5 (r)
+sq2 = --- . C#3(24) . G#2(30) . C#3(36) . E-3(42) . G#3(48) . C#3(54) . E-3(60) . G#3(66) . C#4(72) . E-4(78) . G#4(84) . C#5(90)
+noise_inst = s0-2a03 noise (f3)
+noise = 0-#(0) . A-#(6) . A-#(12) . A-#(18) . 7-#(24) . A-#(30) . 0-#(36) . A-#(42) . A-#(48) . A-#(54) . 0-#(60) . A-#(66) . A-#(72)
+exp5_inst = 2
+exp5 = F#4(0) . === . E-4(36) . D#4(42) . E-4(48) . === . G#4(72) . ===
+exp6_inst = 3
+exp6 = A-3(0) . A-3(24) . C#4(30) . E-4(36) . A-4(42) . C#5(48) . B-4(66) . G#4(84)
+exp7_inst = 
+exp7 = B-0(0) . --- . B-0(18) . --- . B-0(36) . ---
+
+[pattern King Of Blades - CV3:Pattern 1E]
+sq1 = ---
+sq2_inst = s1-2a03 ins 5 (r)
+sq2 = --- . G#3(30) . A-3(36) . G#3(42) . E-3(48) . C#3(54) . E-3(60) . G#3(66) . C#4(72) . E-4(78) . C#4(84) . C#5(90)
+exp5_inst = 2
+exp5 = A-4(0) . === . A-4(84) . B-4(90)
+exp6_inst = 3
+exp6 = A-4(0) . ===
+exp7_inst = 
+exp7 = B-1(0) . === --- B-1(12) . === --- B-1(24) . === --- B-1(36) . === --- B-0(48) . === --- B-0(60) . === --- B-0(72) . === --- A#0(84)
+
+[pattern King Of Blades - CV3:Pattern 1F]
+sq1 = ---
+sq2_inst = s1-2a03 ins 5 (r) 1
+sq2 = --- . F#4(9) . B-4(45) . A-4(51) . G#4(57) . D#4(75) . F#4(93)
+exp5_inst = 2
+exp5 = C#5(0) . B-4(36) . C#5(42) . E-5(48) . D#5(66) . B-4(84)
+exp6 = ---
+exp7_inst = 
+exp7 = === --- A#0(12) . === --- A#0(24) . === --- A#0(36) . === --- A#0(48) . === --- A#0(60) . === --- A#1(72) . === --- A#1(84) . === ---
+
+[pattern King Of Blades - CV3:Pattern 20]
+sq2_inst = s1-2a03 ins 5 (r) 1
+sq2 = G#4(9) . === . D#4(27) . === . F#4(45) . === . E-4(69) . D#4(81) . E-4(93)
+exp5_inst = 2
+exp5 = C#5(0) . ===
+exp6_inst = 
+exp6 = F-3(24) === D#3(30) === F-3(36) === G#3(42) === A#3(48) . G#3(60) . C#3(72) . F-3(84)
+exp7_inst = 
+exp7 = B-1(0) . === --- B-1(12) . === --- B-1(24) . === --- B-1(36) . === --- B-0(48) . === --- B-0(60) . === --- B-0(72) . === --- C#1(84)
+
+[pattern King Of Blades - CV3:Pattern 21]
+sq2_inst = 
+sq2 = === . A-4(9) . === . A-4(93)
+exp5 = ---
+exp7_inst = 
+exp7 = === --- C#1(12) . === --- C#1(24) . === --- C#1(36) . === --- C#2(48) . === --- C#2(60) . === --- C#1(72) . === --- C#1(84) . === ---
+
+[pattern King Of Blades - CV3:Pattern 22]
+sq2_inst = s1-2a03 ins 5 (r) 1
+sq2 = B-4(3) . C#5(9) . B-4(45) . C#5(51) . E-5(57) . D#5(75) . B-4(93)
+exp5_inst = 4
+exp5 = === . C#4(48) . C-4(60) . G#3(72) . A#3(84)
+
+[pattern King Of Blades - CV3:Pattern 23]
+sq2_inst = s1-2a03 ins 5 (r) 1
+sq2 = C#5(9) . ===
+
+[pattern King Of Blades - CV3:Pattern 24]
+sq2 = ---
+
+[pattern King Of Blades - CV3:Pattern 25]
+sq2_inst = s1-2a03 ins 5 (r)
+sq2 = F-4(9) . === . D#4(45) === C#4(51) === C-4(57) . C#4(75) . === . F-3(93)
+
+[pattern King Of Blades - CV3:Pattern 26]
+sq2_inst = s1-2a03 ins 5 (r)
+sq2 = === . C#4(57) . C-4(69) . G#3(81) . A#3(93)
+
+[pattern King Of Blades - CV3:Pattern 27]
+
+[pattern King Of Blades - CV3:Pattern 28]
+
+[pattern King Of Blades - CV3:Pattern 29]
+
+[pattern King Of Blades - CV3:Pattern 2A]
+
+[pattern King Of Blades - CV3:Pattern 2B]
+sq1_inst = 
+sq1 = F-4(24) === D#4(30) === F-4(36) === G#4(42) === A#4(48) === A#4(54) === G#4(60) === G#4(66) === C#4(72) === C#4(78) === F-4(84) === F-4(90) ===
+
+[pattern King Of Blades - CV3:Pattern 2C]
+
+[order King Of Blades - CV3]
+King Of Blades - CV3:Pattern 00:King Of Blades - CV3:Pattern 00:King Of Blades - CV3:Pattern 00:King Of Blades - CV3:Pattern 00:King Of Blades - CV3:Pattern 00:King Of Blades - CV3:Pattern 00:King Of Blades - CV3:Pattern 00:King Of Blades - CV3:Pattern 00 * 1
+King Of Blades - CV3:Pattern 20:King Of Blades - CV3:Pattern 01:King Of Blades - CV3:Pattern 01:King Of Blades - CV3:Pattern 01:King Of Blades - CV3:Pattern 01:King Of Blades - CV3:Pattern 01:King Of Blades - CV3:Pattern 01:King Of Blades - CV3:Pattern 01 * 1
+King Of Blades - CV3:Pattern 01:King Of Blades - CV3:Pattern 02:King Of Blades - CV3:Pattern 02:King Of Blades - CV3:Pattern 02:King Of Blades - CV3:Pattern 02:King Of Blades - CV3:Pattern 02:King Of Blades - CV3:Pattern 02:King Of Blades - CV3:Pattern 02 * 1
+King Of Blades - CV3:Pattern 02:King Of Blades - CV3:Pattern 03:King Of Blades - CV3:Pattern 03:King Of Blades - CV3:Pattern 03:King Of Blades - CV3:Pattern 01:King Of Blades - CV3:Pattern 03:King Of Blades - CV3:Pattern 03:King Of Blades - CV3:Pattern 03 * 1
+King Of Blades - CV3:Pattern 03:King Of Blades - CV3:Pattern 04:King Of Blades - CV3:Pattern 04:King Of Blades - CV3:Pattern 04:King Of Blades - CV3:Pattern 03:King Of Blades - CV3:Pattern 04:King Of Blades - CV3:Pattern 04:King Of Blades - CV3:Pattern 04 * 1
+King Of Blades - CV3:Pattern 04:King Of Blades - CV3:Pattern 05:King Of Blades - CV3:Pattern 05:King Of Blades - CV3:Pattern 05:King Of Blades - CV3:Pattern 04:King Of Blades - CV3:Pattern 01:King Of Blades - CV3:Pattern 01:King Of Blades - CV3:Pattern 05 * 1
+King Of Blades - CV3:Pattern 05:King Of Blades - CV3:Pattern 06:King Of Blades - CV3:Pattern 06:King Of Blades - CV3:Pattern 06:King Of Blades - CV3:Pattern 05:King Of Blades - CV3:Pattern 05:King Of Blades - CV3:Pattern 05:King Of Blades - CV3:Pattern 06 * 1
+King Of Blades - CV3:Pattern 06:King Of Blades - CV3:Pattern 07:King Of Blades - CV3:Pattern 07:King Of Blades - CV3:Pattern 07:King Of Blades - CV3:Pattern 04:King Of Blades - CV3:Pattern 06:King Of Blades - CV3:Pattern 06:King Of Blades - CV3:Pattern 07 * 1
+King Of Blades - CV3:Pattern 07:King Of Blades - CV3:Pattern 08:King Of Blades - CV3:Pattern 08:King Of Blades - CV3:Pattern 08:King Of Blades - CV3:Pattern 06:King Of Blades - CV3:Pattern 07:King Of Blades - CV3:Pattern 07:King Of Blades - CV3:Pattern 08 * 1
+King Of Blades - CV3:Pattern 08:King Of Blades - CV3:Pattern 09:King Of Blades - CV3:Pattern 09:King Of Blades - CV3:Pattern 09:King Of Blades - CV3:Pattern 07:King Of Blades - CV3:Pattern 08:King Of Blades - CV3:Pattern 08:King Of Blades - CV3:Pattern 09 * 1
+King Of Blades - CV3:Pattern 21:King Of Blades - CV3:Pattern 0A:King Of Blades - CV3:Pattern 0A:King Of Blades - CV3:Pattern 0A:King Of Blades - CV3:Pattern 08:King Of Blades - CV3:Pattern 09:King Of Blades - CV3:Pattern 09:King Of Blades - CV3:Pattern 0A * 1
+King Of Blades - CV3:Pattern 22:King Of Blades - CV3:Pattern 09:King Of Blades - CV3:Pattern 0B:King Of Blades - CV3:Pattern 15:King Of Blades - CV3:Pattern 07:King Of Blades - CV3:Pattern 08:King Of Blades - CV3:Pattern 0A:King Of Blades - CV3:Pattern 09 * 1
+King Of Blades - CV3:Pattern 23:King Of Blades - CV3:Pattern 0B:King Of Blades - CV3:Pattern 0C:King Of Blades - CV3:Pattern 0B:King Of Blades - CV3:Pattern 09:King Of Blades - CV3:Pattern 0A:King Of Blades - CV3:Pattern 0B:King Of Blades - CV3:Pattern 0A * 1
+King Of Blades - CV3:Pattern 09:King Of Blades - CV3:Pattern 0C:King Of Blades - CV3:Pattern 0D:King Of Blades - CV3:Pattern 16:King Of Blades - CV3:Pattern 07:King Of Blades - CV3:Pattern 08:King Of Blades - CV3:Pattern 08:King Of Blades - CV3:Pattern 09 * 1
+King Of Blades - CV3:Pattern 0A:King Of Blades - CV3:Pattern 0D:King Of Blades - CV3:Pattern 0E:King Of Blades - CV3:Pattern 0A:King Of Blades - CV3:Pattern 08:King Of Blades - CV3:Pattern 09:King Of Blades - CV3:Pattern 09:King Of Blades - CV3:Pattern 0A * 1
+King Of Blades - CV3:Pattern 0B:King Of Blades - CV3:Pattern 0E:King Of Blades - CV3:Pattern 0F:King Of Blades - CV3:Pattern 17:King Of Blades - CV3:Pattern 07:King Of Blades - CV3:Pattern 08:King Of Blades - CV3:Pattern 0A:King Of Blades - CV3:Pattern 09 * 1
+King Of Blades - CV3:Pattern 0C:King Of Blades - CV3:Pattern 0F:King Of Blades - CV3:Pattern 10:King Of Blades - CV3:Pattern 0B:King Of Blades - CV3:Pattern 09:King Of Blades - CV3:Pattern 0A:King Of Blades - CV3:Pattern 0B:King Of Blades - CV3:Pattern 0A * 1
+King Of Blades - CV3:Pattern 0D:King Of Blades - CV3:Pattern 10:King Of Blades - CV3:Pattern 11:King Of Blades - CV3:Pattern 18:King Of Blades - CV3:Pattern 07:King Of Blades - CV3:Pattern 0B:King Of Blades - CV3:Pattern 0C:King Of Blades - CV3:Pattern 0B * 1
+King Of Blades - CV3:Pattern 0E:King Of Blades - CV3:Pattern 11:King Of Blades - CV3:Pattern 12:King Of Blades - CV3:Pattern 0A:King Of Blades - CV3:Pattern 08:King Of Blades - CV3:Pattern 0C:King Of Blades - CV3:Pattern 0D:King Of Blades - CV3:Pattern 0C * 1
+King Of Blades - CV3:Pattern 0F:King Of Blades - CV3:Pattern 12:King Of Blades - CV3:Pattern 13:King Of Blades - CV3:Pattern 19:King Of Blades - CV3:Pattern 07:King Of Blades - CV3:Pattern 0B:King Of Blades - CV3:Pattern 0E:King Of Blades - CV3:Pattern 0B * 1
+King Of Blades - CV3:Pattern 10:King Of Blades - CV3:Pattern 13:King Of Blades - CV3:Pattern 14:King Of Blades - CV3:Pattern 0B:King Of Blades - CV3:Pattern 09:King Of Blades - CV3:Pattern 0D:King Of Blades - CV3:Pattern 0F:King Of Blades - CV3:Pattern 0C * 1
+King Of Blades - CV3:Pattern 11:King Of Blades - CV3:Pattern 14:King Of Blades - CV3:Pattern 15:King Of Blades - CV3:Pattern 0C:King Of Blades - CV3:Pattern 0A:King Of Blades - CV3:Pattern 0E:King Of Blades - CV3:Pattern 10:King Of Blades - CV3:Pattern 0D * 1
+King Of Blades - CV3:Pattern 12:King Of Blades - CV3:Pattern 15:King Of Blades - CV3:Pattern 16:King Of Blades - CV3:Pattern 0D:King Of Blades - CV3:Pattern 0B:King Of Blades - CV3:Pattern 0F:King Of Blades - CV3:Pattern 11:King Of Blades - CV3:Pattern 0E * 1
+King Of Blades - CV3:Pattern 13:King Of Blades - CV3:Pattern 16:King Of Blades - CV3:Pattern 17:King Of Blades - CV3:Pattern 0E:King Of Blades - CV3:Pattern 0C:King Of Blades - CV3:Pattern 10:King Of Blades - CV3:Pattern 12:King Of Blades - CV3:Pattern 0F * 1
+King Of Blades - CV3:Pattern 14:King Of Blades - CV3:Pattern 17:King Of Blades - CV3:Pattern 18:King Of Blades - CV3:Pattern 0F:King Of Blades - CV3:Pattern 0D:King Of Blades - CV3:Pattern 11:King Of Blades - CV3:Pattern 13:King Of Blades - CV3:Pattern 10 * 1
+King Of Blades - CV3:Pattern 15:King Of Blades - CV3:Pattern 18:King Of Blades - CV3:Pattern 19:King Of Blades - CV3:Pattern 10:King Of Blades - CV3:Pattern 0E:King Of Blades - CV3:Pattern 12:King Of Blades - CV3:Pattern 14:King Of Blades - CV3:Pattern 11 * 1
+King Of Blades - CV3:Pattern 24:King Of Blades - CV3:Pattern 19:King Of Blades - CV3:Pattern 1A:King Of Blades - CV3:Pattern 11:King Of Blades - CV3:Pattern 0F:King Of Blades - CV3:Pattern 13:King Of Blades - CV3:Pattern 15:King Of Blades - CV3:Pattern 12 * 1
+King Of Blades - CV3:Pattern 25:King Of Blades - CV3:Pattern 1A:King Of Blades - CV3:Pattern 1B:King Of Blades - CV3:Pattern 12:King Of Blades - CV3:Pattern 0E:King Of Blades - CV3:Pattern 14:King Of Blades - CV3:Pattern 16:King Of Blades - CV3:Pattern 13 * 1
+King Of Blades - CV3:Pattern 26:King Of Blades - CV3:Pattern 1B:King Of Blades - CV3:Pattern 1C:King Of Blades - CV3:Pattern 11:King Of Blades - CV3:Pattern 0F:King Of Blades - CV3:Pattern 15:King Of Blades - CV3:Pattern 17:King Of Blades - CV3:Pattern 14 * 1
+King Of Blades - CV3:Pattern 16:King Of Blades - CV3:Pattern 1C:King Of Blades - CV3:Pattern 1D:King Of Blades - CV3:Pattern 1A:King Of Blades - CV3:Pattern 0E:King Of Blades - CV3:Pattern 16:King Of Blades - CV3:Pattern 18:King Of Blades - CV3:Pattern 13 * 1
+King Of Blades - CV3:Pattern 17:King Of Blades - CV3:Pattern 1D:King Of Blades - CV3:Pattern 1E:King Of Blades - CV3:Pattern 11:King Of Blades - CV3:Pattern 0F:King Of Blades - CV3:Pattern 17:King Of Blades - CV3:Pattern 19:King Of Blades - CV3:Pattern 15 * 1
+King Of Blades - CV3:Pattern 18:King Of Blades - CV3:Pattern 1E:King Of Blades - CV3:Pattern 1F:King Of Blades - CV3:Pattern 12:King Of Blades - CV3:Pattern 0E:King Of Blades - CV3:Pattern 18:King Of Blades - CV3:Pattern 1A:King Of Blades - CV3:Pattern 16 * 1
+King Of Blades - CV3:Pattern 19:King Of Blades - CV3:Pattern 1F:King Of Blades - CV3:Pattern 20:King Of Blades - CV3:Pattern 13:King Of Blades - CV3:Pattern 10:King Of Blades - CV3:Pattern 19:King Of Blades - CV3:Pattern 1B:King Of Blades - CV3:Pattern 17 * 1
+King Of Blades - CV3:Pattern 27:King Of Blades - CV3:Pattern 20:King Of Blades - CV3:Pattern 21:King Of Blades - CV3:Pattern 1B:King Of Blades - CV3:Pattern 0E:King Of Blades - CV3:Pattern 1A:King Of Blades - CV3:Pattern 14:King Of Blades - CV3:Pattern 11 * 1
+King Of Blades - CV3:Pattern 28:King Of Blades - CV3:Pattern 19:King Of Blades - CV3:Pattern 22:King Of Blades - CV3:Pattern 11:King Of Blades - CV3:Pattern 0F:King Of Blades - CV3:Pattern 1B:King Of Blades - CV3:Pattern 15:King Of Blades - CV3:Pattern 12 * 1
+King Of Blades - CV3:Pattern 29:King Of Blades - CV3:Pattern 1A:King Of Blades - CV3:Pattern 23:King Of Blades - CV3:Pattern 12:King Of Blades - CV3:Pattern 0E:King Of Blades - CV3:Pattern 1C:King Of Blades - CV3:Pattern 16:King Of Blades - CV3:Pattern 18 * 1
+King Of Blades - CV3:Pattern 2A:King Of Blades - CV3:Pattern 1B:King Of Blades - CV3:Pattern 24:King Of Blades - CV3:Pattern 11:King Of Blades - CV3:Pattern 0F:King Of Blades - CV3:Pattern 1D:King Of Blades - CV3:Pattern 17:King Of Blades - CV3:Pattern 19 * 1
+King Of Blades - CV3:Pattern 1A:King Of Blades - CV3:Pattern 21:King Of Blades - CV3:Pattern 25:King Of Blades - CV3:Pattern 14:King Of Blades - CV3:Pattern 0E:King Of Blades - CV3:Pattern 1E:King Of Blades - CV3:Pattern 1C:King Of Blades - CV3:Pattern 1A * 1
+King Of Blades - CV3:Pattern 1B:King Of Blades - CV3:Pattern 22:King Of Blades - CV3:Pattern 26:King Of Blades - CV3:Pattern 11:King Of Blades - CV3:Pattern 0F:King Of Blades - CV3:Pattern 1F:King Of Blades - CV3:Pattern 1D:King Of Blades - CV3:Pattern 1B * 1
+King Of Blades - CV3:Pattern 1C:King Of Blades - CV3:Pattern 23:King Of Blades - CV3:Pattern 27:King Of Blades - CV3:Pattern 12:King Of Blades - CV3:Pattern 0E:King Of Blades - CV3:Pattern 20:King Of Blades - CV3:Pattern 1E:King Of Blades - CV3:Pattern 1C * 1
+King Of Blades - CV3:Pattern 1D:King Of Blades - CV3:Pattern 24:King Of Blades - CV3:Pattern 28:King Of Blades - CV3:Pattern 13:King Of Blades - CV3:Pattern 11:King Of Blades - CV3:Pattern 21:King Of Blades - CV3:Pattern 1F:King Of Blades - CV3:Pattern 1D * 1
+King Of Blades - CV3:Pattern 1E:King Of Blades - CV3:Pattern 25:King Of Blades - CV3:Pattern 29:King Of Blades - CV3:Pattern 1C:King Of Blades - CV3:Pattern 04:King Of Blades - CV3:Pattern 01:King Of Blades - CV3:Pattern 01:King Of Blades - CV3:Pattern 1E * 1
+King Of Blades - CV3:Pattern 01:King Of Blades - CV3:Pattern 02:King Of Blades - CV3:Pattern 2A:King Of Blades - CV3:Pattern 06:King Of Blades - CV3:Pattern 05:King Of Blades - CV3:Pattern 02:King Of Blades - CV3:Pattern 02:King Of Blades - CV3:Pattern 1F * 1
+King Of Blades - CV3:Pattern 1F:King Of Blades - CV3:Pattern 03:King Of Blades - CV3:Pattern 2B:King Of Blades - CV3:Pattern 07:King Of Blades - CV3:Pattern 04:King Of Blades - CV3:Pattern 03:King Of Blades - CV3:Pattern 03:King Of Blades - CV3:Pattern 20 * 1
+King Of Blades - CV3:Pattern 2B:King Of Blades - CV3:Pattern 26:2C:King Of Blades - CV3:Pattern 1D:King Of Blades - CV3:Pattern 12:King Of Blades - CV3:Pattern 22:King Of Blades - CV3:Pattern 20:King Of Blades - CV3:Pattern 21 * 1
+
+[track "King Of Blades - VRC6 alt"]
+rows = 96
+speed = 1
+tempo = 150
+
+[pattern King Of Blades - VRC6 alt:Pattern 00]
+sq2_inst = s1-2a03 ins 5 (r)
+sq2 = F-3(21) === F#3(27) === G#3(33)
+dpcm_inst = inst
+dpcm = A-1(12) . A-1(18) . G#1(24) . G-1(30)
+exp5_inst = tri
+exp5 = F-3(12) === F#3(18) === G#3(24) === C-4(30) ===
+exp6_inst = 
+exp6 = C-3(12) === D#3(18) === F-3(24) === G#3(30) ===
+
+[pattern King Of Blades - VRC6 alt:Pattern 01]
+sq1_inst = 
+sq1 = C-4(24) === C#4(30) === D#4(36) === F#4(42) === G#4(48) === F#4(54) === C-4(60) === D#4(66) === C-4(72) === D#4(78) === F-4(84) === G#4(90) ===
+sq2_inst = s1-2a03 ins 5 (r)
+sq2 = === C-4(3) === F-4(9) . === . D#4(45) === C#4(51) === C-4(57) . C#4(75) . === . F-3(93)
+tri_inst = 
+tri = B-2(0) . B-2(36) --- B-2(42) --- B-1(48) . --- B-1(66) . --- . A#1(84)
+noise_inst = iuytre
+noise = 7-#(0) . === . A-#(48) . A-#(54) . A-#(60) . 7-#(66) . A-#(72) . --- . 7-#(84)
+dpcm_inst = inst
+dpcm = F-1(0) . --- . A-1(48) . A-1(54) . A-1(60) . G#1(66) . --- . F-1(84) . ---
+exp5_inst = tri
+exp5 = F-4(0,F) . === . D#4(36) === C#4(42) === C-4(48) . C#4(66) . === . F-3(84)
+exp6_inst = 
+exp6 = C#4(0,A) . === . A#3(36) === A-3(42) === G#3(48) . A-3(66) . === . C-3(84)
+exp7_inst = 
+exp7 = B-1(0) . B-1(36) --- B-1(42) --- B-0(48) . --- B-0(66) . --- . A#0(84)
+
+[pattern King Of Blades - VRC6 alt:Pattern 02]
+sq1 = ---
+sq2_inst = 
+sq2 = === . F-3(81) === F#3(87) === G#3(93)
+tri_inst = 
+tri = A#1(66) --- A#2(72)
+noise_inst = iuytre
+noise = === . --- . A-#(48) . A-#(54) . 7-#(60) . --- . 7-#(72) . A-#(78) . A-#(84) . A-#(90)
+dpcm_inst = inst
+dpcm = A-1(48) . A-1(54) . G#1(60) . --- . F-1(72) . --- . F-1(84) . F-1(90)
+exp5_inst = 
+exp5 = === . F-3(72) === F#3(78) === G#3(84) === C-4(90) ===
+exp6_inst = 
+exp6 = C-3(24) === C#3(30) === D#3(36) === F#3(42) === G#3(48) === F#3(54) === C-3(60) === D#3(66) === C-3(72) === D#3(78) === F-3(84) === G#3(90) ===
+exp7_inst = 
+exp7 = A#0(66) --- A#1(72)
+
+[pattern King Of Blades - VRC6 alt:Pattern 03]
+sq1_inst = 
+sq1 = F-4(24) === D#4(30) === F-4(36) === G#4(42) === A#4(48) === A#4(54) === G#4(60) === G#4(66) === C#4(72) === C#4(78) === F-4(84) === F-4(90) ===
+sq2_inst = s1-2a03 ins 5 (r)
+sq2 = === C-4(3) === F-4(9) . === . D#4(45) === C#4(51) === C-4(57) . C#4(75) . === . A#3(93)
+tri_inst = 
+tri = B-2(0) . B-1(48) . --- B-1(54) . --- . B-1(66) . --- B-1(72) . --- . C#2(84)
+noise_inst = iuytre
+noise = 7-#(0) . === . A-#(48) . A-#(54) . A-#(60) . 7-#(66) . A-#(72) . --- . 7-#(84)
+dpcm_inst = inst
+dpcm = F#1(24) . --- . F-1(36) . --- . F-1(48) . --- . F#1(60) . --- . F#1(72) . --- . F#1(90)
+exp5_inst = tri
+exp5 = F-4(0) . === . D#4(36) === C#4(42) === C-4(48) . C#4(66) . === . A#3(84)
+exp6_inst = 
+exp6 = C#4(0) . === . A#3(36) === A-3(42) === G#3(48) . A-3(66) . === . F-3(84)
+exp7_inst = 
+exp7 = B-1(0) . B-0(48) . --- B-0(54) . --- . B-0(66) . --- B-0(72) . --- . C#1(84)
+
+[pattern King Of Blades - VRC6 alt:Pattern 04]
+sq1 = ---
+sq2_inst = s1-2a03 ins 5 (r)
+sq2 = === . C#4(57) . C-4(69) . G#3(81) . A#3(93)
+tri_inst = 
+tri = B-4(24) . --- . C#2(36) --- C#2(42) --- C#3(48) . B-4(60) . --- . B-4(72) . --- . B-4(90)
+noise_inst = 
+noise = === . 7-#(24) . A-#(30) . 0-#(36) . A-#(42) . 0-#(48) . A-#(54) . 7-#(60) . A-#(66) . A-#(72)
+dpcm_inst = inst
+dpcm = F-1(0) . --- . F#1(24) . --- . F-1(36) . --- . F-1(60) . --- . F#1(72) . --- . F-1(84) . ---
+exp5_inst = tri
+exp5 = === . C#4(48) . C-4(60) . G#3(72) . A#3(84)
+exp6_inst = 
+exp6 = F-3(24) === D#3(30) === F-3(36) === G#3(42) === A#3(48) . G#3(60) . C#3(72) . F-3(84)
+exp7_inst = 
+exp7 = C#1(36) --- C#1(42) --- C#2(48) . C#1(72)
+
+[pattern King Of Blades - VRC6 alt:Pattern 05]
+sq1_inst = 
+sq1 = A#3(24) === G#3(30) === A#3(36) === C-4(42) === C#4(48) === C-4(54) === C#4(60) === D#4(66) === F-4(72) === D#4(78) === F-4(84) === F#4(90) ===
+sq2_inst = s1-2a03 ins 5 (r)
+sq2 = F-4(9) . === . D#4(45) === C#4(51) === C-4(57) . C#4(75) . === . F-3(93)
+tri_inst = 
+tri = B-1(0) . === --- B-1(12) . === --- B-4(24) . --- . B-1(36) . === --- B-2(48) . === --- B-2(60) . === --- B-4(72) . --- . A#2(84)
+noise_inst = 
+noise = 7-#(0) . === . 7-#(24) . A-#(30) . 0-#(36) . A-#(42) . A-#(48) . A-#(54) . 0-#(60) . A-#(66) . 7-#(72) . A-#(78) . 0-#(84) . A-#(90)
+dpcm_inst = inst
+dpcm = F-1(0) . --- . F#1(24) . --- . F-1(36) . --- . F-1(60) . --- . F#1(72) . --- . F-1(84) . F#1(90)
+exp5_inst = tri
+exp5 = F#3(24) . G#3(48) . C-4(72)
+exp6_inst = 
+exp6 = A#2(24) === G#2(30) === A#2(36) === C-3(42) === C#3(48) === C-3(54) === C#3(60) === D#3(66) === F-3(72) === D#3(78) === F-3(84) === F#3(90) ===
+exp7_inst = 
+exp7 = B-0(0) . === --- B-0(12) . === --- B-0(24) . === --- B-0(36) . === --- B-1(48) . === --- B-1(60) . === --- B-1(72) . === --- A#1(84)
+
+[pattern King Of Blades - VRC6 alt:Pattern 06]
+sq1_inst = 
+sq1 = G#4(0) . F#4(36) . E-4(42) . F#4(48) . E-4(78) === F#4(84) === G#4(90) ===
+sq2_inst = s1-2a03 ins 5 (r)
+sq2 = F#3(33) . G#3(57) . C-4(81)
+tri_inst = 
+tri = === --- A#2(12) . === --- B-4(24) . --- . A#2(36) . === --- A#2(48) . === --- A#1(60) . === --- B-4(72) . --- . A#1(84) . B-4(90)
+noise_inst = 
+noise = 0-#(0) . A-#(6) . A-#(12) . A-#(18) . 7-#(24) . A-#(30) . 0-#(36) . A-#(42) . A-#(48) . A-#(54) . 7-#(60) . A-#(66) . 7-#(72) . A-#(78) . 0-#(84) . 7-#(90)
+dpcm_inst = inst
+dpcm = F-1(0) . --- . F#1(24) . --- . F-1(36) . --- . F-1(60) . --- . A-1(72) . A-1(78) . G#1(84) . G-1(90)
+exp5_inst = tri
+exp5 = D#4(0) . === . C#4(36) === B-3(42) === A#3(48)
+exp6_inst = 
+exp6 = G#3(0) . === . F#3(36) === E-3(42) === F#3(48) . E-3(78) === F#3(84) === G#3(90) ===
+exp7_inst = 
+exp7 = === --- A#1(12) . === --- A#1(24) . === --- A#1(36) . === --- A#1(48) . === --- A#0(60) . === --- A#0(72) . === --- A#0(84) . === ---
+
+[pattern King Of Blades - VRC6 alt:Pattern 07]
+sq1_inst = 
+sq1 = A#4(0) === G#4(6) === A#4(12) === B-4(18) === C#5(24) === B-4(30) === C#5(36) === D#5(42) === E-5(48) === D#5(54) === E-5(60) === F#5(66) === G#5(72) === A#5(78) === B-5(84) === D#6(90) ===
+sq2_inst = s1-2a03 ins 5 (r)
+sq2 = D#4(9) . === . C#4(45) === B-3(51) === A#3(57)
+tri_inst = 
+tri = E-2(0) . === --- E-2(12) . === --- B-4(24) . --- . E-2(36) . === --- E-2(48) . === --- E-2(60) . === --- B-4(72) . --- . E-3(84)
+noise_inst = iuytre
+noise = 0-#(0) . A-#(6) . A-#(12) . A-#(18) . 7-#(24) . A-#(30) . 0-#(36) . A-#(42) . A-#(48) . A-#(54) . 0-#(60) . A-#(66) . 7-#(72) . A-#(78) . 0-#(84) . A-#(90)
+dpcm_inst = inst
+dpcm = A-1(0) . --- . A-1(12) . --- . F-1(36) . F-1(42) . A-1(48) . --- . A-1(60) . --- . F-1(84) . F-1(90)
+exp5_inst = 
+exp5 = === . G#3(48) . ===
+exp6_inst = 
+exp6 = A#3(0) === G#3(6) === A#3(12) === B-3(18) === C#4(24) === B-3(30) === C#4(36) === D#4(42) === E-4(48) === D#4(54) === E-4(60) === F#4(66) === G#4(72) === A#4(78) === B-4(84) === D#5(90) ===
+exp7_inst = 
+exp7 = E-1(0) . === --- E-1(12) . === --- E-1(24) . === --- E-1(36) . === --- E-1(48) . === --- E-1(60) . === --- E-1(72) . === --- E-2(84)
+
+[pattern King Of Blades - VRC6 alt:Pattern 08]
+sq1 = ---
+sq2_inst = 
+sq2 = === . G#3(57) . ===
+tri_inst = 
+tri = === --- E-3(12) . === --- B-4(24) . --- . E-3(36) . === --- E-3(48) . === --- E-2(60) . B-5(72) . B-5(78) . E-5(84) . B-4(90)
+noise_inst = iuytre
+noise = 0-#(0) . A-#(6) . A-#(12) . A-#(18) . 7-#(24) . A-#(30) . 0-#(36) . A-#(42) . A-#(48) . A-#(54) . 0-#(60) . A-#(66) . A-#(72)
+dpcm_inst = inst
+dpcm = A-1(0) . --- . A-1(12) . --- . F-1(36) . F-1(42) . A-1(48) . --- . A-1(60) . --- . A-1(72) . G#1(80) . G-1(88)
+exp5_inst = 
+exp5 = C#3(0) . === . B-2(36) . ===
+exp6_inst = s3-2a03 ins 1 (r)
+exp6 = G#2(0,A) . === . F#2(36) . ===
+exp7_inst = 
+exp7 = === --- E-2(12) . === --- E-2(24) . === --- E-2(36) . === --- E-2(48) . === --- E-1(60) . === --- E-1(84) --- E-1(90) ---
+
+[pattern King Of Blades - VRC6 alt:Pattern 09]
+sq1_inst = 
+sq1 = D#3(48) . F-3(54) . F#3(60) . F-3(66) . D#3(72) . A#3(78) . G#3(84) . A#3(90)
+sq2_inst = s1-2a03 ins 5 (r)
+sq2 = C#3(9) . === . B-2(45) . ===
+tri_inst = 
+tri = D#2(0) . === . D#2(36) . === . C#2(72) . D#2(78) . F#2(84) . G#2(90)
+noise_inst = iuytre
+noise = D-#(0) . --- . 7-#(12) . --- . 7-#(24,5) 7-#(27) 7-#(30) 7-#(33) 7-#(36) 7-#(39) 7-#(42) 7-#(45) 7-#(48,F) . --- . 7-#(60) . --- . 1-#(72) . D-#(84) --- D-#(90) ---
+dpcm_inst = inst
+dpcm = A-1(0) . --- . A-1(12) . --- . F-1(36) . F-1(42) . A-1(48) . --- . A-1(60) . --- . F#1(72) . F#1(80) . F-1(88)
+exp5_inst = 
+exp5 = A#2(12) . === . B-2(48) . === . G#2(72) . ===
+exp6_inst = s3-2a03 ins 1 (r)
+exp6 = F-2(12) . === . F#2(48) . === . D#2(72) . ===
+exp7_inst = 
+exp7 = D#1(0) . === . D#1(36) . === . C#1(72) . D#1(78) . F#1(84) . G#1(90)
+
+[pattern King Of Blades - VRC6 alt:Pattern 0A]
+sq1_inst = 
+sq1 = F-3(0) . ---
+sq2_inst = s1-2a03 ins 5 (r)
+sq2 = A#2(21) . === . B-2(57) . === . G#2(81) . ===
+tri_inst = 
+tri = D#2(0) . === . D#2(36) . === . B-2(72)
+noise_inst = iuytre
+noise = 7-#(0) . --- . 7-#(12) . --- . 7-#(24,5) 7-#(27) 7-#(30) 7-#(33) 7-#(36) 7-#(39) 7-#(42) 7-#(45) 7-#(48,F) . --- . 7-#(60) . --- . 3-#(72) . 2-#(80) . 1-#(88)
+dpcm_inst = inst
+dpcm = F-1(0) . --- . F-1(12) . --- . F-1(36) . F-1(42) . F#1(48) . --- . F-1(72) . --- . F-1(84) . ---
+exp5_inst = 
+exp5 = A#2(12) . === . B-2(48) . === . D-3(72) . ===
+exp6_inst = s3-2a03 ins 1 (r)
+exp6 = G#2(0) . === . F#2(36) . ===
+exp7_inst = 
+exp7 = D#1(0) . === . D#1(36) . === . B-1(72)
+
+[pattern King Of Blades - VRC6 alt:Pattern 0B]
+sq1_inst = 
+sq1 = D#2(48) . A#2(54) . F#3(60) . F-3(66) . D#3(72) . A#3(78) . C#4(84) . B-3(90)
+sq2_inst = s1-2a03 ins 5 (r)
+sq2 = A#2(21) . === . B-2(57) . === . D-3(81) . ===
+tri_inst = 
+tri = F#2(0) . === . F#2(36) . === . E-2(72) . F#2(78) . A-2(84) . B-2(90)
+noise_inst = iuytre
+noise = 7-#(0) . --- . 7-#(12) . --- . 7-#(24,5) 7-#(27) 7-#(30) 7-#(33) 7-#(36) 7-#(39) 7-#(42) 7-#(45) 7-#(48,F) . --- . 7-#(60) . --- . 6-#(72) . 5-#(80) . 4-#(88)
+dpcm_inst = inst
+dpcm = F-1(0) . --- . F-1(12) . --- . F-1(36) . F-1(42) . F#1(48) . --- . F#1(60) . --- . F-1(72) . --- . F#1(84) . F#1(90)
+exp5_inst = 
+exp5 = E-3(0) . === . D-3(36) . ===
+exp6_inst = s3-2a03 ins 1 (r)
+exp6 = F-2(12) . === . F#2(48) . === . A-2(72) . ===
+exp7_inst = 
+exp7 = F#1(0) . === . F#1(36) . === . E-1(72) . F#1(78) . A-1(84) . B-1(90)
+
+[pattern King Of Blades - VRC6 alt:Pattern 0C]
+sq1_inst = 
+sq1 = A#3(0) . ---
+sq2_inst = 
+sq2 = --- . D#2(48) . F-2(54) . F#2(60) . F-2(66) . D#2(72) . A#2(78) . G#2(84) . A#2(90)
+tri_inst = 
+tri = F#2(0) . === . F#2(36) . === . D-3(72)
+noise_inst = iuytre
+noise = D-#(0) . --- . 7-#(12) . --- . 7-#(24,5) 7-#(27) 7-#(30) 7-#(33) 7-#(36) 7-#(39) 7-#(42) 7-#(45) 7-#(48,F) . A-#(54) . C-#(60) . A-#(66) . 1-#(72) . A-#(78) . 1-#(84) . A-#(90)
+dpcm_inst = inst
+dpcm = F-1(0) . --- . F#1(24) . --- . F-1(42) . F-1(48) . --- . F-1(60) . F#1(66) . --- . F-1(84) . F#1(90)
+exp5_inst = 
+exp5 = C#3(12) . === . D-3(48) . === . B-2(72) . ===
+exp6_inst = s3-2a03 ins 1 (r)
+exp6 = B-2(0,A) . === . A-2(36) . ===
+exp7_inst = 
+exp7 = F#1(0) . === . F#1(36) . === . D-2(72)
+
+[pattern King Of Blades - VRC6 alt:Pattern 0D]
+sq1_inst = s1-2a03 ins 6
+sq1 = F-5(48) F#5(52) . === . E-5(66) . === . D-5(84)
+sq2_inst = 
+sq2 = F-2(0) . ---
+tri_inst = 
+tri = G-2(0) . === . G-2(36) . B-4(48) . --- . G#2(72) . A-2(84)
+noise_inst = iuytre
+noise = D-#(0) . --- . 7-#(12) . --- . 7-#(24,5) 7-#(27) 7-#(30) 7-#(33) 7-#(36) 7-#(39) 7-#(42) 7-#(45) 7-#(48,F) . A-#(54) . 7-#(60) . A-#(66) . 1-#(72) . A-#(78) . 7-#(84) . 7-#(90)
+dpcm_inst = inst
+dpcm = F#1(0) . --- . F-1(24) . F-1(30) . F#1(36) . --- . A-1(60) . A-1(66) . G#1(72) . G#1(78) . G-1(84) . G-1(90)
+exp5_inst = 
+exp5 = C#3(12) . === . D-3(48) . === . F-3(72) . ===
+exp6_inst = s3-2a03 ins 1 (r)
+exp6 = G#2(12) . === . A-2(48) . === . F#2(72) . ===
+exp7_inst = 
+exp7 = G-1(0) . === . G-1(36) . === . G#1(72) . A-1(84)
+
+[pattern King Of Blades - VRC6 alt:Pattern 0E]
+sq1_inst = s1-2a03 ins 6
+sq1 = C#5(0) . D-5(8) C#5(12) D-5(16) C#5(20) D-5(24) === C#5(28) D-5(32) C#5(36) D-5(40) C#5(44) D-5(48) C#5(52) ---
+sq2_inst = 
+sq2 = D#1(48) . A#1(54) . F#2(60) . F-2(66) . D#2(72) . A#2(78) . C#3(84) . B-2(90)
+tri_inst = 
+tri = A#2(0) . === . A#2(36) . B-4(48) . --- . B-4(60) . --- . A#3(72) . G-3(78) . B-4(84) . B-4(90)
+noise_inst = 
+noise = 1-#(0) . A-#(6) . A-#(12) . C-#(18) . 7-#(24) . --- . A-#(36) . 1-#(42) . C-#(48) . A-#(54) . C-#(60) . 7-#(66) . A-#(72) . A-#(78) . A-#(84) . 7-#(90)
+dpcm_inst = inst
+dpcm = F-1(0) . --- . F#1(24) . --- . F-1(36) . --- . F#1(60) . --- . F#1(72) . --- . F-1(84) . ---
+exp5_inst = 
+exp5 = F#3(0) . === . E-3(36) . ===
+exp6_inst = s3-2a03 ins 1 (r)
+exp6 = B-2(0) . === . A-2(36) . ===
+exp7_inst = 
+exp7 = A#1(0) . === . A#1(36) . === . A#2(72) . G-2(78) . F-2(84) . C#2(90)
+
+[pattern King Of Blades - VRC6 alt:Pattern 0F]
+sq1_inst = s1-2a03 ins 6
+sq1 = G-4(48) G#4(52) . === . A-4(66) . === . B-4(84)
+sq2_inst = 
+sq2 = A#2(0) . ---
+tri_inst = 
+tri = G#2(0) . === . B-4(24) . --- . G#2(36) . === . B-4(66) . F#2(72) . G#2(78) . B-2(84) . B-4(90)
+noise_inst = ewew
+noise = A-#(0) . === . 4-#(24) --- 4-#(30) --- A-#(36) . === . A-#(60)
+dpcm_inst = inst
+dpcm = F-1(0) . --- . F#1(24) . --- . F-1(36) . --- . F#1(60) . --- . F#1(72) . --- . F#1(84) . F#1(90)
+exp5_inst = 
+exp5 = A-3(0) . === . G-3(36) . ===
+exp6_inst = s3-2a03 ins 1 (r)
+exp6 = G#2(12) . === . A-2(48) . === . C-3(72) . ===
+exp7_inst = 
+exp7 = G#1(0) . === . G#1(36) . === . F#1(72) . G#1(78) . B-0(84) . C#1(90)
+
+[pattern King Of Blades - VRC6 alt:Pattern 10]
+sq1_inst = s1-2a03 ins 6
+sq1 = F#4(0) . G-4(8) F#4(12) G-4(16) F#4(20) G-4(24) === F#4(28) G-4(32) F#4(36) G-4(40) F#4(44) G-4(48) F#4(52) ---
+sq2_inst = s1-2a03 ins 6
+sq2 = F-5(54) F#5(58) . === . E-5(72) . === . D-5(90)
+tri_inst = 
+tri = B-4(0) . --- . G#3(18) . === . B-4(36) . --- . G#2(48) . G#2(54) . E-5(60) . E-5(66) . B-4(72) . B-4(78) . F-4(84) . F-4(90)
+noise_inst = 
+noise = 7-#(0) . === . 7-#(24) . B-#(30) . 1-#(36) . C-#(42) . B-#(48) . B-#(54) . 7-#(60) . B-#(66) . 7-#(72) . B-#(78) . 1-#(84) . B-#(90)
+dpcm_inst = inst
+dpcm = F-1(0) . --- . F#1(24) . --- . F-1(36) . --- . F#1(60) . --- . F#1(72) . F#1(78) F#1(81) F-1(84) F-1(87) F-1(90) F-1(93)
+exp5_inst = 1
+exp5 = A-3(0) . G#3(18) . C-4(36) . E-4(48) . D#4(66) . C#5(84)
+exp6_inst = 
+exp6 = C-3(0) . === . A#2(36) . ===
+exp7_inst = 
+exp7 = G#0(0) . === . G#1(18) . === . G#0(36) . --- . G#0(48) . G#0(54) . --- . G#0(72) . ===
+
+[pattern King Of Blades - VRC6 alt:Pattern 11]
+sq1_inst = s1-2a03 ins 5 (r)
+sq1 = C-4(48) . === . G#3(60) . === . A#3(72) . === . D-4(84) . ===
+sq2_inst = s1-2a03 ins 6
+sq2 = C#5(6) . D-5(14) C#5(18) D-5(22) C#5(26) D-5(30) === C#5(34) D-5(38) C#5(42) D-5(46) C#5(50) D-5(54) C#5(58) ---
+tri_inst = 
+tri = C#3(0) . B-4(24) . --- . C-3(36) . C#3(48) . B-4(60) . G#3(66) . B-4(72) . --- . C#3(84)
+noise_inst = 
+noise = 1-#(0) . B-#(6) . B-#(12) . B-#(18) . 7-#(24) . B-#(30) . 1-#(36) . C-#(42) . B-#(48) . B-#(54) . 7-#(60) . B-#(66) . 7-#(72) . B-#(78) . 7-#(84) . 7-#(90)
+dpcm_inst = inst
+dpcm = F-1(0) . --- . F#1(24) . --- . F-1(36) . --- . A-1(48) . G#1(54) . F#1(60) . A-1(66) A-1(69) A-1(72) . A-1(78) . G#1(84) . G-1(90)
+exp5_inst = 
+exp5 = C-5(0) . === . --- . G#3(48) . === . D#4(66) . === . F#4(84)
+exp6_inst = 
+exp6 = A#2(0) . === . C#3(36) . ===
+exp7_inst = 
+exp7 = C#1(0) . === . --- . C-1(36) . C#1(48) . === . G#1(66) . === . C#1(84)
+
+[pattern King Of Blades - VRC6 alt:Pattern 12]
+sq1_inst = s1-2a03 ins 5 (r)
+sq1 = D#4(0) . === . B-3(12) . === . C#4(24) . === . C#3(36) . === . ---
+sq2_inst = s1-2a03 ins 6
+sq2 = G-4(54) G#4(58) . === . A-4(72) . === . B-4(90)
+tri_inst = 
+tri = B-2(0) === B-2(6) . --- . B-2(18) . B-4(24) . --- . E-3(36) . F#3(42) . A#2(48) . B-2(54) . B-4(60) . B-3(66) . B-4(72) . --- . B-4(84) . B-4(90)
+noise_inst = iuytre
+noise = 1-#(0) . B-#(6) . B-#(12) . B-#(18) . 7-#(24) . B-#(30) . 1-#(36) . C-#(42) . B-#(48) . B-#(54) . 7-#(60) . B-#(66) . 7-#(72) . B-#(78) . 1-#(84) . B-#(90)
+dpcm_inst = inst
+dpcm = F-1(0) . --- . F#1(24) . --- . F-1(36) . --- . F-1(60) . --- . F#1(72) . --- . F-1(84) . F#1(90)
+exp5_inst = tri drums
+exp5 = G#4(0) . === . D#4(18) . === . F#4(36) . === . E-4(60) . D#4(72) . E-4(84)
+exp6_inst = 1
+exp6 = C-3(0) . C-3(18) . D#3(36) . D#3(48) . C-3(66) . D#3(84)
+exp7_inst = 
+exp7 = B-0(0) === B-0(6) . --- . B-0(18) . --- . E-1(36) . F#1(42) . A#0(48) . B-0(54) . --- . B-1(66) . --- . B-0(84)
+
+[pattern King Of Blades - VRC6 alt:Pattern 13]
+sq1_inst = s1-2a03 ins 5 (r)
+sq1 = D#3(24) . D-3(30) . D#3(36) . F#3(42) . G#3(48) . G-3(54) . C-4(60) . B-3(66) . E-4(72) . D#4(78) . G#4(84) . B-4(90)
+sq2_inst = s1-2a03 ins 6
+sq2 = F#4(6) . G-4(14) F#4(18) G-4(22) F#4(26) G-4(30) === F#4(34) G-4(38) F#4(42) G-4(46) F#4(50) G-4(54) F#4(58) ---
+tri_inst = 
+tri = A-2(0) . --- . A-2(18) . B-4(24) . --- . A-3(36) . G#2(48) . A-2(54) . B-4(60) . A-3(66) . B-4(72) . --- . A-2(84)
+noise_inst = iuytre
+noise = 1-#(0) . B-#(6) . B-#(12) . B-#(18) . 7-#(24) . B-#(30) . 1-#(36) . C-#(42) . 7-#(48) . B-#(54) . 7-#(60) . B-#(66) . 7-#(72) . 7-#(78) 7-#(81) 7-#(84) 7-#(87) 7-#(90) 7-#(93)
+exp5_inst = tri drums
+exp5 = D#4(0) . === . E-4(18) . === . B-4(36) . === . B-4(84)
+exp6_inst = 
+exp6 = G#3(0) . === . --- . D#3(48,B) . === . G#3(66) . === . C-4(84)
+exp7_inst = 
+exp7 = A-0(0) . --- . A-0(18) . --- . A-1(36) . G#0(48) . A-0(54) . --- . A-1(66) . --- . A-0(84)
+
+[pattern King Of Blades - VRC6 alt:Pattern 14]
+sq1_inst = s1-2a03 ins 5 (r)
+sq1 = D#5(0) . F#5(6) . D#5(12) . C#5(18) . C-5(24) . D#5(30) . C-5(36) . A-4(42) . G#4(48) . G#4(66) . D#4(84)
+sq2_inst = s1-2a03 ins 5 (r)
+sq2 = C-4(54) . --- . G#3(66) . --- . A#3(78) . --- . D-4(90)
+tri_inst = 
+tri = C#3(0) . --- . C#3(18) . B-4(24) . C#3(30) . G-2(36) . G#2(42) . C-3(48) . C#3(54) . B-4(60) . C#3(66) . B-4(72) . --- . B-4(84) . B-4(90)
+noise_inst = 
+noise = 8-#(0) . === . 7-#(24) . B-#(30) . 1-#(36) . C-#(42) . B-#(48) . B-#(54) . 7-#(60) . B-#(66) . 7-#(72) . B-#(78) . 1-#(84) . B-#(90)
+exp5_inst = tri drums
+exp5 = C#5(0) . === . B-4(36) . === . A-4(48) . === . G#4(66) . === . F#4(84) . ===
+exp6_inst = tretertert
+exp6 = C#4(0) . === . G#3(36) . G#3(66) . A-3(72) . G#3(78) . C#4(84) . D#4(90)
+exp7_inst = 
+exp7 = C#1(0) . --- . C#1(18) . --- . C#1(30) . G-0(36) . G#0(42) . C-1(48) . C#1(54) . --- . C#1(66) . --- . C#0(84)
+
+[pattern King Of Blades - VRC6 alt:Pattern 15]
+sq1 = ---
+sq2_inst = s1-2a03 ins 5 (r)
+sq2 = --- . D#4(6) . --- . B-3(18) . --- . C#4(30) . --- . C#3(42) . ---
+tri_inst = 
+tri = C#2(0) . --- . C#2(18) . B-4(24) . C#2(30) . C#3(36) . G#2(42) . C-2(48) . C#2(54) . B-4(60) . C#3(66) . B-4(72) . --- . B-4(84) . B-4(90)
+noise_inst = iuytre
+noise = D-#(0) . --- . 7-#(12) . --- . 7-#(24,5) 7-#(27) 7-#(30) 7-#(33) 7-#(36) 7-#(39) 7-#(42) 7-#(45) 7-#(48,F) . --- . 7-#(60) . --- . 1-#(72) . D-#(84) --- D-#(90) ---
+exp5_inst = tri drums
+exp5 = F#4(0) . === . E-4(36) . D#4(42) . E-4(48) . === . G#4(72) . ===
+exp6_inst = tretertert
+exp6 = B-3(0) . === . D#4(36) . === . D#4(84)
+exp7_inst = 
+exp7 = C#0(0) . --- . C#0(18) . --- . C#0(30) . C#1(36) . G#0(42) . C-0(48) . C#0(54) . --- . C#1(66) . --- . G#0(84)
+
+[pattern King Of Blades - VRC6 alt:Pattern 16]
+sq1_inst = s1-2a03 ins 5 (r) 1
+sq1 = C#4(9) . === . C#4(57) . === . E-4(75) . === . G#4(93)
+sq2_inst = s1-2a03 ins 5 (r)
+sq2 = D#3(27) --- D-3(33) --- D#3(39) --- F#3(45) --- G#3(51) --- G-3(57) --- C-4(63) --- B-3(69) --- E-4(75) --- D#4(81) --- G#4(87) --- B-4(93)
+tri_inst = 
+tri = A#2(0) . --- . A#2(18) . B-4(24) . A#2(30) . A#3(36) . E-3(42) . A-2(48) . A#2(54) . B-4(60) . A#3(66) . B-4(72) . --- . F-3(84)
+noise_inst = iuytre
+noise = D-#(0) . --- . 7-#(12) . --- . 7-#(24,5) 7-#(27) 7-#(30) 7-#(33) 7-#(36) 7-#(39) 7-#(42) 7-#(45) 7-#(48,F) . --- . 7-#(60) . --- . 1-#(72) . D-#(84) --- D-#(90) ---
+exp5_inst = tri drums
+exp5 = C#4(0) . === . C#4(48) . === . E-4(66) . === . G#4(84)
+exp6_inst = tretertert
+exp6 = A-4(0) . === . G#4(36) . === . F#4(48) . === . E-4(66) . === . D#4(84) . ===
+exp7_inst = 
+exp7 = A#0(0) . --- . A#0(18) . --- . A#0(30) . A#1(36) . E-1(42) . A-0(48) . A#0(54) . --- . A#1(66) . --- . F-1(84)
+
+[pattern King Of Blades - VRC6 alt:Pattern 17]
+sq1_inst = s1-2a03 ins 5 (r) 1
+sq1 = F#4(9) . E-4(33) . D#4(57) . B-3(81)
+sq2_inst = s1-2a03 ins 5 (r)
+sq2 = --- D#5(3) --- F#5(9) --- D#5(15) --- C#5(21) --- C-5(27) --- D#5(33) --- C-5(39) --- A-4(45) --- G#4(51) . --- G#4(69) . --- D#4(87)
+tri_inst = 
+tri = A-2(0) . --- . A-2(18) . B-4(24) . A-2(30) . A-3(36) . D-3(42) . B-5(48) . B-5(54) . C-5(60) . C-5(66) C-5(69) F#4(72) F#4(76) F#4(80) C-4(84) C-4(88) C-4(92)
+noise_inst = iuytre
+noise = D-#(0) . --- . 7-#(12) . --- . 7-#(24,5) 7-#(27) 7-#(30) 7-#(33) 7-#(36) 7-#(39) 7-#(42) 7-#(45) 7-#(48,F) . --- . 7-#(60) . --- . 1-#(72) . D-#(84) --- D-#(90) ---
+exp5_inst = tri drums
+exp5 = F#4(0) . E-4(24) . D#4(48) . B-3(72)
+exp6_inst = tretertert
+exp6 = C#4(0) . === . G#3(36) . === . B-3(48) . === . E-4(72) . ===
+exp7_inst = 
+exp7 = A-0(0) . --- . A-0(18) . --- . A-0(30) . A-1(36) . D-1(42) . B-0(48) . C-1(54) . --- . C-2(66) . --- . G-1(84)
+
+[pattern King Of Blades - VRC6 alt:Pattern 18]
+sq1_inst = s1-2a03 ins 5 (r) 1
+sq1 = C#4(9) . === . G#4(81)
+sq2_inst = s1-2a03 ins 5 (r) 1
+sq2 = --- . G#4(9) . === . D#4(27) . === . F#4(45) . === . E-4(69) . D#4(81) . E-4(93)
+tri_inst = 
+tri = A-2(0) . --- . A-2(18) . B-4(24) . --- . A-3(36) . C#2(48) . D#2(54) . B-4(60) . E-3(66) . B-4(72) . --- . E-3(84)
+noise_inst = iuytre
+noise = D-#(0) . --- . 7-#(12) . --- . 7-#(24,5) 7-#(27) 7-#(30) 7-#(33) 7-#(36) 7-#(39) 7-#(42) 7-#(45) 7-#(48,F) . --- . 7-#(60) . --- . 1-#(72) . D-#(84) --- D-#(90) ---
+exp5_inst = tri drums
+exp5 = C#4(0) . === . G#4(72)
+exp6_inst = tretertert
+exp6 = A-3(0) . === . A-3(48) . === . C#4(66) . === . E-4(84)
+exp7_inst = 
+exp7 = A-0(0) . --- . A-0(18) . --- . A-1(36) . C#0(48) . D#0(54) . --- . E-1(66) . --- . E-1(84)
+
+[pattern King Of Blades - VRC6 alt:Pattern 19]
+sq1 = ---
+sq2_inst = s1-2a03 ins 5 (r) 1
+sq2 = D#4(9) . === . E-4(27) . === . B-4(45) . === . B-4(93)
+tri_inst = 
+tri = A-2(0) === A-2(6) . --- . A-2(18) . B-4(24) . E-3(30) . A-3(36) . G#2(48) . A-2(54) . B-4(60) . A-3(66) . B-4(72) . --- . A-2(84)
+noise_inst = iuytre
+noise = D-#(0) . --- . 7-#(12) . --- . 7-#(24,5) 7-#(27) 7-#(30) 7-#(33) 7-#(36) 7-#(39) 7-#(42) 7-#(45) 7-#(48,F) . --- . 7-#(60) . --- . 1-#(72) . D-#(84) --- D-#(90) ---
+exp5_inst = s3-2a03 ins 5
+exp5 = F#4(0) . B-4(36) . A-4(42) . G#4(48) . D#4(66) . F#4(84)
+exp6_inst = tretertert
+exp6 = C#4(0) . G#3(24) . G#3(48) . E-3(72)
+exp7_inst = 
+exp7 = C#1(0) . --- . C#1(18) . --- . C#1(30) . G-0(36) . G#0(42) . C-1(48) . C#1(54) . --- . C#1(66) . --- . G#0(84)
+
+[pattern King Of Blades - VRC6 alt:Pattern 1A]
+sq1_inst = s1-2a03 ins 5 (r)
+sq1 = A-2(24) . E-2(30) . A-2(36) . B-2(42) . C#3(48) . A-2(54) . C#3(60) . E-3(66) . A-3(72) . C#4(78) . E-4(84) . A-4(90)
+sq2_inst = s1-2a03 ins 5 (r) 1
+sq2 = C#5(9) . === . B-4(45) . === . A-4(57) . === . G#4(75) . === . F#4(93)
+tri_inst = 
+tri = F#2(0) . --- . F#2(18) . B-4(24) . F#2(30) . F#3(36) . B-2(42) . G-2(48) . G#2(54) . B-4(60) . G#3(66) . B-4(72) . --- . B-4(84) . B-4(90)
+noise_inst = 
+noise = 7-#(0) . === . 7-#(24) . B-#(30) . 1-#(36) . C-#(42) . B-#(48) . B-#(54) . 7-#(60) . B-#(66) . 7-#(72) . B-#(78) . 1-#(84) . B-#(90)
+exp5_inst = s3-2a03 ins 5
+exp5 = G#4(0) . === . D#4(18) . === . F#4(36) . === . E-4(60) . D#4(72) . E-4(84)
+exp6_inst = tretertert
+exp6 = G#3(0) . === . C#4(72)
+exp7_inst = 
+exp7 = A-0(0) === A-0(6) . --- . A-0(18) . --- . E-1(30) . A-1(36) . G#0(48) . A-0(54) . --- . A-1(66) . --- . A-0(84)
+
+[pattern King Of Blades - VRC6 alt:Pattern 1B]
+sq1 = ---
+sq2_inst = s1-2a03 ins 5 (r) 1
+sq2 = === . F#4(9) . === . E-4(45) . D#4(51) . E-4(57) . === . G#4(81)
+tri_inst = 
+tri = A-2(0) . --- . A-2(18) . B-4(24) . A-2(30) . A-3(36) . A-2(42) . G#2(48) . A-2(54) . B-4(60) . A-3(66) . B-4(72) . --- . E-3(84)
+noise_inst = 
+noise = 7-#(0) . === . 7-#(24) . B-#(30) . 1-#(36) . C-#(42) . B-#(48) . B-#(54) . 7-#(60) . B-#(66) . 7-#(72) . B-#(78) . 1-#(84) . B-#(90)
+exp5_inst = s3-2a03 ins 5
+exp5 = D#4(0) . === . E-4(18) . === . B-4(36) . === . B-4(84)
+exp6_inst = tretertert
+exp6 = A-4(0) . === . G#3(48) . === . G#3(66) . A-3(72) . G#3(78) . C-4(84) . D#4(90)
+exp7_inst = 
+exp7 = F#0(0) . --- . F#0(18) . --- . F#0(30) . F#1(36) . B-0(42) . G-0(48) . G#0(54) . --- . G#1(66) . --- . D#1(84)
+
+[pattern King Of Blades - VRC6 alt:Pattern 1C]
+sq1_inst = s1-2a03 ins 5 (r)
+sq1 = E-2(54) . A-2(60) . C#3(66) . E-3(72) . A-3(78) . C#4(84) . E-4(90)
+sq2_inst = s1-2a03 ins 5 (r)
+sq2 = === . --- . A-2(24) . E-2(30) . A-2(36) . B-2(42) . C#3(48) . A-2(54) . C#3(60) . E-3(66) . A-3(72) . C#4(78) . E-4(84) . G#4(90)
+tri_inst = 
+tri = B-2(0) . --- . B-1(18) . B-4(24) . --- . B-1(36) . F#5(48) . B-4(54) . --- . F#5(66) F#5(69) F#5(72) . F#5(78) . B-4(84) . F-4(90)
+noise_inst = 
+noise = 7-#(0) . === . 7-#(24) . A-#(30) . 0-#(36) . A-#(42) . A-#(48) . A-#(54) . 0-#(60) . A-#(66) . 7-#(72) . A-#(78) . 0-#(84) . A-#(90)
+exp5_inst = s3-2a03 ins 5
+exp5 = C#5(0) . === . B-4(36) . === . A-4(48) . === . G#4(66) . === . F#4(84) . ===
+exp6_inst = tretertert
+exp6 = F#4(0) . === . F#4(84) . A-4(90)
+exp7_inst = 
+exp7 = A-0(0) . --- . A-0(18) . --- . A-0(30) . A-1(36) . A-0(42) . G#0(48) . A-0(54) . --- . A-1(66) . --- . E-1(84)
+
+[pattern King Of Blades - VRC6 alt:Pattern 1D]
+sq1_inst = s1-2a03 ins 5 (r)
+sq1 = B-3(0) . F#3(6) . B-3(12) . D#4(18) . F#4(24) . B-4(30) . D#5(36) . E-5(42) . F#5(48) . === F#5(54,E) . === . F#5(66) . ===
+sq2_inst = s1-2a03 ins 5 (r)
+sq2 = --- . C#3(24) . G#2(30) . C#3(36) . E-3(42) . G#3(48) . C#3(54) . E-3(60) . G#3(66) . C#4(72) . E-4(78) . G#4(84) . C#5(90)
+tri_inst = 
+tri = B-2(0) . === --- B-2(12) . === --- B-4(24) . --- . B-2(36) . === --- B-1(48) . === --- B-1(60) . === --- B-4(72) . --- . A#1(84)
+noise_inst = iuytre
+noise = 0-#(0) . A-#(6) . A-#(12) . A-#(18) . 7-#(24) . A-#(30) . 0-#(36) . A-#(42) . A-#(48) . A-#(54) . 0-#(60) . A-#(66) . A-#(72)
+exp5_inst = s3-2a03 ins 5
+exp5 = F#4(0) . === . E-4(36) . D#4(42) . E-4(48) . === . G#4(72) . ===
+exp6_inst = tretertert
+exp6 = A-3(0) . A-3(24) . C#4(30) . E-4(36) . A-4(42) . C#5(48) . B-4(66) . G#4(84)
+exp7_inst = 
+exp7 = B-0(0) . --- . B-0(18) . --- . B-0(36) . ---
+
+[pattern King Of Blades - VRC6 alt:Pattern 1E]
+sq1 = ---
+sq2_inst = s1-2a03 ins 5 (r)
+sq2 = --- . G#3(30) . A-3(36) . G#3(42) . E-3(48) . C#3(54) . E-3(60) . G#3(66) . C#4(72) . E-4(78) . C#4(84) . C#5(90)
+tri_inst = 
+tri = === --- A#1(12) . === --- B-4(24) . --- . A#1(36) . === --- A#1(48) . === --- A#1(60) . === --- B-4(72) . --- . A#2(84) . B-4(90)
+exp5_inst = s3-2a03 ins 5
+exp5 = A-4(0) . === . A-4(84) . B-4(90)
+exp6_inst = tretertert
+exp6 = A-4(0) . ===
+exp7_inst = 
+exp7 = B-1(0) . === --- B-1(12) . === --- B-1(24) . === --- B-1(36) . === --- B-0(48) . === --- B-0(60) . === --- B-0(72) . === --- A#0(84)
+
+[pattern King Of Blades - VRC6 alt:Pattern 1F]
+sq1 = ---
+sq2_inst = s1-2a03 ins 5 (r) 1
+sq2 = --- . F#4(9) . B-4(45) . A-4(51) . G#4(57) . D#4(75) . F#4(93)
+tri_inst = 
+tri = B-2(0) . === --- B-2(12) . === --- B-4(24) . --- . B-2(36) . === --- B-1(48) . === --- B-1(60) . === --- B-4(72) . --- . C#2(84)
+exp5_inst = s3-2a03 ins 5
+exp5 = C#5(0) . B-4(36) . C#5(42) . E-5(48) . D#5(66) . B-4(84)
+exp6 = ---
+exp7_inst = 
+exp7 = === --- A#0(12) . === --- A#0(24) . === --- A#0(36) . === --- A#0(48) . === --- A#0(60) . === --- A#1(72) . === --- A#1(84) . === ---
+
+[pattern King Of Blades - VRC6 alt:Pattern 20]
+sq2_inst = s1-2a03 ins 5 (r) 1
+sq2 = G#4(9) . === . D#4(27) . === . F#4(45) . === . E-4(69) . D#4(81) . E-4(93)
+tri_inst = 
+tri = === --- C#2(12) . === --- B-4(24) . --- . C#2(36) . === --- C#3(48) . === --- C#3(60) . === --- B-4(72) . --- . C#2(84) . B-4(90)
+exp5_inst = s3-2a03 ins 5
+exp5 = C#5(0) . ===
+exp6_inst = 
+exp6 = F-3(24) === D#3(30) === F-3(36) === G#3(42) === A#3(48) . G#3(60) . C#3(72) . F-3(84)
+exp7_inst = 
+exp7 = B-1(0) . === --- B-1(12) . === --- B-1(24) . === --- B-1(36) . === --- B-0(48) . === --- B-0(60) . === --- B-0(72) . === --- C#1(84)
+
+[pattern King Of Blades - VRC6 alt:Pattern 21]
+sq2_inst = 
+sq2 = === . A-4(9) . === . A-4(93)
+exp5 = ---
+exp7_inst = 
+exp7 = === --- C#1(12) . === --- C#1(24) . === --- C#1(36) . === --- C#2(48) . === --- C#2(60) . === --- C#1(72) . === --- C#1(84) . === ---
+
+[pattern King Of Blades - VRC6 alt:Pattern 22]
+sq2_inst = s1-2a03 ins 5 (r) 1
+sq2 = B-4(3) . C#5(9) . B-4(45) . C#5(51) . E-5(57) . D#5(75) . B-4(93)
+exp5_inst = tri
+exp5 = === . C#4(48) . C-4(60) . G#3(72) . A#3(84)
+
+[pattern King Of Blades - VRC6 alt:Pattern 23]
+sq2_inst = s1-2a03 ins 5 (r) 1
+sq2 = C#5(9) . ===
+
+[pattern King Of Blades - VRC6 alt:Pattern 24]
+sq2 = ---
+
+[pattern King Of Blades - VRC6 alt:Pattern 25]
+sq2_inst = s1-2a03 ins 5 (r)
+sq2 = F-4(9) . === . D#4(45) === C#4(51) === C-4(57) . C#4(75) . === . F-3(93)
+
+[pattern King Of Blades - VRC6 alt:Pattern 26]
+sq2_inst = s1-2a03 ins 5 (r)
+sq2 = === . C#4(57) . C-4(69) . G#3(81) . A#3(93)
+
+[pattern King Of Blades - VRC6 alt:Pattern 27]
+
+[pattern King Of Blades - VRC6 alt:Pattern 28]
+
+[pattern King Of Blades - VRC6 alt:Pattern 29]
+
+[pattern King Of Blades - VRC6 alt:Pattern 2A]
+
+[pattern King Of Blades - VRC6 alt:Pattern 2B]
+sq1_inst = 
+sq1 = F-4(24) === D#4(30) === F-4(36) === G#4(42) === A#4(48) === A#4(54) === G#4(60) === G#4(66) === C#4(72) === C#4(78) === F-4(84) === F-4(90) ===
+
+[order King Of Blades - VRC6 alt]
+King Of Blades - VRC6 alt:Pattern 00:King Of Blades - VRC6 alt:Pattern 00:King Of Blades - VRC6 alt:Pattern 00:King Of Blades - VRC6 alt:Pattern 00:King Of Blades - VRC6 alt:Pattern 00:King Of Blades - VRC6 alt:Pattern 00:King Of Blades - VRC6 alt:Pattern 00:King Of Blades - VRC6 alt:Pattern 00 * 1
+King Of Blades - VRC6 alt:Pattern 20:King Of Blades - VRC6 alt:Pattern 01:King Of Blades - VRC6 alt:Pattern 01:King Of Blades - VRC6 alt:Pattern 01:King Of Blades - VRC6 alt:Pattern 01:King Of Blades - VRC6 alt:Pattern 01:King Of Blades - VRC6 alt:Pattern 01:King Of Blades - VRC6 alt:Pattern 01 * 1
+King Of Blades - VRC6 alt:Pattern 01:King Of Blades - VRC6 alt:Pattern 02:King Of Blades - VRC6 alt:Pattern 02:King Of Blades - VRC6 alt:Pattern 02:King Of Blades - VRC6 alt:Pattern 02:King Of Blades - VRC6 alt:Pattern 02:King Of Blades - VRC6 alt:Pattern 02:King Of Blades - VRC6 alt:Pattern 02 * 1
+King Of Blades - VRC6 alt:Pattern 02:King Of Blades - VRC6 alt:Pattern 03:King Of Blades - VRC6 alt:Pattern 03:King Of Blades - VRC6 alt:Pattern 03:King Of Blades - VRC6 alt:Pattern 01:King Of Blades - VRC6 alt:Pattern 03:King Of Blades - VRC6 alt:Pattern 03:King Of Blades - VRC6 alt:Pattern 03 * 1
+King Of Blades - VRC6 alt:Pattern 03:King Of Blades - VRC6 alt:Pattern 04:King Of Blades - VRC6 alt:Pattern 04:King Of Blades - VRC6 alt:Pattern 04:King Of Blades - VRC6 alt:Pattern 03:King Of Blades - VRC6 alt:Pattern 04:King Of Blades - VRC6 alt:Pattern 04:King Of Blades - VRC6 alt:Pattern 04 * 1
+King Of Blades - VRC6 alt:Pattern 04:King Of Blades - VRC6 alt:Pattern 05:King Of Blades - VRC6 alt:Pattern 05:King Of Blades - VRC6 alt:Pattern 05:King Of Blades - VRC6 alt:Pattern 04:King Of Blades - VRC6 alt:Pattern 01:King Of Blades - VRC6 alt:Pattern 01:King Of Blades - VRC6 alt:Pattern 05 * 1
+King Of Blades - VRC6 alt:Pattern 05:King Of Blades - VRC6 alt:Pattern 06:King Of Blades - VRC6 alt:Pattern 06:King Of Blades - VRC6 alt:Pattern 06:King Of Blades - VRC6 alt:Pattern 05:King Of Blades - VRC6 alt:Pattern 05:King Of Blades - VRC6 alt:Pattern 05:King Of Blades - VRC6 alt:Pattern 06 * 1
+King Of Blades - VRC6 alt:Pattern 06:King Of Blades - VRC6 alt:Pattern 07:King Of Blades - VRC6 alt:Pattern 07:King Of Blades - VRC6 alt:Pattern 07:King Of Blades - VRC6 alt:Pattern 04:King Of Blades - VRC6 alt:Pattern 06:King Of Blades - VRC6 alt:Pattern 06:King Of Blades - VRC6 alt:Pattern 07 * 1
+King Of Blades - VRC6 alt:Pattern 07:King Of Blades - VRC6 alt:Pattern 08:King Of Blades - VRC6 alt:Pattern 08:King Of Blades - VRC6 alt:Pattern 08:King Of Blades - VRC6 alt:Pattern 06:King Of Blades - VRC6 alt:Pattern 07:King Of Blades - VRC6 alt:Pattern 07:King Of Blades - VRC6 alt:Pattern 08 * 1
+King Of Blades - VRC6 alt:Pattern 08:King Of Blades - VRC6 alt:Pattern 09:King Of Blades - VRC6 alt:Pattern 09:King Of Blades - VRC6 alt:Pattern 09:King Of Blades - VRC6 alt:Pattern 07:King Of Blades - VRC6 alt:Pattern 08:King Of Blades - VRC6 alt:Pattern 08:King Of Blades - VRC6 alt:Pattern 09 * 1
+King Of Blades - VRC6 alt:Pattern 21:King Of Blades - VRC6 alt:Pattern 0A:King Of Blades - VRC6 alt:Pattern 0A:King Of Blades - VRC6 alt:Pattern 0A:King Of Blades - VRC6 alt:Pattern 08:King Of Blades - VRC6 alt:Pattern 09:King Of Blades - VRC6 alt:Pattern 09:King Of Blades - VRC6 alt:Pattern 0A * 1
+King Of Blades - VRC6 alt:Pattern 22:King Of Blades - VRC6 alt:Pattern 09:King Of Blades - VRC6 alt:Pattern 09:King Of Blades - VRC6 alt:Pattern 15:King Of Blades - VRC6 alt:Pattern 07:King Of Blades - VRC6 alt:Pattern 08:King Of Blades - VRC6 alt:Pattern 0A:King Of Blades - VRC6 alt:Pattern 09 * 1
+King Of Blades - VRC6 alt:Pattern 23:King Of Blades - VRC6 alt:Pattern 0B:King Of Blades - VRC6 alt:Pattern 0A:King Of Blades - VRC6 alt:Pattern 0B:King Of Blades - VRC6 alt:Pattern 09:King Of Blades - VRC6 alt:Pattern 0A:King Of Blades - VRC6 alt:Pattern 0B:King Of Blades - VRC6 alt:Pattern 0A * 1
+King Of Blades - VRC6 alt:Pattern 09:King Of Blades - VRC6 alt:Pattern 0C:King Of Blades - VRC6 alt:Pattern 09:King Of Blades - VRC6 alt:Pattern 16:King Of Blades - VRC6 alt:Pattern 07:King Of Blades - VRC6 alt:Pattern 08:King Of Blades - VRC6 alt:Pattern 08:King Of Blades - VRC6 alt:Pattern 09 * 1
+King Of Blades - VRC6 alt:Pattern 0A:King Of Blades - VRC6 alt:Pattern 0D:King Of Blades - VRC6 alt:Pattern 0A:King Of Blades - VRC6 alt:Pattern 0A:King Of Blades - VRC6 alt:Pattern 08:King Of Blades - VRC6 alt:Pattern 09:King Of Blades - VRC6 alt:Pattern 09:King Of Blades - VRC6 alt:Pattern 0A * 1
+King Of Blades - VRC6 alt:Pattern 0B:King Of Blades - VRC6 alt:Pattern 0E:King Of Blades - VRC6 alt:Pattern 09:King Of Blades - VRC6 alt:Pattern 17:King Of Blades - VRC6 alt:Pattern 07:King Of Blades - VRC6 alt:Pattern 08:King Of Blades - VRC6 alt:Pattern 0A:King Of Blades - VRC6 alt:Pattern 09 * 1
+King Of Blades - VRC6 alt:Pattern 0C:King Of Blades - VRC6 alt:Pattern 0F:King Of Blades - VRC6 alt:Pattern 0A:King Of Blades - VRC6 alt:Pattern 0B:King Of Blades - VRC6 alt:Pattern 09:King Of Blades - VRC6 alt:Pattern 0A:King Of Blades - VRC6 alt:Pattern 0B:King Of Blades - VRC6 alt:Pattern 0A * 1
+King Of Blades - VRC6 alt:Pattern 0D:King Of Blades - VRC6 alt:Pattern 10:King Of Blades - VRC6 alt:Pattern 0B:King Of Blades - VRC6 alt:Pattern 18:King Of Blades - VRC6 alt:Pattern 07:King Of Blades - VRC6 alt:Pattern 0B:King Of Blades - VRC6 alt:Pattern 0C:King Of Blades - VRC6 alt:Pattern 0B * 1
+King Of Blades - VRC6 alt:Pattern 0E:King Of Blades - VRC6 alt:Pattern 11:King Of Blades - VRC6 alt:Pattern 0C:King Of Blades - VRC6 alt:Pattern 0A:King Of Blades - VRC6 alt:Pattern 08:King Of Blades - VRC6 alt:Pattern 0C:King Of Blades - VRC6 alt:Pattern 0D:King Of Blades - VRC6 alt:Pattern 0C * 1
+King Of Blades - VRC6 alt:Pattern 0F:King Of Blades - VRC6 alt:Pattern 12:King Of Blades - VRC6 alt:Pattern 0B:King Of Blades - VRC6 alt:Pattern 19:King Of Blades - VRC6 alt:Pattern 07:King Of Blades - VRC6 alt:Pattern 0B:King Of Blades - VRC6 alt:Pattern 0E:King Of Blades - VRC6 alt:Pattern 0B * 1
+King Of Blades - VRC6 alt:Pattern 10:King Of Blades - VRC6 alt:Pattern 13:King Of Blades - VRC6 alt:Pattern 0C:King Of Blades - VRC6 alt:Pattern 0B:King Of Blades - VRC6 alt:Pattern 09:King Of Blades - VRC6 alt:Pattern 0D:King Of Blades - VRC6 alt:Pattern 0F:King Of Blades - VRC6 alt:Pattern 0C * 1
+King Of Blades - VRC6 alt:Pattern 11:King Of Blades - VRC6 alt:Pattern 14:King Of Blades - VRC6 alt:Pattern 0D:King Of Blades - VRC6 alt:Pattern 0C:King Of Blades - VRC6 alt:Pattern 0A:King Of Blades - VRC6 alt:Pattern 0E:King Of Blades - VRC6 alt:Pattern 10:King Of Blades - VRC6 alt:Pattern 0D * 1
+King Of Blades - VRC6 alt:Pattern 12:King Of Blades - VRC6 alt:Pattern 15:King Of Blades - VRC6 alt:Pattern 0E:King Of Blades - VRC6 alt:Pattern 0D:King Of Blades - VRC6 alt:Pattern 0B:King Of Blades - VRC6 alt:Pattern 0F:King Of Blades - VRC6 alt:Pattern 11:King Of Blades - VRC6 alt:Pattern 0E * 1
+King Of Blades - VRC6 alt:Pattern 13:King Of Blades - VRC6 alt:Pattern 16:King Of Blades - VRC6 alt:Pattern 0F:King Of Blades - VRC6 alt:Pattern 0E:King Of Blades - VRC6 alt:Pattern 0C:King Of Blades - VRC6 alt:Pattern 10:King Of Blades - VRC6 alt:Pattern 12:King Of Blades - VRC6 alt:Pattern 0F * 1
+King Of Blades - VRC6 alt:Pattern 14:King Of Blades - VRC6 alt:Pattern 17:King Of Blades - VRC6 alt:Pattern 10:King Of Blades - VRC6 alt:Pattern 0F:King Of Blades - VRC6 alt:Pattern 0D:King Of Blades - VRC6 alt:Pattern 11:King Of Blades - VRC6 alt:Pattern 13:King Of Blades - VRC6 alt:Pattern 10 * 1
+King Of Blades - VRC6 alt:Pattern 15:King Of Blades - VRC6 alt:Pattern 18:King Of Blades - VRC6 alt:Pattern 11:King Of Blades - VRC6 alt:Pattern 10:King Of Blades - VRC6 alt:Pattern 0E:King Of Blades - VRC6 alt:Pattern 12:King Of Blades - VRC6 alt:Pattern 14:King Of Blades - VRC6 alt:Pattern 11 * 1
+King Of Blades - VRC6 alt:Pattern 24:King Of Blades - VRC6 alt:Pattern 19:King Of Blades - VRC6 alt:Pattern 12:King Of Blades - VRC6 alt:Pattern 11:King Of Blades - VRC6 alt:Pattern 0F:King Of Blades - VRC6 alt:Pattern 13:King Of Blades - VRC6 alt:Pattern 15:King Of Blades - VRC6 alt:Pattern 12 * 1
+King Of Blades - VRC6 alt:Pattern 25:King Of Blades - VRC6 alt:Pattern 1A:King Of Blades - VRC6 alt:Pattern 13:King Of Blades - VRC6 alt:Pattern 12:King Of Blades - VRC6 alt:Pattern 0E:King Of Blades - VRC6 alt:Pattern 14:King Of Blades - VRC6 alt:Pattern 16:King Of Blades - VRC6 alt:Pattern 13 * 1
+King Of Blades - VRC6 alt:Pattern 26:King Of Blades - VRC6 alt:Pattern 1B:King Of Blades - VRC6 alt:Pattern 14:King Of Blades - VRC6 alt:Pattern 11:King Of Blades - VRC6 alt:Pattern 0F:King Of Blades - VRC6 alt:Pattern 15:King Of Blades - VRC6 alt:Pattern 17:King Of Blades - VRC6 alt:Pattern 14 * 1
+King Of Blades - VRC6 alt:Pattern 16:King Of Blades - VRC6 alt:Pattern 1C:King Of Blades - VRC6 alt:Pattern 13:King Of Blades - VRC6 alt:Pattern 1A:King Of Blades - VRC6 alt:Pattern 0E:King Of Blades - VRC6 alt:Pattern 16:King Of Blades - VRC6 alt:Pattern 18:King Of Blades - VRC6 alt:Pattern 13 * 1
+King Of Blades - VRC6 alt:Pattern 17:King Of Blades - VRC6 alt:Pattern 1D:King Of Blades - VRC6 alt:Pattern 15:King Of Blades - VRC6 alt:Pattern 11:King Of Blades - VRC6 alt:Pattern 0F:King Of Blades - VRC6 alt:Pattern 17:King Of Blades - VRC6 alt:Pattern 19:King Of Blades - VRC6 alt:Pattern 15 * 1
+King Of Blades - VRC6 alt:Pattern 18:King Of Blades - VRC6 alt:Pattern 1E:King Of Blades - VRC6 alt:Pattern 16:King Of Blades - VRC6 alt:Pattern 12:King Of Blades - VRC6 alt:Pattern 0E:King Of Blades - VRC6 alt:Pattern 18:King Of Blades - VRC6 alt:Pattern 1A:King Of Blades - VRC6 alt:Pattern 16 * 1
+King Of Blades - VRC6 alt:Pattern 19:King Of Blades - VRC6 alt:Pattern 1F:King Of Blades - VRC6 alt:Pattern 17:King Of Blades - VRC6 alt:Pattern 13:King Of Blades - VRC6 alt:Pattern 10:King Of Blades - VRC6 alt:Pattern 19:King Of Blades - VRC6 alt:Pattern 1B:King Of Blades - VRC6 alt:Pattern 17 * 1
+King Of Blades - VRC6 alt:Pattern 27:King Of Blades - VRC6 alt:Pattern 20:King Of Blades - VRC6 alt:Pattern 11:King Of Blades - VRC6 alt:Pattern 1B:King Of Blades - VRC6 alt:Pattern 0E:King Of Blades - VRC6 alt:Pattern 1A:King Of Blades - VRC6 alt:Pattern 14:King Of Blades - VRC6 alt:Pattern 11 * 1
+King Of Blades - VRC6 alt:Pattern 28:King Of Blades - VRC6 alt:Pattern 19:King Of Blades - VRC6 alt:Pattern 12:King Of Blades - VRC6 alt:Pattern 11:King Of Blades - VRC6 alt:Pattern 0F:King Of Blades - VRC6 alt:Pattern 1B:King Of Blades - VRC6 alt:Pattern 15:King Of Blades - VRC6 alt:Pattern 12 * 1
+King Of Blades - VRC6 alt:Pattern 29:King Of Blades - VRC6 alt:Pattern 1A:King Of Blades - VRC6 alt:Pattern 18:King Of Blades - VRC6 alt:Pattern 12:King Of Blades - VRC6 alt:Pattern 0E:King Of Blades - VRC6 alt:Pattern 1C:King Of Blades - VRC6 alt:Pattern 16:King Of Blades - VRC6 alt:Pattern 18 * 1
+King Of Blades - VRC6 alt:Pattern 2A:King Of Blades - VRC6 alt:Pattern 1B:King Of Blades - VRC6 alt:Pattern 14:King Of Blades - VRC6 alt:Pattern 11:King Of Blades - VRC6 alt:Pattern 0F:King Of Blades - VRC6 alt:Pattern 1D:King Of Blades - VRC6 alt:Pattern 17:King Of Blades - VRC6 alt:Pattern 19 * 1
+King Of Blades - VRC6 alt:Pattern 1A:King Of Blades - VRC6 alt:Pattern 21:King Of Blades - VRC6 alt:Pattern 19:King Of Blades - VRC6 alt:Pattern 14:King Of Blades - VRC6 alt:Pattern 0E:King Of Blades - VRC6 alt:Pattern 1E:King Of Blades - VRC6 alt:Pattern 1C:King Of Blades - VRC6 alt:Pattern 1A * 1
+King Of Blades - VRC6 alt:Pattern 1B:King Of Blades - VRC6 alt:Pattern 22:King Of Blades - VRC6 alt:Pattern 1A:King Of Blades - VRC6 alt:Pattern 11:King Of Blades - VRC6 alt:Pattern 0F:King Of Blades - VRC6 alt:Pattern 1F:King Of Blades - VRC6 alt:Pattern 1D:King Of Blades - VRC6 alt:Pattern 1B * 1
+King Of Blades - VRC6 alt:Pattern 1C:King Of Blades - VRC6 alt:Pattern 23:King Of Blades - VRC6 alt:Pattern 1B:King Of Blades - VRC6 alt:Pattern 12:King Of Blades - VRC6 alt:Pattern 0E:King Of Blades - VRC6 alt:Pattern 20:King Of Blades - VRC6 alt:Pattern 1E:King Of Blades - VRC6 alt:Pattern 1C * 1
+King Of Blades - VRC6 alt:Pattern 1D:King Of Blades - VRC6 alt:Pattern 24:King Of Blades - VRC6 alt:Pattern 1C:King Of Blades - VRC6 alt:Pattern 13:King Of Blades - VRC6 alt:Pattern 11:King Of Blades - VRC6 alt:Pattern 21:King Of Blades - VRC6 alt:Pattern 1F:King Of Blades - VRC6 alt:Pattern 1D * 1
+King Of Blades - VRC6 alt:Pattern 1E:King Of Blades - VRC6 alt:Pattern 25:King Of Blades - VRC6 alt:Pattern 1D:King Of Blades - VRC6 alt:Pattern 1C:King Of Blades - VRC6 alt:Pattern 04:King Of Blades - VRC6 alt:Pattern 01:King Of Blades - VRC6 alt:Pattern 01:King Of Blades - VRC6 alt:Pattern 1E * 1
+King Of Blades - VRC6 alt:Pattern 01:King Of Blades - VRC6 alt:Pattern 02:King Of Blades - VRC6 alt:Pattern 1E:King Of Blades - VRC6 alt:Pattern 06:King Of Blades - VRC6 alt:Pattern 05:King Of Blades - VRC6 alt:Pattern 02:King Of Blades - VRC6 alt:Pattern 02:King Of Blades - VRC6 alt:Pattern 1F * 1
+King Of Blades - VRC6 alt:Pattern 1F:King Of Blades - VRC6 alt:Pattern 03:King Of Blades - VRC6 alt:Pattern 1F:King Of Blades - VRC6 alt:Pattern 07:King Of Blades - VRC6 alt:Pattern 04:King Of Blades - VRC6 alt:Pattern 03:King Of Blades - VRC6 alt:Pattern 03:King Of Blades - VRC6 alt:Pattern 20 * 1
+King Of Blades - VRC6 alt:Pattern 2B:King Of Blades - VRC6 alt:Pattern 26:King Of Blades - VRC6 alt:Pattern 20:King Of Blades - VRC6 alt:Pattern 1D:King Of Blades - VRC6 alt:Pattern 12:King Of Blades - VRC6 alt:Pattern 22:King Of Blades - VRC6 alt:Pattern 20:King Of Blades - VRC6 alt:Pattern 21 * 1
