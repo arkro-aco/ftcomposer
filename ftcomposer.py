@@ -126,7 +126,7 @@ def _parse_note_list(text, inst_idx=0, vol=None, step=None):
             continue
         row = i * step
         vol_str = f"{vol:X}" if vol is not None else "."
-        cell = f"{t} {inst_idx:X} {vol_str} ..."
+        cell = f"{t} {inst_idx:02X} {vol_str} ..."
         result.append((row, cell))
     return result
 
@@ -143,7 +143,7 @@ class Channel:
     def put(self, row, note, inst=0, vol=None, fx=None):
         """在指定行放置一个音符"""
         v = f"{vol:X}" if vol is not None else "."
-        self._events[row] = f"{note} {inst:X} {v} {fx if fx else '...'}"
+        self._events[row] = f"{note} {inst:02X} {v} {fx if fx else '...'}"
 
     def hold(self, note, start_row, length, inst=0, vol=None):
         """长音: 只在起始行写音符，后续自动延续"""
@@ -794,7 +794,7 @@ def load_ftc(filepath):
                         for row, cell in _parse_note_seq(data):
                             parts = cell.split()
                             if len(parts) >= 2:
-                                parts[1] = f"{def_inst:X}"
+                                parts[1] = f"{def_inst:02X}"
                                 cell = " ".join(parts)
                             ch._events[row] = cell
 
@@ -879,7 +879,7 @@ def load_ftc(filepath):
                 for row, cell in _parse_note_seq(data):
                     parts = cell.split()
                     if len(parts) >= 2:
-                        parts[1] = f"{def_inst:X}"
+                        parts[1] = f"{def_inst:02X}"
                         cell = " ".join(parts)
                     ch._events[row] = cell
 
@@ -1133,6 +1133,8 @@ if __name__ == "__main__":
 
         inst_macros = {}  # inst_idx -> {vol_idx, arp_idx, duty_idx, name}
         for inst_line in insts:
+            if not inst_line.startswith("INST"):
+                continue  # 跳过 KEYDPCM/N163CHANNELS 等非 INST 行
             # 用引号分隔名称和数字字段
             quote_parts = inst_line.split('"')
             name = quote_parts[1] if len(quote_parts) > 1 else "Inst"
