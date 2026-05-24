@@ -1,0 +1,2549 @@
+[song]
+title = Title
+project_title = Nice OST
+author = How2Bboss
+rows = 144
+speed = 1
+tempo = 150
+columns = 8
+copyright = 2022
+expansion = 1
+
+[instruments]
+dpcm instrument = 
+drums 1 = vol:8,8,7,7,7,7,6,6,6,6,5,5,5,5,4,4,4,4,3,3,3,3,2,2,2,2,1,1
+drums 2 = vol:15,15,14,13,11,10,10,10,9,9,9,8,8,8,7,7,7,6,6,6,4 loop:19
+flute 2 = vol:12,10,9,9,8,8,7,7,7,6,6,6,6,5,5,5,5,5,4,4,4 arp:12,0,0,0,0,0,0,0 duty:7,5
+guitar = vol:8,10,11,12,12,11,11,10,10,9 duty:5
+guitar solo = vol:10,12,13,13,14,14,14,14,13,13,12,12,12,11,11,11,10,10,10,9,9,9,8,8,8,7,7,7,6,6,6,5,5,5,4,4,4,3,3,3,2,2,2,1 loop:9 duty:2,2,3,3,4,4,3,3
+lead 1 = vol:10,11,12,13,13,13,13,12,12,11,11,11,11,10,10,10,9,9,9,8,8,8,7,7,7,6,6,6,5,5,5,4,4,4,3,3,3,2,2,2,1 loop:9 arp:12,0,0,0,0,0,0,0
+noise metal = vol:8,8,6,6,5,5,4,4,4,4,4,3,3,3,3,3,3,2,2,2,2,2,1,1,1,1,1,1 duty:0,0,1
+noise_symbal = vol:5,8,12,13,13,12,13,12,11,10,9,8,7,6,5,4,3,2,1,0 loop:5
+pizzicatto echo = vol:9,9,9,8,8,8,7,7,7,6,6,6,5,5,5,4,4,4,3,3,3,4,4,4,3,3,3,3,3,3,2,2,2,2,2,2,1,1,1,1,1,1,0 loop:18
+pluck = vol:6,6,5,4,3,2,1,0
+synth = vol:9,8,7,6
+vol 4 = vol:4
+vol 10 = vol:10
+bass 2 = 
+instrument 1 = 
+instrument 1 clone = 
+soft = 
+soft lead 2 = 
+soft louder = 
+vrc6 bass = 
+vrc6 flute = 
+wobbly = 
+
+[raw]
+MACRO       0    0    4    4   0 : 15 6 2 1 0 1
+MACRO       0    1   -1   -1   0 : 11 11 10 10 9 8 7 6 5 5 4 4 3 3 2 2 2 1 1 1 0
+MACRO       0    2    5    5   0 : 15 15 14 14 13 13 12 11 9 7 5 4 3 2 2 1 0
+MACRO       0    3   -1   -1   0 : 10 10 10 10 10 10 10 10 9 9 9 9 9 9 9 8 8 8 8 8 8 7 7 7 7 7 6 6 6 6
+MACRO       0    4    4    4   0 : 15 14 13 13 12 4
+MACRO       0    5    5    5   0 : 8 10 11 12 13 14 13 12 10 8 6 5 4 3 2 1 0
+MACRO       0    6   -1   -1   0 : 8 8 7 6 5 4 2 0
+MACRO       0    7   -1   -1   0 : 10 8 8 6 6 6 6 4 4 4 4 4 4 4 4 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 0
+MACRO       0    8   18   20   0 : 9 9 9 8 8 8 7 7 7 6 6 6 5 5 5 4 4 4 3 3 3 4 4 4 3 3 3 3 3 3 2 2 2 2 2 2 1 1 1 1 1 1 0
+MACRO       0    9   -1   -1   0 : 6 6 5 4 3 2 1 0
+MACRO       0   10   -1   -1   0 : 9 8 7 6
+MACRO       0   11   -1   -1   0 : 4
+MACRO       0   12   -1   -1   0 : 10
+MACRO       1    0   -1   -1   0 : 12 0 0 0 0 0 0 0
+MACRO       2    0    8   -1   0 : 0 0 0 0 0 0 0 0 0 0 1 0 -1 0 -1 1
+MACRO       2    1   32   -1   0 : 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 0 -1 -1 -1 -1 0 1 1
+MACRO       4    0   -1   -1   0 : 2
+MACRO       4    1    0   -1   0 : 1 1 1 0
+MACRO       4    2   -1   -1   0 : 1 2
+MACRO       4    3   -1   -1   0 : 0 0 1
+MACROVRC6       0    0   -1   -1   0 : 8 8 7 7 7 7 6 6 6 6 5 5 5 5 4 4 4 4 3 3 3 3 2 2 2 2 1 1
+MACROVRC6       0    1   19   19   0 : 15 15 14 13 11 10 10 10 9 9 9 8 8 8 7 7 7 6 6 6 4
+MACROVRC6       0    2   -1   -1   0 : 12 10 9 9 8 8 7 7 7 6 6 6 6 5 5 5 5 5 4 4 4
+MACROVRC6       0    3   -1   -1   0 : 8 10 11 12 12 11 11 10 10 9
+MACROVRC6       0    4    9    9   0 : 10 12 13 13 14 14 14 14 13 13 12 12 12 11 11 11 10 10 10 9 9 9 8 8 8 7 7 7 6 6 6 5 5 5 4 4 4 3 3 3 2 2 2 1
+MACROVRC6       0    5    9    9   0 : 10 11 12 13 13 13 13 12 12 11 11 11 11 10 10 10 9 9 9 8 8 8 7 7 7 6 6 6 5 5 5 4 4 4 3 3 3 2 2 2 1
+MACROVRC6       0    6   -1   -1   0 : 8 8 6 6 5 5 4 4 4 4 4 3 3 3 3 3 3 2 2 2 2 2 1 1 1 1 1 1
+MACROVRC6       0    7    5    5   0 : 5 8 12 13 13 12 13 12 11 10 9 8 7 6 5 4 3 2 1 0
+MACROVRC6       1    0   -1   -1   0 : 12 0 0 0 0 0 0 0
+MACROVRC6       2    0    8   -1   0 : 0 0 0 0 0 0 0 0 0 0 1 0 -1 0 -1 1
+MACROVRC6       4    0   -1   -1   0 : 7 5
+MACROVRC6       4    1   -1   -1   0 : 5
+MACROVRC6       4    2    0   -1   0 : 2 2 3 3 4 4 3 3
+INST2A03   0    -1  -1  -1  -1  -1 "DPCM Instrument"
+INST2A03   1     0  -1  -1  -1  -1 "Drums 1"
+INST2A03   2     1  -1  -1  -1  -1 "Drums 2"
+INST2A03   3     2   0   0  -1   0 "Flute 2"
+INST2A03   4     3  -1  -1  -1   1 "Guitar"
+INST2A03   5     4  -1  -1  -1   2 "Guitar Solo"
+INST2A03   6     5   0   1  -1  -1 "Lead 1"
+INST2A03   7     6  -1  -1  -1   3 "Noise Metal"
+INST2A03   8     7  -1  -1  -1  -1 "Noise_Symbal"
+INST2A03   9     8  -1  -1  -1  -1 "Pizzicatto Echo"
+INST2A03  10     9  -1  -1  -1  -1 "Pluck"
+INST2A03  11    10  -1  -1  -1  -1 "Synth"
+INST2A03  12    11  -1  -1  -1  -1 "Vol 4"
+INST2A03  13    12  -1  -1  -1  -1 "Vol 10"
+INSTVRC6  14     0  -1  -1  -1  -1 "Bass 2"
+INSTVRC6  15     1   0  -1  -1   0 "Instrument 1"
+INSTVRC6  16     2  -1  -1  -1   0 "Instrument 1 clone"
+INSTVRC6  17     3  -1  -1  -1  -1 "Soft"
+INSTVRC6  18     4  -1  -1  -1  -1 "soft Lead 2"
+INSTVRC6  19     5  -1  -1  -1  -1 "Soft louder"
+INSTVRC6  20     6  -1  -1  -1  -1 "VRC6 Bass"
+INSTVRC6  21     7  -1   0  -1   1 "VRC6 Flute"
+INSTVRC6  22     6  -1  -1  -1   2 "Wobbly"
+
+[dpcm]
+kick15.dmc = AA AA 5A 55 55 55 55 55 71 91 2A 09 0F B2 09 D3 2A 32 29 87 C1 8E E3 E0 7F 9C E7 FF BF EF FE 7C 4B 93 58 A5 A9 2A 6B 71 4B C7 B2 C0 70 20 08 1C 90 00 47 80 44 B0 53 41 45 54 22 AA 4A B4 A4 CA 4A 55 55 37 D5 A6 DA AD DA 76 59 B5 B5 AD 6D 57 BB 96 B4 92 2E 6D D1 1A A1 5A 95 42 29 AD AA 6A A5 5A 55 55 55 55 55 29 55 A5 52 41 29 55 2A 55 4A A5 4A A5 4A 55 49 D5 4A 55 A5 54 A5 AA 54 A9 AA AA D4 AA AA AA AA 56 55 D5 AA 6A 55 B5 AA 6A AD 5A D5 6A D5 AA 55 AB 55 B5 AA D6 AA 6A 55 B5 AA 5A 55 55 D5 AA AA AA AA 54 55 55 55 AA 2A 55 A5 AA 54 A5 AA 54 A5 AA 54 95 AA 54 95 AA 2A 55 55 95 AA AA AA 4C 55 55 55 95 5A A9 AA AA AA AA AA 54 55 55 55 95 AA AA AA AA AA AA AA AA AA AA AA AA AA AA 5A 55 55 15 B5 AA 2A AA 6A 55 54 55 D5 A8 AA AA AA A8 6A 55 51 55 45 A5 AA 8A AA 5A 55 55 55 55 AB AA AA 2A AA AA AA AA 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 AA AA 55
+kicksnare.dmc = 6A 9A AA A6 69 CA 39 F1 39 19 36 81 35 0E 40 5E 0C E0 55 44 F8 F7 FF FF FF FF FF FF FF FF FF FF FF FF 01 00 00 00 00 00 00 00 55 55 55 55 55 55 55 B5 F4 7B 45 F7 FB 6D F7 F8 FF 47 FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF 03 08 00 00 00 00 00 00 A4 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA 3A FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF 0D 01 00 00 00 00 08 80 92 07 30 CE E3 46 76 CD 11 0A AA 56 A2 AA AA AA AA AA 8A A9 AA AA AA 8E 2B CE 1F E7 DE BD ED A1 9B F1 69 74 91 E6 D2 4C C2 58 13 30 A3 0D 8A D7 C9 33 4F 6D B0 9E 14 68 C7 C2 A1 26 4A 28 CD C0 98 21 20 31 55 25 4A 33 E9 CB AC D7 79 84 7D 87 69 C9 61 39 85 B2 4C 68 29 93 11 EB 52 B6 E4 AE 8D A5 BD A3 C3 CD DA B8 E9 F8 49 58 35 35 34 52 66 3C 0C EB 52 6C D2 DD 3A 53 E5 AB 0E 2E BD 62 29 4B 2B D4 42 11 25 69 14 2C 54 33 1C D3 35 83 BE A6 69 B1 37 58 5C 47 23 9D 63 1C C7 A4 49 C6 19 69 54 E5 71 5A CB AD 67 5A 33 AF E3 37 71 8F 4D 8D 37 52 69 2C A4 09 95 AA 9C 96 BA 96 DB D6 69 5D 71 EC E4 38 AC 65 34 25 A5 49 2D 83 31 99 61 D3 64 A6 A2 69 6E 85 B3 6A 9E 66 B5 51 C7 25 2B A5 49 CC 54 98 B2 48 93 65 56 75 95 D7 D8 CB 5C 6B 56 6D 1A 73 AC 33 46 33 4D 4D 82 71 A5 B1 6A A5 39 95 E5 34 4F E3 66 9B AA 65 B3 B4 B2 4C 99 45 19 8D A9 98 A2 65 E4 9A 55 D3 26 97 56 AB E3 18 79 1C 31 4D 55 D2 8A 29 35 C6 29 95 A3 95 69 E4 39 56 2D B3 33 A7 8E 53 E6 38 CE 74 CC 14 47 15 8D 86 C9 A4 9A 72 CC 72 D5 9A B5 36 D7 6A 1C 27 CB 34 63 69 14 8B 23 CD 98 28 1B 4D A5 CC B4 9A 33 E7 AC AA 45 2D 9D 71 1C CD 98 95 A6 52 19 6B 94 A9 B2 AA 64 AA 56 AD 59 31 CD 9A 83 36 64 A5 AA 4C 19 19 CB 0C 4D 65 A9 65 55 53 41 33 D3 34 6B 6A 9A 35 25 B5 B2 4A 53 65 81 AA AA AA AC 32 55 53 55 55 44 55
+snare15.dmc = 75 17 28 52 14 82 07 30 7E FC FF FF FF FF 93 14 75 17 28 52 14 82 07 30 7E FC FF FF FF FF 93 14 60 00 00 0D 00 07 80 00 54 55 AD FF FF FF FF FF FF FF FF FF FF 7F 00 00 00 00 00 00 00 20 55 ED FB FF FF FF FF EF 1E 18 C3 06 27 5A 1F 49 B4 0C 3C 40 04 C0 0A 80 F0 D1 A9 7D DE F6 5D DF 6F F9 BE 46 7B 0B 65 82 00 00 01 02 41 80 86 BD E1 F3 E7 78 FB 54 5F BF B5 72 FD 14 46 60 00 2C 04 81 04 0C 63 00 BC FB F6 7E 58 FB B7 EF DE FB C1 E3 A6 2D 04 18 04 00 2C 00 D8 88 E8 77 B4 E3 FE FE E5 F7 9C E5 24 A9 01 8F 00 8F 43 07 EA 10 C5 82 94 5C 30 D2 B9 7D DA 7F 6B 1E 5F 38 1A C9 95 58 3E C1 24 EC 05 00 70 B8 2C F0 9D 7D B7 D7 06 F7 4F 05 E6 3A 7C EC 87 A4 D5 0C 8C 59 02 18 53 58 32 54 17 FE C6 7F BD 47 72 7E F0 0A 8C B2 51 82 C9 A0 14 63 11 71 FC 71 94 EE 9B 78 F2 3A 3A FA 78 0D BB 42 9F 8C 5C 52 4A 07 24 E4 C1 A1 36 8D 97 F8 CC 73 D0 E7 7A F0 CA 3B 16 A6 AC 42 07 16 18 A2 47 C8 A2 B4 C3 39 7D 72 E8 9F 33 1E F9 B6 C4 33 39 E6 2C 46 F3 88 32 26 8C C5 85 5C 2C B3 F4 F8 50 C7 35 93 1B FC 11 F6 99 D1 5A 60 94 C6 04 8B 30 8D CA C9 AA 6B A9 E7 B9 9C 35 C7 56 8D C3 76 C4 93 52 B2 D4 31 19 46 33 36 4D B5 CC 22 E7 56 32 DB 6A 6D 66 9B 6C 3A B2 5A 32 4C 6A A2 52 26 85 A1 AC A5 AD D9 CA BC EC 94 66 D5 8C 99 A6 59 63 34 9A 84 61 1C 4B 1A B3 6C 1A 5B 2B AB E6 34 57 95 9A D9 44 53 35 4B A5 AA 54 71 4C 46 55 AA 52 97 59 B5 6C 6A 64 B3 3A 4E 34 B3 A9 B0 AA
+
+[keydpcm]
+DPCM Instrument = 3,2=kick15.dmc,15,0
+DPCM Instrument = 3,3=kicksnare.dmc,15,0
+DPCM Instrument = 3,4=snare15.dmc,15,0
+
+[track "Title"]
+rows = 144
+speed = 1
+tempo = 150
+
+[pattern Pattern 00]
+sq1_inst = flute 2
+sq1 = G#3(13) . A#3(40) . B-3(67) . G#4(103) . A#4(121) . G-4(130) . ---
+noise_inst = drums 1
+noise = D-#(0,8) . D-#(9) . B-#(18) . D-#(27) . D-#(36) . D-#(45) . B-#(54) . D-#(63) . D-#(72) . D-#(81) . B-#(90) . D-#(99) . D-#(108) . D-#(117) . B-#(126) . D-#(135) B-#(139)
+dpcm_inst = dpcm instrument
+dpcm = D-3(0) . --- . E-3(18) . --- . D-3(45) . E-3(54) . --- . D-3(72) . --- . E-3(90) . --- . D-3(117) . E-3(126) . ---
+exp5_inst = 
+exp5 = G#3(0,F) . A#3(27) . B-3(54) . G#4(90) . A#4(108) . G-4(117) . --- . G#4(135)
+exp6_inst = pluck
+exp6 = D#3(0) . C#3(27) . D#3(54) . B-2(90) . C#3(108) . D#3(117) . --- . D-3(135)
+exp7_inst = bass 2
+exp7 = G#0(0) . G#0(9) . G#0(18) . G#0(27) . G#0(36) . G#1(45) . G#0(54) . G#0(63) . G#0(72) . G#0(81) . G#0(90) . G#0(99) . G#0(108) . G#1(117) . G#0(126) . G#0(135)
+
+[pattern Pattern 01]
+sq1_inst = flute 2
+sq1 = G#4(4) . --- . D#4(76) . E-4(85) . G#4(103) . D#4(112) . E-4(130) . ===
+sq2_inst = guitar solo
+sq2 = D#4(0,B) . C#4(27) . D#4(54) . B-4(90) . C#5(108) . A#4(117) . --- . B-4(135)
+noise_inst = drums 1
+noise = D-#(0,8) . D-#(9) . B-#(18) . D-#(27) . D-#(36) . D-#(45) . B-#(54) . D-#(63) . B-#(72) . D-#(81) . B-#(90) . D-#(99) . B-#(108) . D-#(117) . B-#(126) . B-#(135) . B-#(140)
+dpcm_inst = dpcm instrument
+dpcm = D-3(0) . --- . E-3(18) . --- . D-3(45) . E-3(54) . --- . D-3(72) . --- . E-3(90) . --- . D#3(108) . D-3(117) D-3(121) . D#3(126) . D-3(135) D-3(139)
+exp5_inst = 
+exp5 = --- . D#4(63) . E-4(72) . G#4(90) . D#4(99) . E-4(117) . === . ---
+exp6_inst = pluck
+exp6 = --- . D#3(63) . E-3(72) . G#3(90) . D#3(99) . E-3(117) . ---
+exp7_inst = bass 2
+exp7 = B-0(0) . B-0(9) . B-0(18) . B-0(27) . B-0(36) . B-1(45) . B-0(54) . B-0(63) . C#1(72) . C#1(81) . C#1(90) . C#1(99) . C#1(108) . C#2(117) . C#1(126) . C#1(135)
+
+[pattern Pattern 02]
+sq1_inst = flute 2
+sq1 = --- . G#3(13) . A#3(40) . B-3(67) . G#4(103) . G-4(121) . A#4(139)
+sq2_inst = guitar solo
+sq2 = --- . B-3(63) . C#4(72) . C#4(90) . A#3(99) . A#3(117) . ---
+noise_inst = drums 1
+noise = B-#(0,8) . D-#(27) . D-#(36) . D-#(45) . B-#(54) . D-#(63) . D-#(72) . D-#(81) . B-#(90) . D-#(99) . D-#(108) . D-#(117) . B-#(126) . D-#(135) B-#(139)
+dpcm_inst = dpcm instrument
+dpcm = D-3(0) . --- . E-3(18) . --- . D-3(36) . D-3(41) D-3(45) . E-3(54) . D-3(63) . --- . D-3(81) . E-3(90) . --- . D-3(108) . D-3(117) . D-3(122) E-3(126) . D-3(135)
+exp5_inst = 
+exp5 = G#3(0) . A#3(27) . B-3(54) . G#4(90) . G-4(108) . A#4(126)
+exp6_inst = pluck
+exp6 = B-2(0) . B-2(27) . B-2(54) . A#3(90) . B-3(108) . G-3(126)
+exp7_inst = bass 2
+exp7 = B-0(0) . B-0(9) . B-0(18) . B-0(27) . B-0(36) . B-1(45) . B-0(54) . B-0(63) . A#0(72) . A#0(81) . A#0(90) . A#0(99) . A#0(108) . A#1(117) . A#0(126) . A#1(135)
+
+[pattern Pattern 03]
+sq1_inst = flute 2
+sq1 = B-4(13) . A#4(49) . E-4(85) . D#4(103) . B-3(121) . A#3(139)
+sq2_inst = guitar solo
+sq2 = B-3(0) . C#4(27) . D#4(54) . E-4(90) . D#4(108) . G-4(126)
+noise_inst = drums 1
+noise = C-#(0) --- . C-#(9) . C-#(14) B-#(18) . C-#(27) . C-#(32) C-#(36) --- . C-#(45) . C-#(50) B-#(54) . C-#(63) . C-#(68) C-#(72) --- . C-#(81) . C-#(86) B-#(90) . C-#(99) . C-#(104) C-#(108) --- . C-#(117) . C-#(122) B-#(126) . C-#(135) . C-#(140)
+dpcm_inst = dpcm instrument
+dpcm = D-3(0) . --- . E-3(18) . --- . D-3(36) . D-3(41) D-3(45) . E-3(54) . D-3(63) . --- . D-3(81) . E-3(90) . --- . D-3(108) . D-3(117) . D-3(122) E-3(126) . D#3(135)
+exp5_inst = 
+exp5 = B-4(0) . A#4(36) . E-4(72) . D#4(90) . B-3(108) . A#3(126)
+exp6_inst = pluck
+exp6 = G#3(0) . G-3(36) . G#3(72) . B-3(90) . G#3(108) . G-3(126)
+exp7_inst = bass 2
+exp7 = B-0(0) . B-0(9) . B-0(18) . B-0(27) . C#1(36) . C#1(45) . C#1(54) . C#1(63) . B-0(72) . B-0(81) . B-0(90) . B-0(99) . A#0(108) . A#0(117) . A#0(126) . A#0(135)
+
+[pattern Pattern 04]
+sq1_inst = flute 2
+sq1 = B-4(13) . A#4(49) . G#4(85) . ===
+sq2_inst = guitar solo
+sq2 = G#4(0) . G-4(36) . G#4(72) . G-4(90) . G#4(108) . C#4(126)
+noise_inst = drums 1
+noise = C-#(0) --- . C-#(9) . C-#(14) B-#(18) . C-#(27) . C-#(32) C-#(36) --- . C-#(45) . C-#(50) B-#(54) . C-#(63) . C-#(68) C-#(72) --- . C-#(81) . C-#(86) B-#(90) . C-#(99) . C-#(104) B-#(108) . B-#(117) . A-#(126) . A-#(135)
+dpcm_inst = dpcm instrument
+dpcm = D-3(0) . --- . E-3(18) . --- . D-3(45) . E-3(54) . --- . D-3(72) . --- . E-3(90) . --- . E-3(108) E-3(112) . D-3(117) . E-3(126) . D-3(135)
+exp5_inst = 
+exp5 = B-4(0) . A#4(36) . G#4(72) . ===
+exp6_inst = pluck
+exp6 = G#3(0) . G-3(36) . G#3(72) . B-3(90) . D#4(108) . B-3(126)
+exp7_inst = bass 2
+exp7 = B-0(0) . B-0(9) . B-0(18) . B-0(27) . C#1(36) . C#1(45) . C#1(54) . C#1(63) . G#0(72) . G#0(81) . G#0(90) . G#0(99) . G#0(108) . G#0(117) . G#0(126) . G#0(135)
+
+[pattern Pattern 05]
+sq1_inst = 
+sq1 = G#2(0,F) . G#2(9) . G#2(18) . G#2(27) . G#2(36) . G#2(45) . G#2(54) . G#2(63) . G#2(72) . G#2(81) . G#2(90) . G#2(99) . G#2(108) . G#2(117) . G#2(126) . G#2(135)
+sq2_inst = guitar solo
+sq2 = G#4(0) . G-4(36) . G#4(72) --- . G#3(81) . --- D#4(90) --- . B-3(99) . --- G#4(108) . ===
+noise_inst = noise_symbal
+noise = D-#(0) . D-#(9) . C-#(18) . D-#(27) . D-#(36) . D-#(45) . C-#(54) . D-#(63) . D-#(72) . D-#(81) . C-#(90) . D-#(99) . D-#(108) . D-#(117) . C-#(126) . C-#(135)
+dpcm_inst = dpcm instrument
+dpcm = D-3(0) . --- . E-3(18) . --- . D-3(45) . E-3(54) . --- . D-3(72) . --- . E-3(90) . --- . E-3(108) E-3(112) . D-3(117) . E-3(126) . D-3(135)
+exp5_inst = 
+exp5 = --- . G#4(18) . G-4(36) . A#4(54) . G#4(72) . ---
+exp6_inst = pluck
+exp6 = --- . G#4(32,3) . G-4(50) . A#4(68) . --- G#3(90,F) . G-3(108) . A#3(126)
+exp7_inst = bass 2
+exp7 = G#0(0) . G#0(9) . G#0(18) . G#0(27) . G#0(36) . G#1(45) . G#0(54) . G#0(63) . G#0(72) . G#0(81) . G#0(90) . G#0(99) . G#0(108) . G#1(117) . G#0(126) . G#1(135)
+
+[pattern Pattern 06]
+sq1_inst = 
+sq1 = B-2(0) . B-2(9) . B-2(18) . B-2(27) . B-2(36) . B-2(45) . B-2(54) . B-2(63) . B-2(72) . B-2(81) . B-2(90) . B-2(99) . B-2(108) . B-2(117) . B-2(126) . B-2(135)
+sq2_inst = 
+sq2 = D#2(0,F) . D#2(9) . D#2(18) . D#2(27) . D#2(36) . D#2(45) . D#2(54) . D#2(63) . D#2(72) . D#2(81) . D#2(90) . D#2(99) . D#2(108) . D#2(117) . D#2(126) . D#2(135)
+noise_inst = noise_symbal
+noise = D-#(0) . D-#(9) . C-#(18) . D-#(27) . D-#(36) . D-#(45) . C-#(54) . D-#(63) . D-#(72) . D-#(81) . C-#(90) . D-#(99) . D-#(108) . D-#(117) . C-#(126) . D-#(135)
+exp5_inst = 
+exp5 = B-4(18) . A#4(36) . G-4(54) . G#4(72) . G-4(90) . E-4(108) . C#4(126)
+exp6_inst = pluck
+exp6 = G#3(0) . --- . G#4(32,3) . G-4(50) . A#4(68) . G#3(90,F) . G-3(108) . A#3(126)
+exp7_inst = bass 2
+exp7 = B-0(0) . B-0(9) . B-0(18) . B-0(27) . B-0(36) . B-1(45) . B-0(54) . B-0(63) . B-0(72) . B-0(81) . B-0(90) . B-0(99) . B-0(108) . B-1(117) . B-0(126) . B-1(135)
+
+[pattern Pattern 07]
+sq1_inst = guitar solo
+sq1 = D#3(0,9) . C#3(36) . G-3(63) . G#3(72) . A#3(90) . G-3(108) . G#3(126)
+sq2_inst = 
+sq2 = F#2(0) . F#2(9) . F#2(18) . F#2(27) . F#2(36) . F#2(45) . F#2(54) . F#2(63) . F#2(72) . F#2(81) . F#2(90) . F#2(99) . F#2(108) . F#2(117) . F#2(126) . F#2(135)
+noise_inst = noise_symbal
+noise = D-#(0) . D-#(9) . C-#(18) . D-#(27) . D-#(36) . D-#(45) . C-#(54) . D-#(63) . D-#(72) . D-#(81) . C-#(90) . D-#(99) . D-#(108) . D-#(117) . C-#(126) . D-#(135)
+exp5_inst = 
+exp5 = D#4(0) . F#4(27) . G-4(36) . G#4(63) . B-4(72) . A#4(90) . G#4(108)
+exp6_inst = pluck
+exp6 = G#3(0) . G-3(36) . B-3(72) . C#4(90) . A#3(108) . D#3(126)
+exp7_inst = bass 2
+exp7 = D#1(0) . D#1(9) . D#1(18) . D#2(27) . G-1(36) . G-1(45) . G-1(54) . G-2(63) . G#1(72) . G#2(81) . A#1(90) . A#2(99) . G-1(108) . G-2(117) . G#1(126) . G#2(135)
+
+[pattern Pattern 08]
+sq1_inst = guitar solo
+sq1 = G#3(0) . A#3(36) . G#3(72) . G-3(90) . G#3(108)
+sq2_inst = 
+sq2 = D#2(0) . G#2(9) . B-2(18) . G#2(27) . C#2(36) . G-2(45) . A#2(54) . G-2(63) . D#3(72) . G#2(81) . C#3(90) . A#2(99) . D#3(108) . G-2(117) . A#2(126) . G#2(135)
+exp5_inst = vol 10
+exp5 = --- . G#3(13) . A#3(40) . B-3(67) . G#4(103) . A#4(121) . G-4(130) . ---
+exp6_inst = pluck
+exp6 = E-3(0) . E-3(27) . G-3(36) . G#4(72) . G-4(90) . B-4(108)
+exp7_inst = bass 2
+exp7 = B-1(0) . B-1(9) . B-1(18) . B-2(27) . A#1(36) . A#1(45) . A#1(54) . A#2(63) . G#1(72) . G#1(81) . G#1(90) . G#2(99) . G#0(108) . G#0(117) . G#0(126) . G#1(135)
+
+[pattern Pattern 09]
+sq1_inst = guitar solo
+sq1 = G#3(0,F) . A#3(27) . B-3(54) . G#4(90) . A#4(108) . G-4(117) . --- . G#4(135)
+sq2_inst = 
+sq2 = B-2(0) . E-2(9) . E-2(18) . E-2(27) . A#2(36) . D#2(45) . D#2(54) . D#2(63) . G#2(72) . D#2(81) . D#2(90) . D#2(99) . D#2(108) . D#2(117) . D#2(126) . D#2(135)
+exp5_inst = vol 10
+exp5 = G#4(4) . --- . D#4(76) . E-4(85) . G#4(103) . D#4(112) . E-4(130) . ===
+exp6_inst = instrument 1 clone
+exp6 = G#0(0) . G#0(9) . G#0(18) . G#0(27) . G#0(36) . G#1(45) . G#0(54) . G#0(63) . G#0(72) . G#0(81) . G#0(90) . G#0(99) . G#0(108) . G#1(117) . G#0(126) . G#0(135)
+exp7_inst = bass 2
+exp7 = E-1(0) . E-1(9) . E-1(18) . E-1(27) . E-1(36) . E-1(45) . E-2(54) . E-1(63) . F#0(72) . F#0(81) . F#0(90) . F#0(99) . F#0(108) . F#0(117) . F#1(126) . F#0(135)
+
+[pattern Pattern 0A]
+sq1_inst = guitar solo
+sq1 = --- . D#4(63) . E-4(72) . G#4(90) . D#4(99) . E-4(117) . === . ---
+sq2 = ---
+exp5_inst = vol 10
+exp5 = --- . G#3(13) . A#3(40) . B-3(67) . G#4(103) . G-4(121) . A#4(139)
+exp6_inst = instrument 1 clone
+exp6 = B-0(0) . B-0(9) . B-0(18) . B-0(27) . B-0(36) . B-1(45) . B-0(54) . B-0(63) . C#1(72) . C#1(81) . C#1(90) . C#1(99) . C#1(108) . C#2(117) . C#1(126) . C#1(135)
+exp7_inst = bass 2
+exp7 = G#0(0) . G#0(9) . G#0(18) . G#0(27) . G#0(36) . G#1(45) . G#0(54) . G#1(63) . F#0(72) . F#0(81) . F#0(90) . F#0(99) . F#0(108) . F#0(117) . F#1(126) . F#0(135)
+
+[pattern Pattern 0B]
+sq1_inst = guitar solo
+sq1 = G#3(0) . A#3(27) . B-3(54) . G#4(90) . G-4(108) . A#4(126)
+sq2_inst = guitar solo
+sq2 = B-3(0,B) . === . C#4(72) . ===
+exp5_inst = vol 10
+exp5 = B-4(13) . C#5(49) . G#4(85) . G-4(121)
+exp6_inst = instrument 1 clone
+exp6 = B-0(0) . B-0(9) . B-0(18) . B-0(27) . C#1(36) . C#1(45) . C#1(54) . C#1(63) . B-0(72) . B-0(81) . B-0(90) . B-0(99) . A#0(108) . A#0(117) . A#0(126) . A#0(135)
+exp7_inst = bass 2
+exp7 = G#0(0) . G#0(9) . G#0(18) . G#0(27) . G#0(36) . G#0(45) . G#0(54) . G#1(63) . G#0(72) . G#0(81) . G#0(90) . G#0(99) . G#0(108) . G#0(117) . G#0(126) . G#1(135)
+
+[pattern Pattern 0C]
+sq1_inst = guitar solo
+sq1 = B-4(0) . C#5(36) . G#4(72) . G-4(108)
+sq2_inst = guitar solo
+sq2 = B-3(0,B) . === . ---
+exp5_inst = vol 10
+exp5 = G#3(13) . A#3(40) . B-3(67) . G#4(103) . A#4(121) . G-4(130) . ---
+exp6_inst = instrument 1 clone
+exp6 = B-0(0) . B-0(9) . B-0(18) . B-0(27) . C#1(36) . C#1(45) . C#1(54) . C#1(63) . G#0(72) . G#0(81) . G#0(90) . G#0(99) . G#0(108) . G#0(117) . G#0(126) . G#0(135)
+exp7_inst = bass 2
+exp7 = G-0(0) . G-0(9) . G-0(18) . G-0(27) . G-0(36) . G-0(45) . G-0(54) . G-1(63) . G-0(72) . G-0(81) . G-0(90) . G-0(99) . G-0(108) . G-0(117) . G-1(126) . G-0(135)
+
+[pattern Pattern 0D]
+sq1_inst = guitar solo
+sq1 = B-4(0) . A#4(36) . G#4(72) . ===
+sq2_inst = guitar solo
+sq2 = D#4(0,B) . === . ---
+exp5_inst = vol 10
+exp5 = B-4(13) . A#4(49) . G#4(85) . ===
+exp6_inst = pluck
+exp6 = G#2(0) . A#2(27) . B-2(54) . A#2(72) . B-2(99) . G-3(126)
+
+[pattern Pattern 0E]
+sq1_inst = guitar solo
+sq1 = G#4(0,D) . === . F#4(72) . ===
+sq2_inst = guitar solo
+sq2 = D#4(0,B) . === . ---
+exp5 = ---
+exp6_inst = pluck
+exp6 = G#3(0) . === . F#3(72) . ===
+
+[pattern Pattern 0F]
+sq1_inst = guitar solo
+sq1 = D#3(0,6) . F#3(27) . G#3(54) . D#3(72) . C#3(99) . D#3(126)
+exp5_inst = pluck
+exp5 = G#4(0,F) . === . ---
+exp6_inst = pluck
+exp6 = G#3(0) . A#3(27) . B-3(54) . G#3(72) . A#3(99) . B-3(126)
+
+[pattern Pattern 10]
+sq1_inst = guitar solo
+sq1 = D#3(0,6) . F#3(27) . G#3(54) . D#3(72) . F#3(99) . G#3(126)
+exp6_inst = pluck
+exp6 = G-3(0) . A#3(27) . B-3(54) . G-3(72) . A#3(99) . G-3(126)
+
+[pattern Pattern 11]
+sq1_inst = guitar solo
+sq1 = D#3(0,6) . G-3(27) . G-3(54) . D#3(72) . G-3(99) . D#3(126)
+exp5_inst = pluck
+exp5 = D#3(0) . F#3(27) . G#3(54) . F#3(72) . G#3(99) . A#3(126)
+
+[order]
+Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 00 * 1
+Pattern 01:Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 01:Pattern 01:Pattern 01 * 1
+Pattern 02:Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 02:Pattern 02:Pattern 02 * 1
+Pattern 03:Pattern 00:Pattern 00:Pattern 01:Pattern 01:Pattern 03:Pattern 03:Pattern 03 * 1
+Pattern 00:Pattern 00:Pattern 00:Pattern 02:Pattern 00:Pattern 00:Pattern 00:Pattern 00 * 1
+Pattern 01:Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 01:Pattern 01:Pattern 01 * 1
+Pattern 02:Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 02:Pattern 02:Pattern 02 * 1
+Pattern 04:Pattern 00:Pattern 00:Pattern 01:Pattern 01:Pattern 04:Pattern 04:Pattern 04 * 1
+Pattern 00:Pattern 01:Pattern 00:Pattern 02:Pattern 00:Pattern 00:Pattern 00:Pattern 00 * 1
+Pattern 01:Pattern 02:Pattern 00:Pattern 00:Pattern 00:Pattern 01:Pattern 01:Pattern 01 * 1
+Pattern 02:Pattern 03:Pattern 00:Pattern 00:Pattern 00:Pattern 02:Pattern 02:Pattern 02 * 1
+Pattern 03:Pattern 04:Pattern 00:Pattern 01:Pattern 01:Pattern 03:Pattern 03:Pattern 03 * 1
+Pattern 00:Pattern 01:Pattern 00:Pattern 02:Pattern 00:Pattern 00:Pattern 00:Pattern 00 * 1
+Pattern 01:Pattern 02:Pattern 00:Pattern 00:Pattern 00:Pattern 01:Pattern 01:Pattern 01 * 1
+Pattern 02:Pattern 03:Pattern 00:Pattern 00:Pattern 00:Pattern 02:Pattern 02:Pattern 02 * 1
+Pattern 04:Pattern 05:Pattern 00:Pattern 01:Pattern 01:Pattern 04:Pattern 04:Pattern 04 * 1
+Pattern 05:Pattern 06:Pattern 00:Pattern 03:Pattern 02:Pattern 05:Pattern 05:Pattern 05 * 1
+Pattern 06:Pattern 07:Pattern 00:Pattern 03:Pattern 03:Pattern 05:Pattern 06:Pattern 06 * 1
+Pattern 07:Pattern 08:Pattern 00:Pattern 03:Pattern 02:Pattern 06:Pattern 07:Pattern 07 * 1
+Pattern 08:Pattern 09:Pattern 00:Pattern 04:Pattern 03:Pattern 07:Pattern 08:Pattern 08 * 1
+Pattern 05:Pattern 06:Pattern 00:Pattern 03:Pattern 02:Pattern 05:Pattern 05:Pattern 05 * 1
+Pattern 06:Pattern 07:Pattern 00:Pattern 03:Pattern 03:Pattern 05:Pattern 06:Pattern 06 * 1
+Pattern 07:Pattern 08:Pattern 00:Pattern 03:Pattern 02:Pattern 06:Pattern 07:Pattern 07 * 1
+Pattern 08:Pattern 09:Pattern 00:Pattern 04:Pattern 03:Pattern 07:Pattern 08:Pattern 08 * 1
+Pattern 09:Pattern 0A:Pattern 00:Pattern 00:Pattern 00:Pattern 08:Pattern 09:Pattern 00 * 1
+Pattern 0A:Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 09:Pattern 0A:Pattern 01 * 1
+Pattern 0B:Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 0A:Pattern 09:Pattern 00 * 1
+Pattern 0C:Pattern 00:Pattern 00:Pattern 01:Pattern 01:Pattern 0B:Pattern 0B:Pattern 03 * 1
+Pattern 09:Pattern 00:Pattern 00:Pattern 02:Pattern 00:Pattern 0C:Pattern 09:Pattern 00 * 1
+Pattern 0A:Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 09:Pattern 0A:Pattern 01 * 1
+Pattern 0B:Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 0A:Pattern 09:Pattern 00 * 1
+Pattern 0D:Pattern 00:Pattern 00:Pattern 01:Pattern 01:Pattern 0D:Pattern 0C:Pattern 04 * 1
+Pattern 0E:Pattern 0B:Pattern 00:Pattern 05:Pattern 00:Pattern 0E:Pattern 0D:Pattern 09 * 1
+Pattern 0F:Pattern 0C:Pattern 00:Pattern 06:Pattern 00:Pattern 0F:Pattern 0E:Pattern 0A * 1
+Pattern 0E:Pattern 0B:Pattern 00:Pattern 05:Pattern 00:Pattern 10:Pattern 0D:Pattern 09 * 1
+Pattern 10:Pattern 0D:Pattern 00:Pattern 06:Pattern 04:Pattern 0F:Pattern 0F:Pattern 0B * 1
+Pattern 0E:Pattern 0B:Pattern 00:Pattern 05:Pattern 00:Pattern 11:Pattern 0D:Pattern 09 * 1
+Pattern 0F:Pattern 0C:Pattern 00:Pattern 06:Pattern 00:Pattern 0F:Pattern 0E:Pattern 0A * 1
+Pattern 0E:Pattern 0B:Pattern 00:Pattern 05:Pattern 00:Pattern 11:Pattern 0D:Pattern 09 * 1
+Pattern 11:Pattern 0E:Pattern 01:Pattern 07:Pattern 05:12:Pattern 10:Pattern 0C * 1
+
+[track "Cutscene"]
+rows = 160
+speed = 1
+tempo = 150
+
+[pattern Pattern 00]
+sq1_inst = 
+sq1 = --- . G-1(10) . G-1(20) . G-1(30) . --- . G-1(50) . G-1(60) . G-1(70) . --- . G-1(90) . G-1(100) . G-1(110) . --- . G-1(130) . G-1(140) . G-1(150)
+noise_inst = drums 1
+noise = --- . F-#(10) . E-#(20) . D-#(30) . --- . F-#(50) . E-#(60) . D-#(70) . --- . F-#(90) . E-#(100) . D-#(110) . --- . F-#(130) . E-#(140) . D-#(150)
+dpcm_inst = dpcm instrument
+dpcm = D-3(0) . ---
+exp5 = ---
+exp6_inst = pluck
+exp6 = D-3(0,3)
+exp7_inst = bass 2
+exp7 = G-0(0,1) . G-2(10) . G-2(20) . G-2(30) . G-0(40) . G-2(50) . G-2(60) . G-2(70) . G-0(80,1) . G-2(90) . G-2(100) . G-2(110) . G-0(120) . G-2(130) . G-2(140) . G-2(150)
+
+[pattern Pattern 01]
+sq1_inst = 
+sq1 = --- . D#1(10) . D#1(20) . D#1(30) . --- . D#1(50) . D#1(60) . D#1(70) . --- . D#1(90) . D#1(100) . D#1(110) . --- . D#1(130) . D#1(140) . D#1(150)
+sq2_inst = guitar solo
+sq2 = A#3(0,2)
+noise_inst = drums 1
+noise = C-#(0) . E-#(120) . --- . E-#(150) . E-#(155)
+dpcm_inst = dpcm instrument
+dpcm = E-3(120) . E-3(130) . --- . E-3(150)
+exp6_inst = pluck
+exp6 = A#2(0,3)
+exp7_inst = bass 2
+exp7 = F#0(0,1) . F#2(10) . F#2(20) . F#2(30) . F#0(40) . F#2(50) . F#2(60) . F#2(70) . F#0(80,1) . F#2(90) . F#2(100) . F#2(110) . F#0(120) . F#2(130) . F#2(140) . F#2(150)
+
+[pattern Pattern 02]
+sq1_inst = 
+sq1 = --- . D-1(10) . D-1(20) . D-1(30) . --- . D-1(50) . D-1(60) . D-1(70) . --- . D-1(90) . D-1(100) . D-1(110) . --- . D-1(130) . D-1(140) . D-1(150)
+sq2_inst = guitar solo
+sq2 = C-4(0,2)
+noise_inst = drums 1
+noise = --- . F-#(10) . E-#(20) . D-#(30) . --- . F-#(50) . E-#(60) . D-#(70) . --- . F-#(90) . E-#(100) . D-#(110) . --- . F-#(130) . E-#(140) . D-#(150)
+dpcm_inst = dpcm instrument
+dpcm = D-3(0) . --- . E-3(40) . --- . D-3(80) . --- . E-3(120) . ---
+exp5_inst = synth
+exp5 = A-3(0,3)
+exp6_inst = pluck
+exp6 = D-3(0,3) . C-3(80,B)
+exp7_inst = bass 2
+exp7 = D#1(0)
+
+[pattern Pattern 03]
+sq1 = ---
+sq2_inst = guitar solo
+sq2 = A-4(0,2)
+dpcm_inst = dpcm instrument
+dpcm = E-3(120) . --- . E-3(150)
+exp5_inst = synth
+exp5 = G#3(0,3)
+exp6_inst = pluck
+exp6 = A#2(0)
+exp7_inst = bass 2
+exp7 = D#0(0,1) . D#2(10) . D#2(20) . D#2(30) . D#0(40) . D#2(50) . D#2(60) . D#2(70) . D#0(80,1) . D#2(90) . D#2(100) . D#2(110) . D#0(120) . D#2(130) . D#2(140) . D#2(150)
+
+[pattern Pattern 04]
+sq1_inst = 
+sq1 = --- . G-1(10) . G-1(20) . G-1(30) . --- . G-1(50) . G-1(60) . G-1(70) . --- . G-1(90) . G-1(100) . G-1(110) . --- . G-1(130) . G-1(140) . G-1(150)
+sq2_inst = guitar solo
+sq2 = F#4(0,2)
+dpcm_inst = dpcm instrument
+dpcm = D-3(0) . --- . E-3(40) . --- . D-3(80) . --- . E-3(120) . --- . E-3(150)
+exp5_inst = synth
+exp5 = F#3(0,3)
+exp6_inst = pluck
+exp6 = F#2(0,3)
+exp7_inst = bass 2
+exp7 = D-0(0,1) . D-2(10) . D-2(20) . D-2(30) . D-0(40) . D-2(50) . D-2(60) . D-2(70) . D-0(80,1) . D-2(90) . D-2(100) . D-2(110) . D-0(120) . D-2(130) . D-2(140) . D-2(150)
+
+[pattern Pattern 05]
+sq1_inst = 
+sq1 = --- . A-1(10) . A-1(20) . A-1(30) . --- . A-1(50) . A-1(60) . A-1(70) . --- . A-1(90) . A-1(100) . A-1(110) . --- . A-1(130) . A-1(140) . A-1(150)
+sq2_inst = guitar solo
+sq2 = F#4(0,2) . G-4(40,7)
+dpcm_inst = dpcm instrument
+dpcm = D-3(0) . --- . E-3(40) . --- . D-3(80) . --- . E-3(120) . --- . E-3(150)
+exp5_inst = synth
+exp5 = A-3(0,3)
+exp6_inst = pluck
+exp6 = A#2(0,3)
+exp7_inst = bass 2
+exp7 = G-0(0,1) . G-2(10) . G-2(20) . G-2(30) . G-0(40) . G-2(50) . G-2(60) . G-2(70) . G-0(80,1) . G-2(90) . G-2(100) . G-2(110) . G-0(120) . G-2(130) . G-2(140) . G-2(150)
+
+[pattern Pattern 06]
+sq1_inst = 
+sq1 = --- . D#1(10) . D#1(20) . D#1(30) . --- . D#1(50) . D#1(60) . D#1(70) . --- . D#1(90) . D#1(100) . D#1(110) . --- . D#1(130) . D#1(140) . D#1(150)
+sq2 = ---
+
+[order]
+Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 00 * 1
+Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 01:Pattern 01:Pattern 00:Pattern 00 * 1
+Pattern 01:Pattern 00:Pattern 00:Pattern 00:Pattern 02:Pattern 02:Pattern 01:Pattern 00 * 2
+Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 02:Pattern 02:Pattern 00:Pattern 00 * 2
+Pattern 01:Pattern 00:Pattern 00:Pattern 00:Pattern 02:Pattern 02:Pattern 01:Pattern 00 * 1
+Pattern 02:Pattern 00:Pattern 00:Pattern 00:Pattern 02:Pattern 03:Pattern 02:Pattern 01 * 1
+Pattern 03:Pattern 00:Pattern 00:Pattern 01:Pattern 03:Pattern 04:Pattern 03:Pattern 02 * 1
+Pattern 01:Pattern 00:Pattern 00:Pattern 00:Pattern 02:Pattern 04:Pattern 01:Pattern 03 * 2
+Pattern 04:Pattern 00:Pattern 00:Pattern 00:Pattern 02:Pattern 04:Pattern 01:Pattern 00 * 2
+Pattern 01:Pattern 01:Pattern 00:Pattern 00:Pattern 02:Pattern 04:Pattern 01:Pattern 03 * 1
+Pattern 01:Pattern 02:Pattern 00:Pattern 00:Pattern 02:Pattern 04:Pattern 01:Pattern 03 * 1
+Pattern 05:Pattern 03:Pattern 00:Pattern 00:Pattern 02:Pattern 03:Pattern 04:Pattern 04 * 1
+Pattern 05:Pattern 04:Pattern 00:Pattern 00:Pattern 04:Pattern 03:Pattern 04:Pattern 04 * 1
+Pattern 00:Pattern 05:Pattern 00:Pattern 00:Pattern 02:Pattern 02:Pattern 00:Pattern 00 * 1
+Pattern 00:Pattern 06:Pattern 00:Pattern 00:Pattern 02:Pattern 02:Pattern 00:Pattern 00 * 1
+Pattern 01:Pattern 00:Pattern 00:Pattern 00:Pattern 02:Pattern 02:Pattern 01:Pattern 00 * 1
+Pattern 06:07:Pattern 01:Pattern 02:Pattern 05:Pattern 05:Pattern 05:Pattern 05 * 1
+
+[track "Subway"]
+rows = 128
+speed = 1
+tempo = 150
+
+[pattern Pattern 00]
+dpcm_inst = dpcm instrument
+dpcm = D-3(0) . --- . D-3(16) . --- . D-3(32) . --- . D-3(48) . --- . E-3(64) . D-3(72) . E-3(80) . D-3(88) . D#3(96) . D#3(104) . D#3(112) . D-3(120)
+exp6_inst = bass 2
+exp6 = D#1(0) . D#2(8) . F-1(16) . F-2(24) . F#1(32) . F#2(40) . D#1(48) . D#2(56) . G#2(64) . A-2(72) . A-2(80) . A-2(88) . A-2(96) . A-2(104) . A-2(112) . A-2(120)
+exp7_inst = bass 2
+exp7 = D#1(0) . D#2(8) . F-1(16) . F-2(24) . F#1(32) . F#2(40) . D#1(48) . D#2(56) . G#2(64) . A-2(72) . A-2(80) . A-2(88) . A-2(96) . A-2(104) . A-2(112) . A-2(120)
+
+[pattern Pattern 01]
+sq1_inst = 
+sq1 = A-2(0,F) . A-2(8) . A-2(16,B) . A-2(24,F) . A-2(32) . A-2(40,B) . A-2(48,F) . A-2(56) . A-2(64,F) . A-2(72) . A-2(80,B) . A-2(88,F) . A-2(96) . A-2(104,B) . A-2(112,F) . A-2(120)
+sq2_inst = 
+sq2 = F#2(0,F) . F#2(8) . F#2(16,B) . F#2(24,F) . F#2(32) . F#2(40,B) . F#2(48,F) . F#2(56) . F#2(64,F) . F#2(72) . F#2(80,B) . F#2(88,F) . F#2(96) . F#2(104,B) . F#2(112,F) . F#2(120)
+noise_inst = noise metal
+noise = --- . A-#(8) . D-#(16) . A-#(24) . A-#(32) . A-#(40) . D-#(48) . A-#(56) . --- . A-#(72) . D-#(80) . A-#(88) . A-#(96) . A-#(104) . D-#(112) . A-#(120)
+dpcm_inst = dpcm instrument
+dpcm = D-3(0) . --- . E-3(16) . --- . D-3(32) . --- . E-3(48) . --- . D-3(64) . --- . E-3(80) . --- . D-3(96) . --- . E-3(112) . E-3(120)
+exp5_inst = vol 10
+exp5 = C#2(0)
+exp6_inst = instrument 1 clone
+exp6 = F#0(0) . F#1(16) . F#0(24) . A-1(40) . G#1(48) . A-1(56) . F#0(64) . F#1(80) . F#0(88) . A-1(104) . G#1(112) . A-1(120)
+exp7_inst = bass 2
+exp7 = F#0(0) . F#1(16) . F#0(24) . A-1(40) . G#1(48) . A-1(56) . F#0(64) . F#1(80) . F#0(88) . A-1(104) . G#1(112) . A-1(120)
+
+[pattern Pattern 02]
+sq1_inst = 
+sq1 = G#2(0,F) . G#2(8) . G#2(16,B) . G#2(24,F) . G#2(32) . G#2(40,B) . G#2(48,F) . G#2(56) . G#2(64,F) . G#2(72) . G#2(80,B) . G#2(88,F) . G#2(96) . G#2(104,B) . G#2(112,F) . G#2(120)
+sq2_inst = 
+sq2 = D#2(0,F) . D#2(8) . D#2(16,B) . D#2(24,F) . D#2(32) . D#2(40,B) . D#2(48,F) . D#2(56) . D#2(64,F) . D#2(72) . D#2(80,B) . D#2(88,F) . D#2(96) . D#2(104,B) . D#2(112,F) . D#2(120)
+noise_inst = noise metal
+noise = --- . 9-#(8) . C-#(16) . 9-#(24) . 9-#(32) . 9-#(40) . C-#(48) . 9-#(56) . --- . 9-#(72) . C-#(80) . 9-#(88) . 9-#(96) . 9-#(104) . C-#(112) . 9-#(120)
+dpcm_inst = dpcm instrument
+dpcm = D-3(0) . --- . E-3(16) . --- . D-3(32) . --- . E-3(48) . --- . D-3(64) . --- . E-3(80) . --- . D-3(96) . E-3(104) . --- . E-3(120)
+exp5_inst = vol 10
+exp5 = B-2(0) . G#2(64)
+exp6_inst = instrument 1 clone
+exp6 = G#0(0) . G#1(16) . G#0(24) . B-1(40) . G#1(48) . B-1(56) . G#0(64) . G#1(80) . G#0(88) . B-1(104) . G#1(112) . B-1(120)
+exp7_inst = bass 2
+exp7 = G#0(0) . G#1(16) . G#0(24) . B-1(40) . G#1(48) . B-1(56) . G#0(64) . G#1(80) . G#0(88) . B-1(104) . G#1(112) . B-1(120)
+
+[pattern Pattern 03]
+sq1_inst = 
+sq1 = C#3(0,F) . C#3(8) . C#3(16,B) . C#3(24,F) . C#3(32) . C#3(40,B) . C#3(48,F) . C#3(56) . C#3(64,F) . C#3(72) . C#3(80,B) . C#3(88,F) . C#3(96) . C#3(104,B) . C#3(112,F) . C#3(120)
+sq2_inst = 
+sq2 = C#3(0,F) . C#3(8) . C#3(16,B) . C#3(24,F) . C#3(32) . C#3(40,B) . C#3(48,F) . C#3(56) . C#3(64,F) . C#3(72) . C#3(80,B) . C#3(88,F) . C#3(96) . C#3(104,B) . C#3(112,F) . C#3(120)
+noise_inst = noise metal
+noise = --- . 9-#(8) . D-#(16) . 9-#(24) . 9-#(32) . 9-#(40) . D-#(48) . 9-#(56) . D-#(64) . C-#(80) . B-#(96) . B-#(112)
+dpcm_inst = dpcm instrument
+dpcm = D-3(0) . --- . E-3(16) . --- . D-3(32) . --- . E-3(48) . --- . D-3(64) . --- . E-3(80) . --- . D-3(96) . E-3(104) . --- . E-3(120)
+exp5_inst = vol 10
+exp5 = A-2(0) . --- . C#3(112)
+exp6_inst = instrument 1 clone
+exp6 = F#0(0) . F#1(16) . F#0(24) . F#1(40) . F#0(48) . F#1(56) . F#0(64) . F#1(80) . F#0(88) . F#1(104) . F#0(112) . F#1(120)
+exp7_inst = bass 2
+exp7 = F#0(0) . F#1(16) . F#0(24) . F#1(40) . F#0(48) . F#1(56) . F#0(64) . F#1(80) . F#0(88) . F#1(104) . F#0(112) . F#1(120)
+
+[pattern Pattern 04]
+sq1_inst = 
+sq1 = B-2(0,F) . B-2(8) . B-2(16,B) . B-2(24,F) . B-2(32) . B-2(40,B) . B-2(48,F) . B-2(56) . B-2(64,F) . B-2(72) . B-2(80,B) . B-2(88,F) . B-2(96) . B-2(104,B) . B-2(112,F) . B-2(120)
+sq2_inst = 
+sq2 = F#3(0,F) . F#3(8) . F#3(16,B) . F#3(24,F) . F#3(32) . F#3(40,B) . F#3(48,F) . F#3(56) . F#3(64,F) . F#3(72) . F#3(80,B) . F#3(88,F) . F#3(96) . F#3(104,B) . F#3(112,F) . F#3(120)
+noise_inst = noise_symbal
+noise = A-#(0) . C-#(32) . D-#(40) . B-#(48) . D-#(56) . C-#(64) . D-#(72) . B-#(80) . D-#(88) . C-#(96) . D-#(104) . B-#(112) . D-#(120)
+exp5_inst = vol 10
+exp5 = D#3(0) . F#3(32) . G#3(64) . C-4(96)
+exp6_inst = instrument 1 clone
+exp6 = A-0(0) . A-1(16) . A-0(24) . A-1(40) . A-0(48) . A-1(56) . A-0(64) . A-1(80) . A-0(88) . A-1(104) . A-0(112) . A-1(120)
+exp7_inst = bass 2
+exp7 = A-0(0) . A-1(16) . A-0(24) . A-1(40) . A-0(48) . A-1(56) . A-0(64) . A-1(80) . A-0(88) . A-1(104) . A-0(112) . A-1(120)
+
+[pattern Pattern 05]
+sq1_inst = 
+sq1 = G#2(0,F) . G#2(8) . G#2(16,B) . G#2(24,F) . G#2(32) . G#2(40,B) . G#2(48,F) . G#2(56) . G#2(64,F) . G#2(72) . G#2(80,B) . G#2(88,F) . G#2(96) . G#2(104,B) . G#2(112,F) . G#2(120)
+sq2_inst = 
+sq2 = G#3(0,F) . G#3(8) . G#3(16,B) . G#3(24,F) . G#3(32) . G#3(40,B) . G#3(48,F) . G#3(56) . G#3(64,F) . G#3(72) . G#3(80,B) . G#3(88,F) . G#3(96) . G#3(104,B) . G#3(112,F) . G#3(120)
+noise_inst = noise_symbal
+noise = C-#(0) . D-#(8) . B-#(16) . D-#(24) . C-#(32) . D-#(40) . B-#(48) . D-#(56) . C-#(64) . D-#(72) . B-#(80) . D-#(88) . C-#(96) . D-#(104) . B-#(112) . D-#(120)
+exp5_inst = vol 10
+exp5 = C#4(0) . D-4(56) . C#4(64) . B-3(80) . A-3(88) . --- . F#3(104)
+exp6_inst = instrument 1 clone
+exp6 = E-0(0) . E-1(16) . E-0(24) . E-1(40) . E-0(48) . E-1(56) . E-0(64) . E-1(80) . E-0(88) . E-1(104) . E-0(112) . E-1(120)
+exp7_inst = bass 2
+exp7 = E-0(0) . E-1(16) . E-0(24) . E-1(40) . E-0(48) . E-1(56) . E-0(64) . E-1(80) . E-0(88) . E-1(104) . E-0(112) . E-1(120)
+
+[order]
+Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 00 * 1
+Pattern 01:Pattern 01:Pattern 00:Pattern 01:Pattern 01:Pattern 01:Pattern 01:Pattern 01 * 1
+Pattern 02:Pattern 02:Pattern 00:Pattern 01:Pattern 01:Pattern 02:Pattern 02:Pattern 02 * 1
+Pattern 01:Pattern 01:Pattern 00:Pattern 02:Pattern 01:Pattern 03:Pattern 01:Pattern 01 * 1
+Pattern 02:Pattern 02:Pattern 00:Pattern 02:Pattern 02:Pattern 04:Pattern 02:Pattern 02 * 1
+Pattern 01:Pattern 01:Pattern 00:Pattern 01:Pattern 01:Pattern 05:Pattern 01:Pattern 01 * 1
+Pattern 02:Pattern 02:Pattern 00:Pattern 01:Pattern 01:06:Pattern 02:Pattern 02 * 1
+Pattern 01:Pattern 01:Pattern 00:Pattern 02:Pattern 01:07:Pattern 01:Pattern 01 * 1
+Pattern 02:Pattern 02:Pattern 00:Pattern 02:Pattern 02:08:Pattern 02:Pattern 02 * 1
+Pattern 01:Pattern 01:Pattern 00:Pattern 01:Pattern 01:09:Pattern 01:Pattern 01 * 1
+Pattern 02:Pattern 02:Pattern 00:Pattern 01:Pattern 01:Pattern 02:Pattern 02:Pattern 02 * 1
+Pattern 01:Pattern 01:Pattern 00:Pattern 02:Pattern 01:Pattern 03:Pattern 01:Pattern 01 * 1
+Pattern 02:Pattern 02:Pattern 00:Pattern 02:Pattern 02:Pattern 04:Pattern 02:Pattern 02 * 1
+Pattern 01:Pattern 01:Pattern 00:Pattern 01:Pattern 01:Pattern 05:Pattern 01:Pattern 01 * 1
+Pattern 02:Pattern 02:Pattern 00:Pattern 01:Pattern 01:06:Pattern 02:Pattern 02 * 1
+Pattern 01:Pattern 01:Pattern 00:Pattern 02:Pattern 01:07:Pattern 01:Pattern 01 * 1
+Pattern 02:Pattern 02:Pattern 00:Pattern 03:Pattern 02:0A:Pattern 02:Pattern 02 * 1
+Pattern 01:Pattern 03:Pattern 00:Pattern 04:Pattern 01:0B:Pattern 03:Pattern 03 * 1
+Pattern 03:Pattern 04:Pattern 00:Pattern 05:Pattern 01:0C:Pattern 04:Pattern 04 * 1
+Pattern 04:Pattern 05:Pattern 00:Pattern 05:Pattern 01:0D:Pattern 05:Pattern 05 * 1
+Pattern 02:Pattern 03:Pattern 00:Pattern 05:Pattern 02:0E:06:06 * 1
+Pattern 01:Pattern 03:Pattern 00:Pattern 05:Pattern 01:0F:Pattern 03:Pattern 03 * 1
+Pattern 03:Pattern 04:Pattern 00:Pattern 05:Pattern 01:10:Pattern 04:Pattern 04 * 1
+Pattern 04:06:Pattern 00:Pattern 05:Pattern 01:11:Pattern 05:Pattern 05 * 1
+Pattern 02:Pattern 03:Pattern 00:06:Pattern 02:12:06:06 * 1
+Pattern 01:Pattern 03:Pattern 00:Pattern 04:Pattern 01:0B:Pattern 03:Pattern 03 * 1
+Pattern 03:Pattern 04:Pattern 00:Pattern 05:Pattern 01:0C:Pattern 04:Pattern 04 * 1
+Pattern 04:Pattern 05:Pattern 00:Pattern 05:Pattern 01:0D:Pattern 05:Pattern 05 * 1
+Pattern 02:Pattern 03:Pattern 00:Pattern 05:Pattern 02:0E:06:06 * 1
+Pattern 01:Pattern 03:Pattern 00:Pattern 05:Pattern 01:0F:Pattern 03:Pattern 03 * 1
+Pattern 03:Pattern 04:Pattern 00:Pattern 05:Pattern 01:10:Pattern 04:Pattern 04 * 1
+Pattern 04:06:Pattern 00:Pattern 05:Pattern 01:11:Pattern 05:Pattern 05 * 1
+Pattern 05:07:Pattern 01:07:Pattern 03:13:07:07 * 1
+
+[track "City"]
+rows = 96
+speed = 1
+tempo = 150
+
+[pattern Pattern 00]
+exp6_inst = bass 2
+exp6 = C-1(0) . C-2(12) . A#1(24) . C-2(30) . C-1(42) . C-2(60) . A#1(72) . C-2(78) . C-1(84)
+
+[pattern Pattern 01]
+sq1_inst = 
+sq1 = --- . G-3(12) . --- . G-3(24) . G-3(30) . --- . G-3(42) . --- . G-3(54) . G-3(60) . G-3(66) . --- . G-3(84)
+sq2_inst = 
+sq2 = --- . D#3(12) . --- . D#3(24) . D#3(30) . --- . D#3(42) . --- . D#3(54) . D#3(60) . D#3(66) . --- . D#3(84)
+noise_inst = drums 1
+noise = E-#(0,8) . --- . F-#(12) . --- . F-#(36) . --- . F-#(60) . --- . F-#(84) . ---
+dpcm_inst = dpcm instrument
+dpcm = D-3(0) . --- . E-3(24) . --- . D-3(48) . --- . E-3(72) . ---
+exp5_inst = vol 10
+exp5 = A#3(0) . C-4(24) . D-4(48) . D#4(72)
+exp6_inst = instrument 1 clone
+exp6 = C-1(0) . C-2(12) . A#1(24) . C-2(30) . C-1(42) . C-2(60) . A#1(72) . C-2(78) . C-1(84)
+exp7_inst = bass 2
+exp7 = C-1(0) . C-2(12) . A#1(24) . C-2(30) . C-1(42) . C-2(60) . A#1(72) . C-2(78) . C-1(84)
+
+[pattern Pattern 02]
+sq1_inst = 
+sq1 = --- . A#3(12) . --- . A#3(24) . A#3(30) . --- . A#3(42) . --- . A#3(54) . A#3(60) . A#3(66) . --- . A#3(84)
+sq2_inst = 
+sq2 = --- . G-3(12) . --- . G-3(24) . G-3(30) . --- . G-3(42) . --- . G-3(54) . G-3(60) . G-3(66) . --- . G-3(84)
+noise_inst = drums 1
+noise = --- . E-#(6) . D-#(12) . D-#(18) . --- . E-#(30) . D-#(36) . D-#(42) . --- . E-#(54) . D-#(60) . D-#(66) . --- . E-#(78) . D-#(84) . D-#(90)
+dpcm_inst = dpcm instrument
+dpcm = D-3(0) . --- . D-3(24) . --- . D-3(48) . --- . D-3(72) . ---
+exp5_inst = vol 10
+exp5 = D-4(0) . ===
+exp6_inst = instrument 1 clone
+exp6 = C-1(0) . C-2(12) . A#1(24) . C-2(30) . C-1(42) . C-2(60) . A#1(72) . C-2(78) . A#0(84) . B-0(90)
+exp7_inst = bass 2
+exp7 = C-1(0) . C-2(12) . A#1(24) . C-2(30) . C-1(42) . C-2(60) . A#1(72) . C-2(78) . A#0(84) . B-0(90)
+
+[pattern Pattern 03]
+sq1 = ---
+sq2 = ---
+noise_inst = drums 1
+noise = 1-#(0,8) . E-#(6) . D-#(12) . D-#(18) . D-#(24) . E-#(30) . D-#(36) . D-#(42) . 1-#(48) . E-#(54) . D-#(60) . D-#(66) . D-#(72) . E-#(78) . D-#(84) . D-#(90)
+dpcm_inst = dpcm instrument
+dpcm = D-3(0) . --- . E-3(24) . --- . D-3(48) . --- . D-3(72) . ---
+exp5 = ---
+exp6_inst = instrument 1 clone
+exp6 = C-1(0) . C-2(12) . A#1(24) . C-2(30) . C-1(42) . C-2(60) . A#1(72) . C-2(78) . A#0(84) . A#0(90)
+exp7_inst = bass 2
+exp7 = C-1(0) . C-2(12) . A#1(24) . C-2(30) . C-1(42) . C-2(60) . A#1(72) . C-2(78) . A#0(84) . A#0(90)
+
+[pattern Pattern 04]
+sq1_inst = 
+sq1 = --- . G-3(12) . --- . G-3(24) . G-3(30) . --- . G-3(42) . --- . G-3(54) . G-3(60) . G-3(66) . --- . G-3(84)
+sq2_inst = 
+sq2 = --- . D#3(12) . --- . D#3(24) . D#3(30) . --- . D#3(42) . --- . D#3(54) . D#3(60) . D#3(66) . --- . D#3(84)
+noise_inst = noise_symbal
+noise = C-#(0)
+dpcm_inst = dpcm instrument
+dpcm = D-3(0) . --- . E-3(24) . --- . D-3(48) . --- . E-3(72) . ---
+exp5_inst = vol 10
+exp5 = --- . D-3(72)
+exp6_inst = vol 10
+exp6 = G-3(0,3) . ===
+exp7_inst = bass 2
+exp7 = D#1(0) . D#2(12) . D#1(24) . D#1(30) . D#1(42) . D#2(60) . D#1(72) . D#1(78) . D#2(84)
+
+[order]
+Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 00 * 1
+Pattern 00:Pattern 00:Pattern 00:Pattern 01:Pattern 00:Pattern 00:Pattern 00:Pattern 00 * 1
+Pattern 00:Pattern 00:Pattern 00:Pattern 02:Pattern 01:Pattern 00:Pattern 01:Pattern 01 * 1
+Pattern 00:Pattern 00:Pattern 00:Pattern 02:Pattern 01:Pattern 00:Pattern 02:Pattern 02 * 1
+Pattern 01:Pattern 01:Pattern 00:Pattern 02:Pattern 01:Pattern 00:Pattern 01:Pattern 01 * 1
+Pattern 01:Pattern 01:Pattern 00:Pattern 02:Pattern 01:Pattern 00:Pattern 03:Pattern 03 * 1
+Pattern 01:Pattern 01:Pattern 00:Pattern 02:Pattern 01:Pattern 00:Pattern 01:Pattern 01 * 1
+Pattern 01:Pattern 01:Pattern 00:Pattern 02:Pattern 01:Pattern 00:Pattern 02:Pattern 02 * 1
+Pattern 01:Pattern 01:Pattern 00:Pattern 03:Pattern 01:Pattern 00:Pattern 01:Pattern 01 * 1
+Pattern 01:Pattern 01:Pattern 00:Pattern 03:Pattern 01:Pattern 00:Pattern 03:Pattern 03 * 1
+Pattern 01:Pattern 01:Pattern 00:Pattern 03:Pattern 01:Pattern 00:Pattern 01:Pattern 01 * 1
+Pattern 01:Pattern 01:Pattern 00:Pattern 03:Pattern 01:Pattern 01:Pattern 02:Pattern 02 * 1
+Pattern 01:Pattern 01:Pattern 00:Pattern 04:Pattern 02:Pattern 02:Pattern 04:Pattern 04 * 1
+Pattern 01:Pattern 01:Pattern 00:05:Pattern 02:Pattern 03:05:Pattern 04 * 1
+Pattern 01:Pattern 01:Pattern 00:06:Pattern 01:Pattern 00:05:Pattern 04 * 1
+Pattern 01:Pattern 01:Pattern 00:07:Pattern 01:Pattern 04:05:Pattern 04 * 1
+Pattern 01:Pattern 01:Pattern 00:08:Pattern 01:05:06:05 * 1
+Pattern 01:Pattern 01:Pattern 00:09:Pattern 01:06:06:05 * 1
+Pattern 01:Pattern 01:Pattern 00:09:Pattern 01:07:05:Pattern 04 * 1
+Pattern 01:Pattern 01:Pattern 00:09:Pattern 01:06:05:Pattern 04 * 1
+Pattern 02:Pattern 02:Pattern 00:09:Pattern 01:05:07:06 * 1
+Pattern 02:Pattern 02:Pattern 00:09:Pattern 01:08:07:06 * 1
+Pattern 02:Pattern 02:Pattern 00:09:Pattern 01:09:06:05 * 1
+Pattern 02:Pattern 02:Pattern 00:09:Pattern 01:0A:06:05 * 1
+Pattern 01:Pattern 01:Pattern 00:09:Pattern 01:05:06:05 * 1
+Pattern 01:Pattern 01:Pattern 00:09:Pattern 01:06:06:05 * 1
+Pattern 01:Pattern 01:Pattern 00:09:Pattern 01:07:05:Pattern 04 * 1
+Pattern 01:Pattern 01:Pattern 00:09:Pattern 01:06:05:Pattern 04 * 1
+Pattern 02:Pattern 02:Pattern 00:09:Pattern 01:05:07:06 * 1
+Pattern 03:Pattern 03:Pattern 00:0A:Pattern 03:0B:08:07 * 1
+Pattern 02:Pattern 02:Pattern 00:0B:Pattern 01:09:09:05 * 1
+Pattern 02:Pattern 02:Pattern 00:09:Pattern 01:0C:06:05 * 1
+Pattern 02:Pattern 02:Pattern 00:09:Pattern 01:0D:06:05 * 1
+Pattern 02:Pattern 02:Pattern 00:09:Pattern 01:0E:06:05 * 1
+Pattern 01:Pattern 01:Pattern 00:09:Pattern 01:0F:0A:08 * 1
+Pattern 01:Pattern 01:Pattern 00:09:Pattern 01:10:0A:08 * 1
+Pattern 01:Pattern 01:Pattern 00:0B:Pattern 01:11:0B:09 * 1
+Pattern 01:Pattern 01:Pattern 00:09:Pattern 01:12:0B:09 * 1
+Pattern 01:Pattern 01:Pattern 00:09:Pattern 01:13:0A:08 * 1
+Pattern 01:Pattern 01:Pattern 00:09:Pattern 01:14:0A:08 * 1
+Pattern 01:Pattern 01:Pattern 00:09:Pattern 01:15:0B:09 * 1
+Pattern 01:Pattern 01:Pattern 00:09:Pattern 01:16:0B:09 * 1
+Pattern 01:Pattern 01:Pattern 00:09:Pattern 01:17:0A:08 * 1
+Pattern 04:Pattern 04:Pattern 01:0C:Pattern 04:18:0C:0A * 1
+
+[track "Boss 1"]
+rows = 128
+speed = 1
+tempo = 150
+
+[pattern Pattern 00]
+noise_inst = noise_symbal
+noise = E-#(0,8) . F-#(8) . C-#(16) . F-#(24) . E-#(32) . F-#(40) . C-#(48) . F-#(56) . E-#(64) . F-#(72) . C-#(80) . F-#(88) . E-#(96) . C-#(112)
+dpcm_inst = dpcm instrument
+dpcm = E-3(96) . D-3(104) . E-3(112) . D-3(120)
+exp6_inst = pluck
+exp6 = G#0(0) . A#0(8) . B-0(16) . A#0(24) . B-0(32) . C#1(40) . B-0(48) . C#1(56) . D#1(64) . C#1(72) . D#1(80) . E-1(88) . G-1(96) . D#1(104) . A#1(112) . G-1(120)
+exp7_inst = bass 2
+exp7 = G#0(0) . A#0(8) . B-0(16) . A#0(24) . B-0(32) . C#1(40) . B-0(48) . C#1(56) . D#1(64) . C#1(72) . D#1(80) . E-1(88) . G-1(96) . D#1(104) . A#1(112) . G-1(120)
+
+[pattern Pattern 01]
+sq1_inst = drums 1
+sq1 = B-2(0,A) . B-2(8) . B-2(16) . B-2(24) . B-2(32) . B-2(40) . B-2(48) . B-2(56) . B-2(64) . B-2(72) . B-2(80) . B-2(88) . B-2(96) . B-2(104) . B-2(112) . B-2(120)
+sq2 = G#2(0,A) . G#2(8) . G#2(16) . G#2(24) . G#2(32) . G#2(40) . G#2(48) . G#2(56) . G#2(64) . G#2(72) . G#2(80) . G#2(88) . G#2(96) . G#2(104) . G#2(112) . G#2(120)
+noise_inst = noise_symbal
+noise = E-#(0) . F-#(8) . C-#(16) . F-#(24) . E-#(32) . F-#(40) . C-#(48) . F-#(56) . E-#(64) . F-#(72) . C-#(80) . F-#(88) . E-#(96) . F-#(104) . C-#(112) . F-#(120)
+dpcm_inst = dpcm instrument
+dpcm = D-3(0) . --- . E-3(16) . D-3(24) . --- . D-3(40) . E-3(48) . D-3(56) . --- . D-3(72) . E-3(80) . D-3(88) . D-3(96) . D-3(104) . E-3(112) . ---
+exp5_inst = vol 4
+exp5 = G#3(0) . D#3(32) . B-3(64) . G-3(96)
+exp6_inst = bass 2
+exp6 = G#1(0) . G#0(8) . G#0(16) . A#1(24) . G#0(32) . G#0(40) . G-1(48) . G#0(56) . G#1(64) . G#0(72) . G#0(80) . A#1(88) . G#0(96) . G#0(104) . A#1(112) . B-1(120)
+exp7_inst = bass 2
+exp7 = G#1(0) . G#0(8) . G#0(16) . A#1(24) . G#0(32) . G#0(40) . G-1(48) . G#0(56) . G#1(64) . G#0(72) . G#0(80) . A#1(88) . G#0(96) . G#0(104) . A#1(112) . B-1(120)
+
+[pattern Pattern 02]
+sq1_inst = drums 1
+sq1 = E-3(0) . E-3(8) . E-3(16) . E-3(24) . E-3(32) . E-3(40) . E-3(48) . E-3(56) . D#3(64) . D#3(72) . D#3(80) . D#3(88) . D#3(96) . D#3(104) . D#3(112) . D#3(120)
+sq2 = C#3(0) . C#3(8) . C#3(16) . C#3(24) . C#3(32) . C#3(40) . C#3(48) . C#3(56) . A#2(64) . A#2(72) . A#2(80) . A#2(88) . A#2(96) . A#2(104) . A#2(112) . A#2(120)
+noise_inst = noise_symbal
+noise = D-#(0) . E-#(8) . A-#(16) . E-#(24) . D-#(32) . E-#(40) . A-#(48) . E-#(56) . D-#(64) . E-#(72) . A-#(80) . E-#(88) . D-#(96) . E-#(104) . A-#(112) . E-#(120)
+dpcm_inst = dpcm instrument
+dpcm = D-3(0) . --- . E-3(16) . D-3(24) . --- . E-3(48) . --- . D-3(64) . E-3(72) . D-3(80) . D-3(88) . E-3(96) . D-3(104) . E-3(112) . E-3(120)
+exp5_inst = vol 4
+exp5 = G#3(0) . === . --- . G#2(104) . B-2(112) . D#3(120)
+exp6_inst = bass 2
+exp6 = C#2(0) . C#1(8) . C#1(16) . C#2(24) . C#1(32) . C#1(40) . C#2(48) . B-1(56) . A#1(64) . A#0(72) . A#0(80) . A#1(88) . A#0(96) . A#0(104) . A#1(112) . B-1(120)
+exp7_inst = bass 2
+exp7 = C#2(0) . C#1(8) . C#1(16) . C#2(24) . C#1(32) . C#1(40) . C#2(48) . B-1(56) . A#1(64) . A#0(72) . A#0(80) . A#1(88) . A#0(96) . A#0(104) . A#1(112) . B-1(120)
+
+[pattern Pattern 03]
+sq1_inst = drums 1
+sq1 = B-2(0) . B-2(8) . B-2(16) . B-2(24) . B-2(32) . B-2(40) . B-2(48) . B-2(56) . B-2(64) . B-2(72) . B-2(80) . B-2(88) . B-2(96) . B-2(104) . B-2(112) . B-2(120)
+sq2_inst = drums 2
+sq2 = G#2(0) . G#2(8) . G#2(16) . G#2(24) . G#2(32) . G#2(40) . G#2(48) . G#2(56) . G-2(64) . G-2(72) . G-2(80) . G-2(88) . G-2(96) . G-2(104) . A#2(112) . A#2(120)
+noise_inst = noise_symbal
+noise = D-#(0) . E-#(8) . A-#(16) . E-#(24) . D-#(32) . E-#(40) . A-#(48) . E-#(56) . D-#(64) . E-#(72) . A-#(80) . E-#(88) . A-#(96) . E-#(104) . A-#(112) . A-#(120)
+dpcm_inst = dpcm instrument
+dpcm = D-3(0) . --- . E-3(16) . D-3(24) . --- . D-3(40) . E-3(48) . --- . D-3(64) . --- . E-3(80) . D-3(88) . --- . D-3(104) . E-3(112) . D-3(120)
+exp5_inst = vol 4
+exp5 = E-3(0) . C#3(24) . G#3(48) . A#2(64) . A#2(96) . A#2(112)
+exp6_inst = bass 2
+exp6 = G#1(0) . G#0(8) . G#0(16) . A#1(24) . G#0(32) . G#0(40) . G-1(48) . G#0(56) . G#1(64) . G#0(72) . G#0(80) . A#1(88) . G#0(96) . G#0(104) . G#1(112) . G#0(120)
+exp7_inst = bass 2
+exp7 = G#1(0) . G#0(8) . G#0(16) . A#1(24) . G#0(32) . G#0(40) . G-1(48) . G#0(56) . G#1(64) . G#0(72) . G#0(80) . A#1(88) . G#0(96) . G#0(104) . G#1(112) . G#0(120)
+
+[pattern Pattern 04]
+sq1_inst = drums 2
+sq1 = E-2(0) . E-2(8) . E-2(16) . E-2(24) . E-2(32) . E-2(40) . E-2(48) . E-2(56) . D#2(64) . D#2(72) . D#2(80) . D#2(88) . D#2(96) . D#2(104) . G-2(112) . G-2(120)
+sq2_inst = drums 2
+sq2 = B-2(0) . B-2(8) . B-2(16) . B-2(24) . B-2(32) . B-2(40) . B-2(48) . B-2(56) . D#3(64) . D#3(72) . D#3(80) . D#3(88) . D#3(96) . D#3(104) . D#3(112) . D#3(120)
+noise_inst = noise_symbal
+noise = D-#(0) . E-#(8) . A-#(16) . E-#(24) . D-#(32) . E-#(40) . A-#(48) . E-#(56) . D-#(64) . E-#(72) . A-#(80) . E-#(88) . A-#(96) . E-#(104) . A-#(112) . A-#(120)
+dpcm_inst = dpcm instrument
+dpcm = D-3(0) . --- . E-3(16) . D-3(24) . --- . D-3(40) . E-3(48) . --- . D-3(64) . --- . E-3(80) . D-3(88) . E-3(96) . D-3(104) . E-3(112) . E-3(120)
+exp5_inst = vol 4
+exp5 = B-2(0) . === . --- . G#2(96) . B-2(104) . D#3(112) . G-3(120)
+exp6_inst = bass 2
+exp6 = E-1(0) . E-0(8) . E-0(16) . F#1(24) . E-0(32) . E-0(40) . G#1(48) . E-0(56) . D#1(64) . D#0(72) . D#0(80) . F#1(88) . D#0(96) . D#0(104) . G-1(112) . D#0(120)
+exp7_inst = bass 2
+exp7 = E-1(0) . E-0(8) . E-0(16) . F#1(24) . E-0(32) . E-0(40) . G#1(48) . E-0(56) . D#1(64) . D#0(72) . D#0(80) . F#1(88) . D#0(96) . D#0(104) . G-1(112) . D#0(120)
+
+[pattern Pattern 05]
+sq1_inst = drums 2
+sq1 = G#2(0) . G#2(8) . G#2(16) . G#2(24) . G#2(32) . G#2(40) . G#2(48) . G#2(56) . B-2(64) . B-2(72) . B-2(80) . B-2(88) . B-2(96) . B-2(104) . B-2(112) . B-2(120)
+sq2_inst = drums 2
+sq2 = E-3(0) . E-3(8) . E-3(16) . E-3(24) . E-3(32) . E-3(40) . E-3(48) . E-3(56) . A#2(64) . A#2(72) . A#2(80) . A#2(88) . A#2(96) . A#2(104) . A#2(112) . A#2(120)
+dpcm_inst = dpcm instrument
+dpcm = D-3(0) . --- . E-3(16) . D-3(24) . --- . D-3(40) . E-3(48) . --- . D-3(64) . --- . E-3(80) . D-3(88) . E-3(96) . D-3(104) . E-3(112) . E-3(120)
+exp5_inst = vol 4
+exp5 = G#3(0) . D#3(32) . B-3(64) . G-3(96)
+exp6_inst = bass 2
+exp6 = G#1(0) . G#0(8) . G#0(16) . A#1(24) . G#0(32) . G#0(40) . B-1(48) . G#0(56) . G#1(64) . G#0(72) . G#0(80) . A#1(88) . G#0(96) . G#0(104) . B-1(112) . G#0(120)
+exp7_inst = bass 2
+exp7 = G#1(0) . G#0(8) . G#0(16) . A#1(24) . G#0(32) . G#0(40) . B-1(48) . G#0(56) . G#1(64) . G#0(72) . G#0(80) . A#1(88) . G#0(96) . G#0(104) . B-1(112) . G#0(120)
+
+[pattern Pattern 06]
+sq1_inst = drums 2
+sq1 = G#2(0) . G#2(8) . G#2(16) . G#2(24) . G#2(32) . G#2(40) . G#2(48) . G#2(56) . D#2(64) . D#2(72) . D#2(80) . D#2(88) . D#2(96) . D#2(104) . D#2(112) . D#2(120)
+sq2_inst = drums 2
+sq2 = B-2(0) . B-2(8) . B-2(16) . B-2(24) . B-2(32) . B-2(40) . B-2(48) . B-2(56) . B-2(64) . B-2(72) . B-2(80) . B-2(88) . B-2(96) . B-2(104) . B-2(112) . B-2(120)
+exp5_inst = vol 4
+exp5 = B-2(0) . === . --- . G#2(96) . B-2(104) . D#3(112) . G-3(120)
+exp6_inst = bass 2
+exp6 = E-1(0) . E-0(8) . E-0(16) . F#1(24) . E-0(32) . E-0(40) . G#1(48) . E-0(56) . G-1(64) . A#0(72) . A#0(80) . G#1(88) . A#0(96) . A#0(104) . A#1(112) . A#0(120)
+exp7_inst = bass 2
+exp7 = E-1(0) . E-0(8) . E-0(16) . F#1(24) . E-0(32) . E-0(40) . G#1(48) . E-0(56) . G-1(64) . A#0(72) . A#0(80) . G#1(88) . A#0(96) . A#0(104) . A#1(112) . A#0(120)
+
+[pattern Pattern 07]
+sq1_inst = drums 2
+sq1 = G#1(0) . G#1(8) . G#1(16) . G#1(24) . G#1(32) . G#1(40) . G#1(48) . G#1(56) . G#1(64) . G#1(72) . G#1(80) . G#1(88) . G#1(96) . G#1(104) . G#1(112) . G#1(120)
+sq2_inst = drums 2
+sq2 = B-1(0) . B-1(8) . B-1(16) . B-1(24) . B-1(32) . B-1(40) . B-1(48) . B-1(56) . G-2(64) . G-2(72) . G-2(80) . G-2(88) . G-2(96) . G-2(104) . G-2(112) . G-2(120)
+exp5_inst = vol 4
+exp5 = G#3(0) . B-3(24) . G-3(64) . A#3(88)
+exp6_inst = bass 2
+exp6 = B-1(0) . B-0(8) . B-0(16) . B-1(24) . B-0(32) . B-0(40) . C#2(48) . B-0(56) . D#2(64) . D#1(72) . D#1(80) . C#2(88) . D#1(96) . D#1(104) . A#1(112) . D#1(120)
+exp7_inst = bass 2
+exp7 = B-1(0) . B-0(8) . B-0(16) . B-1(24) . B-0(32) . B-0(40) . C#2(48) . B-0(56) . D#2(64) . D#1(72) . D#1(80) . C#2(88) . D#1(96) . D#1(104) . A#1(112) . D#1(120)
+
+[pattern Pattern 08]
+sq1_inst = drums 2
+sq1 = E-2(0) . E-2(8) . E-2(16) . E-2(24) . E-2(32) . E-2(40) . E-2(48) . E-2(56) . A#2(64) . A#2(72) . A#2(80) . A#2(88) . A#2(96) . A#2(104) . A#2(112) . A#2(120)
+sq2_inst = drums 2
+sq2 = F#2(0) . F#2(8) . F#2(16) . F#2(24) . F#2(32) . F#2(40) . F#2(48) . F#2(56) . G-2(64) . G-2(72) . G-2(80) . G-2(88) . G-2(96) . G-2(104) . G-2(112) . G-2(120)
+exp5_inst = vol 4
+exp5 = G#2(0) . B-2(8) . D#3(16) . G#3(24) . B-3(48) . G#3(64) . B-3(72) . D#4(80) . G-4(88) . G#4(112)
+exp6_inst = bass 2
+exp6 = G#1(0) . G#0(8) . G#0(16) . A#1(24) . A#0(32) . A#0(40) . B-1(48) . B-0(56) . G#1(64) . G#0(72) . G#0(80) . A#1(88) . A#0(96) . A#0(104) . D#1(112) . D#0(120)
+exp7_inst = bass 2
+exp7 = G#1(0) . G#0(8) . G#0(16) . A#1(24) . A#0(32) . A#0(40) . B-1(48) . B-0(56) . G#1(64) . G#0(72) . G#0(80) . A#1(88) . A#0(96) . A#0(104) . D#1(112) . D#0(120)
+
+[pattern Pattern 09]
+sq1_inst = drums 2
+sq1 = B-2(0) . B-2(8) . B-2(16) . B-2(24) . B-2(32) . B-2(40) . B-2(48) . B-2(56) . D#3(64) . D#3(72) . D#3(80) . D#3(88) . D#3(96) . D#3(104) . D#3(112) . D#3(120)
+sq2_inst = drums 2
+sq2 = B-2(0) . B-2(8) . B-2(16) . B-2(24) . B-2(32) . B-2(40) . B-2(48) . B-2(56) . A#2(64) . A#2(72) . A#2(80) . A#2(88) . A#2(96) . A#2(104) . A#2(112) . A#2(120)
+exp5_inst = vol 4
+exp5 = B-4(0) . E-4(16) . F#4(24) . G#4(48) . G-4(64) . D#4(88) . A#3(112)
+exp6_inst = bass 2
+exp6 = G#1(0) . G#0(8) . G#0(16) . G#1(24) . G#0(32) . G#0(40) . G-1(48) . G#0(56) . G#1(64) . G#0(72) . G#0(80) . G#1(88) . G#0(96) . G#0(104) . G#1(112) . G#0(120)
+exp7_inst = bass 2
+exp7 = G#1(0) . G#0(8) . G#0(16) . G#1(24) . G#0(32) . G#0(40) . G-1(48) . G#0(56) . G#1(64) . G#0(72) . G#0(80) . G#1(88) . G#0(96) . G#0(104) . G#1(112) . G#0(120)
+
+[pattern Pattern 0A]
+sq1_inst = drums 2
+sq1 = E-3(0) . E-3(8) . E-3(16) . E-3(24) . E-3(32) . E-3(40) . E-3(48) . E-3(56) . D#3(64) . D#3(72) . D#3(80) . D#3(88) . D#3(96) . D#3(104) . D#3(112) . D#3(120)
+sq2_inst = drums 2
+sq2 = D#2(0) . D#2(8) . D#2(16) . F#2(24) . F#2(32) . F#2(40) . G#2(48) . G#2(56) . D#2(64) . D#2(72) . D#2(80) . F#2(88) . F#2(96) . F#2(104) . G#2(112) . G#2(120)
+exp5_inst = vol 4
+exp5 = G#3(0) . B-2(8) . D#3(16) . G-3(24) . G#3(48) . A#3(64) . G-3(80) . G#3(88) . ===
+exp6_inst = vol 4
+exp6 = B-3(0,9) . G#3(32) . D#4(64) . A#3(96)
+exp7_inst = bass 2
+exp7 = C#2(0) . C#1(8) . C#1(16) . C#2(24) . C#1(32) . C#1(40) . C#2(48) . C#1(56) . D#2(64) . D#1(72) . D#1(80) . D#2(88) . D#1(96) . D#1(104) . D#2(112) . D#1(120)
+
+[pattern Pattern 0B]
+sq1_inst = drums 2
+sq1 = G#2(0) . G#2(8) . G#2(16) . A#2(24) . A#2(32) . A#2(40) . B-2(48) . B-2(56) . G#2(64) . G#2(72) . G#2(80) . A#2(88) . A#2(96) . A#2(104) . B-2(112) . B-2(120)
+sq2_inst = drums 2
+sq2 = D#2(0) . D#2(8) . D#2(16) . D#2(24) . D#2(32) . D#2(40) . D#2(48) . D#2(56) . D#2(64) . D#2(72) . D#2(80) . D#2(88) . D#2(96) . D#2(104) . D#2(112) . D#2(120)
+exp5_inst = vol 4
+exp5 = --- . B-3(24) . A#3(48) . G-3(64) . D#3(88) . A#2(112)
+exp6_inst = vol 4
+exp6 = B-3(0) . === . --- . B-2(104) . D#3(112) . G-3(120)
+exp7_inst = bass 2
+exp7 = G#1(0) . G#0(8) . G#0(16) . G#1(24) . G#0(32) . G#0(40) . G#1(48) . G#0(56) . G#1(64) . G#0(72) . G#0(80) . G#1(88) . G#0(96) . G#0(104) . G#1(112) . G#0(120)
+
+[pattern Pattern 0C]
+sq1_inst = drums 2
+sq1 = G#2(0) . G#2(8) . G#2(16) . G#2(24) . G#2(32) . G#2(40) . G#2(48) . G#2(56) . G#2(64) . G#2(72) . G#2(80) . G#2(88) . G#2(96) . G#2(104) . G#2(112) . G#2(120)
+sq2_inst = 
+sq2 = G#2(0) . G-2(64) . A#2(112)
+exp5_inst = vol 4
+exp5 = F#2(0) . B-2(24) . G#3(48) . G-3(64) . ===
+exp6_inst = vol 4
+exp6 = G#3(0) . E-3(24) . C#4(48) . C#3(64) . C#3(96) . C#3(112)
+
+[pattern Pattern 0D]
+sq1_inst = 
+sq1 = E-2(0) . D#2(64) . G-2(112)
+sq2_inst = 
+sq2 = B-2(0) . D#3(64)
+exp5_inst = vol 4
+exp5 = --- . B-3(24) . A#3(48) . D#4(64) . C#4(88) . G-4(112)
+exp6_inst = vol 4
+exp6 = D#3(0) . === . --- . B-2(96) . D#3(104) . G-3(112) . A#3(120)
+
+[pattern Pattern 0E]
+sq1_inst = 
+sq1 = G#2(0) . B-2(64)
+sq2_inst = 
+sq2 = E-3(0) . A#2(64)
+exp5_inst = vol 4
+exp5 = G#4(0) . === . E-3(48) . D#3(64) . F#3(88) . G#3(112)
+exp6_inst = vol 4
+exp6 = E-3(0,C) . G#3(24) . D#3(64) . G-3(88)
+
+[pattern Pattern 0F]
+sq1_inst = 
+sq1 = G#2(0) . D#2(64)
+sq2_inst = 
+sq2 = B-2(0)
+exp5_inst = vol 4
+exp5 = B-3(24) . A#3(48) . G-3(64) . D#3(88) . A#2(112)
+exp6_inst = vol 4
+exp6 = D#2(0) . G#2(8) . B-2(16) . D#3(24) . G#3(48) . D#3(64) . G#3(72) . B-3(80) . D#4(88) . D-4(112)
+
+[pattern Pattern 10]
+sq1_inst = 
+sq1 = G#1(0)
+sq2_inst = 
+sq2 = B-2(0)
+exp5_inst = vol 4
+exp5 = G#4(0) . === . E-3(48) . ---
+exp6_inst = vol 4
+exp6 = E-4(0) . B-3(16) . C#4(24) . D#4(48) . D#4(64) . A#3(88) . G-3(112)
+
+[pattern Pattern 11]
+sq1_inst = 
+sq1 = G#1(0)
+exp5_inst = vol 4
+exp5 = G#3(0) . D#3(32) . B-3(64) . G-3(96)
+exp6_inst = vol 4
+exp6 = D#3(0) . G#2(8) . B-2(16) . D#3(24) . D#3(48) . G-3(64) . D#3(80) . D#3(88) . ===
+
+[order]
+Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 00 * 1
+Pattern 01:Pattern 01:Pattern 00:Pattern 01:Pattern 01:Pattern 01:Pattern 01:Pattern 01 * 1
+Pattern 01:Pattern 01:Pattern 00:Pattern 00:Pattern 02:Pattern 02:Pattern 01:Pattern 01 * 1
+Pattern 02:Pattern 02:Pattern 00:Pattern 01:Pattern 01:Pattern 03:Pattern 02:Pattern 02 * 1
+Pattern 03:Pattern 01:Pattern 00:Pattern 00:Pattern 02:Pattern 04:Pattern 03:Pattern 03 * 1
+Pattern 01:Pattern 01:Pattern 00:Pattern 01:Pattern 01:Pattern 05:Pattern 01:Pattern 01 * 1
+Pattern 01:Pattern 01:Pattern 00:Pattern 00:Pattern 02:Pattern 02:Pattern 01:Pattern 01 * 1
+Pattern 02:Pattern 02:Pattern 00:Pattern 01:Pattern 01:Pattern 03:Pattern 02:Pattern 02 * 1
+Pattern 03:Pattern 01:Pattern 00:Pattern 00:Pattern 02:Pattern 06:Pattern 03:Pattern 03 * 1
+Pattern 04:Pattern 03:Pattern 00:Pattern 02:Pattern 03:Pattern 07:Pattern 04:Pattern 04 * 1
+Pattern 05:Pattern 04:Pattern 00:Pattern 02:Pattern 03:Pattern 08:Pattern 05:Pattern 05 * 1
+Pattern 06:Pattern 05:Pattern 00:Pattern 02:Pattern 03:Pattern 09:Pattern 04:Pattern 04 * 1
+Pattern 07:Pattern 06:Pattern 00:Pattern 03:Pattern 04:Pattern 0A:Pattern 05:Pattern 05 * 1
+Pattern 08:Pattern 07:Pattern 00:Pattern 02:Pattern 03:Pattern 0B:Pattern 06:Pattern 06 * 1
+Pattern 09:Pattern 08:Pattern 00:Pattern 02:Pattern 03:Pattern 0C:Pattern 07:Pattern 07 * 1
+Pattern 0A:Pattern 09:Pattern 00:Pattern 02:Pattern 03:Pattern 0D:Pattern 06:Pattern 06 * 1
+Pattern 0B:Pattern 0A:Pattern 00:Pattern 03:Pattern 04:Pattern 0E:Pattern 08:Pattern 08 * 1
+Pattern 08:Pattern 07:Pattern 00:Pattern 02:Pattern 03:Pattern 0F:Pattern 06:Pattern 06 * 1
+Pattern 09:Pattern 08:Pattern 00:Pattern 02:Pattern 03:Pattern 0C:Pattern 07:Pattern 07 * 1
+Pattern 0A:Pattern 09:Pattern 00:Pattern 02:Pattern 03:Pattern 0D:Pattern 06:Pattern 06 * 1
+Pattern 0C:Pattern 0B:Pattern 00:Pattern 03:Pattern 04:Pattern 10:Pattern 09:Pattern 09 * 1
+Pattern 01:Pattern 01:Pattern 00:Pattern 01:Pattern 01:Pattern 11:Pattern 0A:Pattern 01 * 1
+Pattern 01:Pattern 01:Pattern 00:Pattern 00:Pattern 02:12:Pattern 0B:Pattern 01 * 1
+Pattern 02:Pattern 02:Pattern 00:Pattern 01:Pattern 01:13:Pattern 0C:Pattern 02 * 1
+Pattern 03:Pattern 01:Pattern 00:Pattern 00:Pattern 02:14:Pattern 0D:Pattern 03 * 1
+Pattern 01:Pattern 01:Pattern 00:Pattern 01:Pattern 01:15:Pattern 0A:Pattern 01 * 1
+Pattern 01:Pattern 01:Pattern 00:Pattern 00:Pattern 02:12:Pattern 0B:Pattern 01 * 1
+Pattern 02:Pattern 02:Pattern 00:Pattern 01:Pattern 01:13:Pattern 0C:Pattern 02 * 1
+Pattern 03:Pattern 01:Pattern 00:Pattern 00:Pattern 02:16:Pattern 0D:Pattern 03 * 1
+Pattern 0D:Pattern 0C:Pattern 00:Pattern 02:Pattern 03:Pattern 07:Pattern 0E:Pattern 04 * 1
+Pattern 0E:Pattern 0D:Pattern 00:Pattern 02:Pattern 03:Pattern 08:Pattern 0F:Pattern 05 * 1
+Pattern 0F:Pattern 0E:Pattern 00:Pattern 02:Pattern 03:Pattern 09:Pattern 10:Pattern 04 * 1
+Pattern 10:Pattern 0F:Pattern 00:Pattern 03:Pattern 04:Pattern 0A:Pattern 11:Pattern 05 * 1
+Pattern 0D:Pattern 0C:Pattern 00:Pattern 02:Pattern 03:Pattern 07:Pattern 0E:Pattern 04 * 1
+Pattern 0E:Pattern 0D:Pattern 00:Pattern 02:Pattern 03:Pattern 08:Pattern 0F:Pattern 05 * 1
+Pattern 0F:Pattern 0E:Pattern 00:Pattern 02:Pattern 03:Pattern 09:Pattern 10:Pattern 0A * 1
+Pattern 11:Pattern 10:Pattern 01:Pattern 04:Pattern 05:17:12:Pattern 0B * 1
+
+[track "Water Plant"]
+rows = 144
+speed = 1
+tempo = 150
+
+[pattern Pattern 00]
+noise_inst = drums 1
+noise = F-#(0,8) --- . F-#(9) . --- D-#(18) --- . F-#(27) . --- F-#(36) --- . F-#(45) . --- D-#(54) --- . F-#(63) . --- F-#(72) --- . F-#(81) . --- D-#(90) --- . F-#(99) . --- F-#(108) --- . F-#(117) . --- D-#(126) --- . F-#(135) . ---
+dpcm_inst = dpcm instrument
+dpcm = E-3(18) . --- . E-3(54) . --- . E-3(90) . --- . E-3(126) . ---
+exp6_inst = instrument 1 clone
+exp6 = F#0(0) . F#0(9) . F#0(18) . F#0(27) . F#0(36) . F#0(45) . F#0(54) . F#0(63) . F#0(72) . F#1(81) . F#0(90) . F#0(99) . F#1(108) . A-1(117) . E-1(126) . F#1(135)
+exp7_inst = bass 2
+exp7 = F#0(0) . F#0(9) . F#0(18) . F#0(27) . F#0(36) . F#0(45) . F#0(54) . F#0(63) . F#0(72) . F#1(81) . F#0(90) . F#0(99) . F#1(108) . A-1(117) . E-1(126) . F#1(135)
+
+[pattern Pattern 01]
+sq1_inst = guitar solo
+sq1 = C#3(0,C) . B-2(27) . C#3(54) . E-3(72) . F#3(99) . C#3(126)
+sq2_inst = guitar solo
+sq2 = F#3(13) . F-3(40) . F#3(67) . G#3(85) . A-3(112) . F-3(139)
+noise_inst = drums 1
+noise = F-#(0,8) --- . D-#(9) . --- F-#(18) --- . D-#(27) . --- F-#(36) --- . D-#(45) . --- F-#(54) --- . D-#(63) . --- B-#(72) . B-#(90) . B-#(108) . B-#(126)
+dpcm_inst = dpcm instrument
+dpcm = D-3(0) . --- . E-3(18) . --- . D-3(36) . --- . E-3(54) . --- . D-3(72) . D-3(81) . D-3(90) . E-3(99) . E-3(108) . E-3(117) . D#3(126) . D#3(135)
+exp5_inst = instrument 1
+exp5 = F#3(0) . F-3(27) . F#3(54) . G#3(72) . A-3(99) . F-3(126)
+exp6_inst = instrument 1 clone
+exp6 = F#0(0) . F#0(9) . F#0(18) . F#0(27) . F#0(36) . F#0(45) . F#0(54) . F#0(63) . B-0(72) . B-0(81) . B-0(90) . B-0(99) . B-0(108) . B-1(117) . B-0(126) . B-0(135)
+exp7_inst = bass 2
+exp7 = F#0(0) . F#0(9) . F#0(18) . F#0(27) . F#0(36) . F#0(45) . F#0(54) . F#0(63) . B-0(72) . B-0(81) . B-0(90) . B-0(99) . B-0(108) . B-1(117) . B-0(126) . B-0(135)
+
+[pattern Pattern 02]
+sq1_inst = guitar solo
+sq1 = C#3(0) . --- . B-2(90)
+sq2_inst = guitar solo
+sq2 = F#3(13) . --- . G#3(103)
+noise_inst = drums 1
+noise = E-#(0) . E-#(9) . D-#(18) . E-#(27) . --- . E-#(45) . D-#(54) . E-#(63) . --- . E-#(81) . D-#(90) . E-#(99) . --- . E-#(117) . D-#(126) . E-#(135)
+dpcm_inst = dpcm instrument
+dpcm = D-3(0) . --- . E-3(18) . --- . D-3(45) . E-3(54) . --- . D-3(72) . --- . E-3(90) . --- . D-3(117) . E-3(126) . ---
+exp5_inst = instrument 1
+exp5 = F#3(0) . --- . G#3(90)
+exp6_inst = instrument 1 clone
+exp6 = A-0(0) . A-0(9) . A-0(18) . A-0(27) . A-0(36) . A-0(45) . A-0(54) . A-0(63) . A-1(72) . A-0(81) . A-0(90) . A-0(99) . A-0(108) . A-1(117) . C#1(126) . D-1(135)
+exp7_inst = bass 2
+exp7 = A-0(0) . A-0(9) . A-0(18) . A-0(27) . A-0(36) . A-0(45) . A-0(54) . A-0(63) . A-1(72) . A-0(81) . A-0(90) . A-0(99) . A-0(108) . A-1(117) . C#1(126) . D-1(135)
+
+[pattern Pattern 03]
+sq1_inst = guitar solo
+sq1 = C#3(0) . E-3(27) . A-3(54) . G#3(99) . C#4(126)
+sq2_inst = guitar solo
+sq2 = A-3(13) . C#4(40) . E-4(67) . C#4(85) . E-4(112) . G#4(139)
+noise_inst = drums 1
+noise = E-#(0) . E-#(9) . D-#(18) . E-#(27) . --- . E-#(45) . D-#(54) . E-#(63) . --- . E-#(81) . D-#(90) . E-#(99) . C-#(108) . E-#(117) . B-#(126) . E-#(135)
+dpcm_inst = dpcm instrument
+dpcm = D-3(0) . --- . E-3(18) . --- . D-3(45) . E-3(54) . --- . E-3(72) . D-3(81) . E-3(90) . D-3(99) . E-3(108) . E-3(117) . D#3(126) . D#3(135)
+exp5_inst = instrument 1
+exp5 = A-3(0) . C#4(27) . E-4(54) . C#4(72) . E-4(99) . G#4(126)
+exp6_inst = instrument 1 clone
+exp6 = C#1(0) . C#1(9) . C#1(18) . C#1(27) . C#1(36) . C#1(45) . C#2(54) . C#1(63) . F-1(72) . F-1(81) . F-1(90) . F-1(99) . F-1(108) . F-1(117) . F-0(126) . F-1(135)
+exp7_inst = bass 2
+exp7 = C#1(0) . C#1(9) . C#1(18) . C#1(27) . C#1(36) . C#1(45) . C#2(54) . C#1(63) . F-1(72) . F-1(81) . F-1(90) . F-1(99) . F-1(108) . F-1(117) . F-0(126) . F-1(135)
+
+[pattern Pattern 04]
+sq1_inst = guitar solo
+sq1 = B-3(0) . A#3(72) . G#3(108)
+sq2_inst = guitar solo
+sq2 = F-4(13) . G#4(85)
+noise_inst = drums 1
+noise = A-#(0) . E-#(27) . --- . E-#(45) . D-#(54) . E-#(63) . --- . E-#(81) . D-#(90) . E-#(99) . --- . E-#(117) . D-#(126) . E-#(135)
+dpcm_inst = dpcm instrument
+dpcm = D#3(0) . E-3(18) . --- . D-3(45) . E-3(54) . --- . D-3(72) . --- . E-3(90) . --- . D-3(117) . E-3(126) . ---
+exp5_inst = instrument 1
+exp5 = F-4(0) . G#4(72)
+exp6_inst = instrument 1 clone
+exp6 = A-0(0) . A-0(9) . A-1(18) . G#0(27) . G#0(36) . G#1(45) . F#0(54) . F#0(81) . F#0(90) . F#1(99) . F#0(108) . F#1(117) . A-0(126) . A-1(135)
+exp7_inst = bass 2
+exp7 = A-0(0) . A-0(9) . A-1(18) . G#0(27) . G#0(36) . G#1(45) . F#0(54) . F#0(81) . F#0(90) . F#1(99) . F#0(108) . F#1(117) . A-0(126) . A-1(135)
+
+[pattern Pattern 05]
+sq1_inst = guitar solo
+sq1 = C#4(0) . C#4(9) . C#4(18) . E-4(27) . --- . B-3(45) . C#4(54) . B-3(126)
+sq2_inst = guitar solo
+sq2 = A-4(13) . A-4(22) . A-4(31) . G#4(40) . --- . F-4(58) . F#4(67) . E-4(139)
+noise_inst = drums 2
+noise = B-#(0) . B-#(27) . B-#(54) . E-#(81) . E-#(90) . C-#(99) . E-#(108) . E-#(117) . D-#(126) . E-#(135)
+dpcm_inst = dpcm instrument
+dpcm = E-3(0) . D-3(9) . D-3(18) . E-3(27) . D-3(36) . D-3(45) . E-3(54) . --- . D-3(81) . D-3(90) . E-3(99) . D-3(108) . D-3(117) . E-3(126) . D-3(135)
+exp5_inst = instrument 1
+exp5 = A-4(0) . A-4(9) . A-4(18) . G#4(27) . --- . F-4(45) . F#4(54) . E-4(126)
+exp6_inst = instrument 1 clone
+exp6 = B-0(0) . B-0(9) . B-1(18) . B-0(27) . B-0(36) . B-0(45) . B-1(54) . B-0(63) . G#0(72) . G#0(81) . G#1(90) . G#0(99) . G#0(108) . G#0(117) . G#1(126) . G#0(135)
+exp7_inst = bass 2
+exp7 = B-0(0) . B-0(9) . B-1(18) . B-0(27) . B-0(36) . B-0(45) . B-1(54) . B-0(63) . G#0(72) . G#0(81) . G#1(90) . G#0(99) . G#0(108) . G#0(117) . G#1(126) . G#0(135)
+
+[pattern Pattern 06]
+sq1_inst = drums 2
+sq1 = B-3(0) F#3(4) . D-3(9) . B-3(14) F#3(18) D-3(22) . B-3(27) . F#3(32) D-3(36) B-3(40) . F#3(45) . D-3(50) B-3(54) F#3(58) . D-3(63) . F#3(68) G#3(72) F-3(76) . C#3(81) . G#3(86) F-3(90) C#3(94) . G#3(99) . F-3(104) C#3(108) G#3(112) . F-3(117) . C#3(122) G#3(126) F-3(130) . C#3(135) . F-3(140)
+sq2_inst = guitar solo
+sq2 = D-4(13) . C#4(40) . --- . B-3(58) . C#4(85) . B-3(112) . --- . G#4(130)
+noise_inst = drums 1
+noise = E-#(0) . E-#(9) . D-#(18) . E-#(27) . --- . E-#(45) . D-#(54) . E-#(63) . --- . E-#(81) . D-#(90) . E-#(99) . C-#(108) . E-#(117) . B-#(126) . E-#(135)
+dpcm_inst = dpcm instrument
+dpcm = D-3(0) . --- . E-3(18) . --- . D-3(45) . E-3(54) . --- . E-3(72) . D-3(81) . E-3(90) . D-3(99) . E-3(108) . E-3(117) . D#3(126) . D#3(135)
+exp5_inst = instrument 1
+exp5 = D-4(0) . C#4(27) . --- . B-3(45) . C#4(72) . B-3(99) . --- . G#4(117)
+exp6_inst = instrument 1 clone
+exp6 = D-1(0) . D-1(9) . D-2(18) . F-1(27) . F-1(36) . F-2(45) . F#0(54) . F#0(81) . F#0(90) . F#1(99) . F#0(108) . F#1(117) . A-0(126) . A-1(135)
+exp7_inst = bass 2
+exp7 = D-1(0) . D-1(9) . D-2(18) . F-1(27) . F-1(36) . F-2(45) . F#0(54) . F#0(81) . F#0(90) . F#1(99) . F#0(108) . F#1(117) . A-0(126) . A-1(135)
+
+[pattern Pattern 07]
+sq1_inst = guitar solo
+sq1 = F#4(0) . F#4(9) . F#4(18) . E-4(27) . --- . E-4(45) . F#4(54) . E-4(126)
+sq2_inst = guitar solo
+sq2 = A-4(13) . A-4(22) . A-4(31) . G#4(40) . --- . B-4(58) . C#5(67) . D-5(139)
+exp5_inst = instrument 1
+exp5 = A-4(0) . A-4(9) . A-4(18) . G#4(27) . --- . B-4(45) . C#5(54) . D-5(126)
+exp6_inst = instrument 1 clone
+exp6 = B-0(0) . B-0(9) . B-1(18) . B-0(27) . B-0(36) . B-0(45) . B-0(54) . E-1(63) . F-1(72) . F-1(81) . F-2(90) . F-1(99) . F-1(108) . F-1(117) . F-2(126) . F-1(135)
+exp7_inst = bass 2
+exp7 = B-0(0) . B-0(9) . B-1(18) . B-0(27) . B-0(36) . B-0(45) . B-0(54) . E-1(63) . F-1(72) . F-1(81) . F-2(90) . F-1(99) . F-1(108) . F-1(117) . F-2(126) . F-1(135)
+
+[pattern Pattern 08]
+sq1 = ---
+sq2_inst = guitar solo
+sq2 = C#5(13) . B-4(40) . --- . A-4(58) . G#4(85) . G#4(112) . --- . F-4(130)
+exp5_inst = instrument 1
+exp5 = C#5(0) . B-4(27) . --- . A-4(45) . G#4(72) . G#4(99) . --- . F-4(117)
+exp6_inst = instrument 1 clone
+exp6 = F#1(0) . F#2(18) . F#0(27) . F#0(45) . F#0(63) . F#1(81) . F#0(90) . F#0(99) . F#0(108) . F#1(117) . F#0(126) . F#1(135)
+exp7_inst = bass 2
+exp7 = F#1(0) . F#2(18) . F#0(27) . F#0(45) . F#0(63) . F#1(81) . F#0(90) . F#0(99) . F#0(108) . F#1(117) . F#0(126) . F#1(135)
+
+[pattern Pattern 09]
+sq1_inst = guitar solo
+sq1 = C#3(0,8)
+sq2_inst = guitar solo
+sq2 = --- . A-4(13) . A-4(22) . A-4(31) . G#4(40) . --- . F-4(58) . F#4(67) . E-4(139)
+exp5 = ---
+exp6_inst = instrument 1 clone
+exp6 = A-0(0) . A-1(18) . A-0(27) . A-0(45) . C#1(63) . C#2(81) . G#0(99) . G#1(117) . G#0(135)
+exp7_inst = bass 2
+exp7 = A-0(0) . A-1(18) . A-0(27) . A-0(45) . C#1(63) . C#2(81) . G#0(99) . G#1(117) . G#0(135)
+
+[pattern Pattern 0A]
+sq1_inst = guitar solo
+sq1 = C#3(0) . B-2(72)
+sq2 = ---
+exp5_inst = instrument 1
+exp5 = F#3(0) . E-3(27) . F#3(54) . G#3(72) . A-3(99) . F-3(126)
+exp6_inst = instrument 1 clone
+exp6 = A-0(0) . A-0(18) . A-1(27) . A-1(45) . A-1(63) . A-2(81) . A-2(90) . A-1(99) . A-1(117) . A-0(126) . A-1(135)
+exp7_inst = bass 2
+exp7 = A-0(0) . A-0(18) . A-1(27) . A-1(45) . A-1(63) . A-2(81) . A-2(90) . A-1(99) . A-1(117) . A-0(126) . A-1(135)
+
+[pattern Pattern 0B]
+sq1_inst = guitar solo
+sq1 = F-3(0) . B-2(72)
+sq2_inst = guitar solo
+sq2 = A-2(0,8)
+exp5_inst = instrument 1
+exp5 = A-3(0) . G#3(27) . A-3(54) . B-3(72) . C#4(99) . A-3(126)
+exp6_inst = instrument 1 clone
+exp6 = G#0(0) . G#0(9) . G#0(18) . G#0(27) . G#0(36) . G#0(45) . G#0(54) . G#0(63) . C#1(72) . C#1(81) . C#1(90) . C#1(99) . F-1(108) . F-1(117) . F-1(126) . F-1(135)
+exp7_inst = bass 2
+exp7 = G#0(0) . G#0(9) . G#0(18) . G#0(27) . G#0(36) . G#0(45) . G#0(54) . G#0(63) . C#1(72) . C#1(81) . C#1(90) . C#1(99) . F-1(108) . F-1(117) . F-1(126) . F-1(135)
+
+[pattern Pattern 0C]
+sq1_inst = guitar solo
+sq1 = F#3(0) . B-2(72)
+sq2_inst = guitar solo
+sq2 = A-2(0) . G#2(72)
+exp5_inst = instrument 1
+exp5 = G#3(0) . F-3(72)
+exp6_inst = instrument 1 clone
+exp6 = F#0(0) . F#1(9) . F#0(18) . F#0(27) . F#0(36) . F#1(45) . F#0(54) . F#1(63) . E-1(72) . E-2(81) . E-1(90) . E-1(99) . E-1(108) . E-2(117) . E-1(126) . E-2(135)
+exp7_inst = bass 2
+exp7 = F#0(0) . F#1(9) . F#0(18) . F#0(27) . F#0(36) . F#1(45) . F#0(54) . F#1(63) . E-1(72) . E-2(81) . E-1(90) . E-1(99) . E-1(108) . E-2(117) . E-1(126) . E-2(135)
+
+[pattern Pattern 0D]
+sq1_inst = guitar solo
+sq1 = D-3(0) . E-3(72)
+sq2_inst = guitar solo
+sq2 = C#3(0) . G#2(72)
+exp5_inst = instrument 1
+exp5 = A-3(0) . C#4(27) . E-4(54) . C#4(72) . E-4(99) . F-4(126)
+exp6_inst = instrument 1 clone
+exp6 = D-1(0) . D-1(9) . D-1(18) . D-1(27) . D-1(36) . D-2(45) . D-1(54) . D-1(63) . E-1(72) . E-1(81) . E-1(90) . E-1(99) . E-1(108) . E-2(117) . E-1(126) . E-1(135)
+exp7_inst = bass 2
+exp7 = D-1(0) . D-1(9) . D-1(18) . D-1(27) . D-1(36) . D-2(45) . D-1(54) . D-1(63) . E-1(72) . E-1(81) . E-1(90) . E-1(99) . E-1(108) . E-2(117) . E-1(126) . E-1(135)
+
+[pattern Pattern 0E]
+sq1_inst = guitar solo
+sq1 = F#3(0) . G#3(72)
+sq2_inst = guitar solo
+sq2 = C#3(0) . G#3(72)
+exp5_inst = instrument 1
+exp5 = F#4(0) . G#4(72)
+exp6_inst = instrument 1 clone
+exp6 = F#1(0) . F#1(9) . F#1(18) . F#1(27) . F#1(36) . F#2(45) . F#1(54) . F#1(63) . G#1(72) . G#1(81) . G#1(90) . G#1(99) . G#1(108) . G#2(117) . G#1(126) . G#1(135)
+exp7_inst = bass 2
+exp7 = F#1(0) . F#1(9) . F#1(18) . F#1(27) . F#1(36) . F#2(45) . F#1(54) . F#1(63) . G#1(72) . G#1(81) . G#1(90) . G#1(99) . G#1(108) . G#2(117) . G#1(126) . G#1(135)
+
+[pattern Pattern 0F]
+sq1_inst = guitar solo
+sq1 = E-3(0) . F-3(72)
+sq2_inst = guitar solo
+sq2 = F#3(0) . G#3(72)
+exp5_inst = vol 10
+exp5 = A-3(0) . B-3(27) . C#4(54) . B-3(72) . F#4(99) . G#4(126)
+exp6_inst = instrument 1 clone
+exp6 = A-0(0) . A-0(9) . A-0(18) . A-0(27) . A-0(36) . A-1(45) . A-0(54) . A-0(63) . F-0(72) . F-0(81) . F-0(90) . F-0(99) . F-0(108) . F-1(117) . F-0(126) . F-0(135)
+exp7_inst = bass 2
+exp7 = A-0(0) . A-0(9) . A-0(18) . A-0(27) . A-0(36) . A-1(45) . A-0(54) . A-0(63) . F-0(72) . F-0(81) . F-0(90) . F-0(99) . F-0(108) . F-1(117) . F-0(126) . F-0(135)
+
+[pattern Pattern 10]
+sq1_inst = guitar solo
+sq1 = F#3(0) . C#3(72)
+sq2_inst = guitar solo
+sq2 = A-3(0) . B-3(72)
+exp5_inst = vol 10
+exp5 = C#4(0) . E-4(72) . F#4(99) . G#4(126)
+exp6_inst = instrument 1 clone
+exp6 = F#0(0) . F#0(9) . F#0(18) . F#0(27) . F#0(36) . F#1(45) . F#0(54) . F#0(63) . G#0(72) . G#1(81) . G#0(90) . G#0(99) . G#0(108) . G#1(117) . G#0(126) . G#1(135)
+exp7_inst = bass 2
+exp7 = F#0(0) . F#0(9) . F#0(18) . F#0(27) . F#0(36) . F#1(45) . F#0(54) . F#0(63) . G#0(72) . G#1(81) . G#0(90) . G#0(99) . G#0(108) . G#1(117) . G#0(126) . G#1(135)
+
+[pattern Pattern 11]
+sq1_inst = guitar solo
+sq1 = F#3(0) . C#3(72)
+sq2_inst = guitar solo
+sq2 = C#4(0) . B-3(72)
+exp5_inst = vol 10
+exp5 = A-4(0) . F-4(72) . G#4(99) . F-4(126)
+exp6_inst = instrument 1 clone
+exp6 = F#0(0) . F#0(9) . F#0(18) . F#0(27) . F#0(36) . F#1(45) . F#0(54) . F#0(63) . F#0(72) . F#1(81) . F#0(90) . F#0(99) . F#0(108) . F#1(117) . F#0(126) . F#1(135)
+exp7_inst = bass 2
+exp7 = F#0(0) . F#0(9) . F#0(18) . F#0(27) . F#0(36) . F#1(45) . F#0(54) . F#0(63) . F#0(72) . F#1(81) . F#0(90) . F#0(99) . F#0(108) . F#1(117) . F#0(126) . F#1(135)
+
+[order]
+Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 00 * 1
+Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 01:Pattern 01 * 1
+Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 02:Pattern 02 * 1
+Pattern 00:Pattern 00:Pattern 00:Pattern 01:Pattern 01:Pattern 00:Pattern 03:Pattern 03 * 1
+Pattern 01:Pattern 01:Pattern 00:Pattern 02:Pattern 02:Pattern 01:Pattern 00:Pattern 00 * 1
+Pattern 02:Pattern 02:Pattern 00:Pattern 02:Pattern 02:Pattern 02:Pattern 01:Pattern 01 * 1
+Pattern 03:Pattern 03:Pattern 00:Pattern 02:Pattern 02:Pattern 03:Pattern 02:Pattern 02 * 1
+Pattern 04:Pattern 04:Pattern 00:Pattern 03:Pattern 03:Pattern 04:Pattern 03:Pattern 03 * 1
+Pattern 01:Pattern 01:Pattern 00:Pattern 04:Pattern 04:Pattern 01:Pattern 00:Pattern 00 * 1
+Pattern 02:Pattern 02:Pattern 00:Pattern 02:Pattern 02:Pattern 02:Pattern 01:Pattern 01 * 1
+Pattern 03:Pattern 03:Pattern 00:Pattern 02:Pattern 02:Pattern 03:Pattern 02:Pattern 02 * 1
+Pattern 04:Pattern 04:Pattern 00:Pattern 03:Pattern 03:Pattern 04:Pattern 03:Pattern 03 * 1
+Pattern 05:Pattern 05:Pattern 00:Pattern 05:Pattern 05:Pattern 05:Pattern 04:Pattern 04 * 1
+Pattern 06:Pattern 06:Pattern 00:Pattern 02:Pattern 02:Pattern 06:Pattern 05:Pattern 05 * 1
+Pattern 07:Pattern 07:Pattern 00:Pattern 05:Pattern 05:Pattern 07:Pattern 06:Pattern 06 * 1
+Pattern 06:Pattern 08:Pattern 00:Pattern 03:Pattern 03:Pattern 08:Pattern 07:Pattern 07 * 1
+Pattern 05:Pattern 09:Pattern 00:Pattern 05:Pattern 05:Pattern 05:Pattern 04:Pattern 04 * 1
+Pattern 06:Pattern 06:Pattern 00:Pattern 02:Pattern 02:Pattern 06:Pattern 05:Pattern 05 * 1
+Pattern 07:Pattern 07:Pattern 00:Pattern 05:Pattern 05:Pattern 07:Pattern 06:Pattern 06 * 1
+Pattern 06:Pattern 08:Pattern 00:Pattern 03:Pattern 03:Pattern 08:Pattern 07:Pattern 07 * 1
+Pattern 08:Pattern 0A:Pattern 00:Pattern 02:Pattern 02:Pattern 09:Pattern 08:Pattern 08 * 1
+Pattern 00:Pattern 00:Pattern 00:Pattern 02:Pattern 02:Pattern 00:Pattern 09:Pattern 09 * 1
+Pattern 00:Pattern 00:Pattern 00:Pattern 02:Pattern 02:Pattern 00:Pattern 0A:Pattern 0A * 1
+Pattern 00:Pattern 00:Pattern 00:Pattern 03:Pattern 03:Pattern 00:Pattern 0B:Pattern 0B * 1
+Pattern 09:Pattern 0B:Pattern 00:Pattern 04:Pattern 04:Pattern 0A:Pattern 00:Pattern 00 * 1
+Pattern 0A:Pattern 0C:Pattern 00:Pattern 02:Pattern 02:Pattern 02:Pattern 01:Pattern 01 * 1
+Pattern 09:Pattern 0B:Pattern 00:Pattern 02:Pattern 02:Pattern 0B:Pattern 02:Pattern 02 * 1
+Pattern 0B:Pattern 0D:Pattern 00:Pattern 03:Pattern 03:Pattern 0C:Pattern 03:Pattern 03 * 1
+Pattern 09:Pattern 0B:Pattern 00:Pattern 04:Pattern 04:Pattern 0A:Pattern 00:Pattern 00 * 1
+Pattern 0A:Pattern 0C:Pattern 00:Pattern 02:Pattern 02:Pattern 02:Pattern 01:Pattern 01 * 1
+Pattern 09:Pattern 0B:Pattern 00:Pattern 02:Pattern 02:Pattern 0D:Pattern 02:Pattern 02 * 1
+Pattern 0C:Pattern 0E:Pattern 00:Pattern 03:Pattern 03:Pattern 0E:Pattern 0C:Pattern 0C * 1
+Pattern 0D:Pattern 0F:Pattern 00:Pattern 05:Pattern 05:Pattern 0F:Pattern 0D:Pattern 0D * 1
+Pattern 0E:Pattern 10:Pattern 00:Pattern 02:Pattern 02:Pattern 10:Pattern 0E:Pattern 0E * 1
+Pattern 0F:Pattern 11:Pattern 00:Pattern 05:Pattern 05:Pattern 11:Pattern 0F:Pattern 0F * 1
+Pattern 10:12:Pattern 00:Pattern 03:Pattern 03:12:Pattern 10:Pattern 10 * 1
+Pattern 0D:Pattern 0F:Pattern 00:Pattern 05:Pattern 05:Pattern 0F:Pattern 0D:Pattern 0D * 1
+Pattern 0E:Pattern 10:Pattern 00:Pattern 02:Pattern 02:Pattern 10:Pattern 0E:Pattern 0E * 1
+Pattern 0F:Pattern 11:Pattern 00:Pattern 05:Pattern 05:Pattern 11:Pattern 0F:Pattern 0F * 1
+Pattern 11:13:Pattern 01:Pattern 06:Pattern 06:13:Pattern 11:Pattern 11 * 1
+
+[track "Magma Plant"]
+rows = 96
+speed = 1
+tempo = 150
+
+[pattern Pattern 00]
+noise_inst = drums 1
+noise = 0-#(0,8) . F-#(6) . E-#(12) . E-#(18) . B-#(24) . F-#(30) . E-#(36) . E-#(42) . 0-#(48) . F-#(54) . E-#(60) . E-#(66) . B-#(72) . F-#(78) . E-#(84) . E-#(90)
+dpcm_inst = dpcm instrument
+dpcm = D-3(0) . --- . E-3(24) . --- . D-3(48) . --- . E-3(72) . ---
+exp6_inst = instrument 1 clone
+exp6 = G#0(0) . G#0(18) . G#0(30) . G#0(36) . G#0(48) . G#1(60) . --- . G#0(72) . G#0(84)
+exp7_inst = bass 2
+exp7 = G#0(0) . G#0(18) . G#0(30) . G#0(36) . G#0(48) . G#1(60) . --- . G#0(72) . G#0(84)
+
+[pattern Pattern 01]
+sq1 = ---
+sq2 = ---
+noise_inst = drums 1
+noise = 0-#(0) . F-#(6) . E-#(12) . E-#(18) . B-#(24) . F-#(30) . E-#(36) . E-#(42) . 0-#(48) . F-#(54) . E-#(60) . E-#(66) . B-#(72) . F-#(78) . E-#(84) . B-#(90)
+dpcm_inst = dpcm instrument
+dpcm = D-3(0) . --- . E-3(24) . --- . D-3(48) . --- . E-3(72) . --- . E-3(90)
+exp5_inst = pluck
+exp5 = D#2(0,F)
+exp6_inst = instrument 1 clone
+exp6 = G#0(0) . G#0(18) . G#0(30) . G#1(36) . F#0(48) . F#0(66) . F#0(78) . F#1(84)
+exp7_inst = bass 2
+exp7 = G#0(0) . G#0(18) . G#0(30) . G#1(36) . F#0(48) . F#0(66) . F#0(78) . F#1(84)
+
+[pattern Pattern 02]
+sq1_inst = lead 1
+sq1 = G#3(72,8)
+sq2_inst = lead 1
+sq2 = D#2(0,9) . F#2(48)
+noise_inst = drums 1
+noise = 0-#(0) . F-#(6) . E-#(12) . E-#(18) . B-#(24) . F-#(30) . E-#(36) . E-#(42) . 0-#(48) . B-#(54) . E-#(60) . E-#(66) . B-#(72) . F-#(78) . B-#(84) . B-#(90)
+dpcm_inst = dpcm instrument
+dpcm = D-3(0) . --- . E-3(24) . --- . D-3(48) . E-3(54) . --- . E-3(72) . --- . E-3(84) . E-3(90)
+exp5_inst = pluck
+exp5 = G#2(0) . A#2(48)
+exp6_inst = instrument 1 clone
+exp6 = E-0(0) . E-0(18) . E-0(30) . E-0(36) . E-0(48) . E-1(60) . --- . E-0(72) . E-0(84)
+exp7_inst = bass 2
+exp7 = E-0(0) . E-0(18) . E-0(30) . E-0(36) . E-0(48) . E-1(60) . --- . E-0(72) . E-0(84)
+
+[pattern Pattern 03]
+sq1_inst = lead 1
+sq1 = B-3(0) . C#4(48)
+sq2_inst = lead 1
+sq2 = G#2(0)
+noise_inst = drums 1
+noise = F-#(0) . F-#(6) . E-#(12) . E-#(18) . B-#(24) . F-#(30) . E-#(36) . E-#(42) . F-#(48) . F-#(54) . E-#(60) . E-#(66) . B-#(72) . F-#(78) . E-#(84) . E-#(90)
+dpcm = ---
+exp5_inst = pluck
+exp5 = B-2(0)
+exp6_inst = instrument 1 clone
+exp6 = E-0(0) . E-0(18) . E-0(30) . E-1(36) . D#0(48) . D#0(66) . D#0(78) . G-1(84)
+exp7_inst = bass 2
+exp7 = E-0(0) . E-0(18) . E-0(30) . E-1(36) . D#0(48) . D#0(66) . D#0(78) . G-1(84)
+
+[pattern Pattern 04]
+sq1_inst = lead 1
+sq1 = D#4(0) . E-4(72)
+sq2_inst = lead 1
+sq2 = G#2(0) . A#2(48)
+noise_inst = drums 1
+noise = F-#(0) . F-#(6) . E-#(12) . E-#(18) . B-#(24) . F-#(30) . E-#(36) . E-#(42) . F-#(48) . F-#(54) . E-#(60) . E-#(66) . B-#(72) . F-#(78) . E-#(84) . B-#(90)
+exp5_inst = pluck
+exp5 = D#3(0) . F#3(48)
+exp6 = ---
+exp7_inst = bass 2
+exp7 = G#0(0) . G#0(12) . G#0(24) . G#1(30) . F#0(36) . G#0(48) . G#0(66) . --- . G#1(84) . G#1(90)
+
+[pattern Pattern 05]
+sq1_inst = lead 1
+sq1 = D#4(0) . C#4(36) . D#4(72)
+sq2_inst = lead 1
+sq2 = B-2(0) . C#3(72)
+noise_inst = drums 1
+noise = F-#(0) . F-#(6) . E-#(12) . E-#(18) . B-#(24) . F-#(30) . E-#(36) . E-#(42) . 0-#(48) . B-#(54) . E-#(60) . E-#(66) . B-#(72) . F-#(78) . B-#(84) . B-#(90)
+dpcm_inst = dpcm instrument
+dpcm = D-3(48) . E-3(54) . --- . E-3(72) . --- . D#3(84) . D#3(90)
+exp5_inst = pluck
+exp5 = G#3(0) . A#3(72)
+exp7_inst = bass 2
+exp7 = G#0(0) . G#0(12) . G#0(24) . G#1(30) . F#0(36) . G#0(48) . G#0(66) . --- . G#1(84) . A#1(90)
+
+[pattern Pattern 06]
+sq1_inst = lead 1
+sq1 = B-3(0)
+sq2_inst = lead 1
+sq2 = B-2(0) . F#2(36) . G#2(72)
+noise_inst = drums 1
+noise = 0-#(0) . F-#(6) . E-#(12) . E-#(18) . B-#(24) . F-#(30) . E-#(36) . E-#(42) . 0-#(48) . B-#(54) . E-#(60) . E-#(66) . B-#(72) . F-#(78) . B-#(84) . B-#(90)
+dpcm_inst = dpcm instrument
+dpcm = D-3(0) . --- . E-3(24) . --- . D-3(48) . E-3(54) . --- . E-3(72) . --- . E-3(84) . E-3(90)
+exp5_inst = pluck
+exp5 = G#3(0) . A#3(36) . B-3(72)
+exp6_inst = instrument 1 clone
+exp6 = A-0(48) . A-1(66) . --- . A-0(84)
+exp7_inst = bass 2
+exp7 = B-1(0) . B-0(12) . B-0(24) . B-1(30) . B-0(36) . B-0(48) . B-1(66) . --- . B-0(84)
+
+[pattern Pattern 07]
+sq1_inst = lead 1
+sq1 = C#4(0) . A#3(48)
+sq2_inst = lead 1
+sq2 = E-3(0) . D#3(48)
+exp5_inst = pluck
+exp5 = D#4(0)
+exp6_inst = instrument 1 clone
+exp6 = G#0(0) . G#0(12) . G#0(24) . G#1(30) . F#0(36) . G#0(48) . G#0(66) . --- . G#1(84) . G#1(90)
+exp7_inst = bass 2
+exp7 = A#0(0) . A#1(12) . A#1(24) . A#1(30) . A#0(36) . A-0(48) . A-1(66) . --- . A-0(84)
+
+[pattern Pattern 08]
+sq1 = ---
+sq2_inst = lead 1
+sq2 = D#3(0,A) . D#1(6) . D#3(12) . D#1(18) . D#3(24) . D#1(30) . D#3(36) . D#1(42) . ---
+exp5_inst = pluck
+exp5 = G#3(0) . G-3(48)
+exp6_inst = instrument 1 clone
+exp6 = G#0(0) . G#0(12) . G#0(24) . G#1(30) . F#0(36) . G#0(48) . G#0(66) . --- . G#1(84) . A#1(90)
+exp7_inst = bass 2
+exp7 = E-0(0) . E-0(18) . E-0(30) . E-1(36) . D#0(48) . D#0(66) . D#0(78) . G-1(84)
+
+[pattern Pattern 09]
+sq1_inst = 
+sq1 = F#4(72,F)
+sq2_inst = lead 1
+sq2 = A#3(48,9)
+exp5_inst = pluck
+exp5 = G#3(0,E) . G#1(6) . G#3(12,C) . G#1(18) . G#3(24,9) . G#1(30) . G#3(36,4) . G#1(42) . ---
+exp6_inst = instrument 1 clone
+exp6 = B-1(0) . B-0(12) . B-0(24) . B-1(30) . B-0(36) . B-0(48) . B-1(66) . --- . B-0(84)
+
+[pattern Pattern 0A]
+sq1_inst = drums 2
+sq1 = G#4(0,F) G#2(3) G#4(6,B) B-2(9) G#4(12,E) D#3(15) G#4(18,A) G#3(21) G#4(24,D) G#2(27) G#4(30,9) B-2(33) G#4(36,C) D#3(39) G#4(42,7) G#3(45) G#4(48,B) G#2(51) G#4(54,6) B-2(57) G#4(60,A) D#3(63) G#4(66,5) G#3(69) G#4(72,9) G#2(75) G#4(78,4) B-2(81) G#4(84,8) G#2(87) G#4(90,3) B-2(93)
+sq2_inst = lead 1
+sq2 = B-3(0) . C#4(48)
+exp5_inst = pluck
+exp5 = G#2(0,F) . D#2(48)
+exp6_inst = instrument 1 clone
+exp6 = A#0(0) . A#1(12) . A#1(24) . A#1(30) . A#0(36) . A-0(48) . A-1(66) . --- . A-0(84)
+
+[pattern Pattern 0B]
+sq1_inst = drums 2
+sq1 = G#4(0,7) G#2(3) G#4(6,5) B-2(9) G#4(12,9) D#3(15) G#4(18,6) G#3(21) G#4(24,B) G#2(27) G#4(30,7) B-2(33) G#4(36,C) D#3(39) G#4(42,7) G#3(45) G#4(48,B) G#2(51) G#4(54,6) B-2(57) G#4(60,A) D#3(63) G#4(66,5) G#3(69) G#4(72,9) G#2(75) G#4(78,4) B-2(81) G#4(84,8) G#2(87) G#4(90,3) B-2(93)
+sq2_inst = lead 1
+sq2 = E-4(0) . D#4(48)
+exp5_inst = pluck
+exp5 = D#3(0) . D-3(72)
+exp6_inst = instrument 1 clone
+exp6 = E-0(0) . E-0(18) . E-0(30) . E-1(36) . D#0(48) . D#0(66) . D#0(78) . G-1(84)
+
+[pattern Pattern 0C]
+sq1_inst = drums 2
+sq1 = A#4(0,7) G-2(3) A#4(6,5) A#2(9) A#4(12,9) D#3(15) A#4(18,6) G-3(21) A#4(24,B) G-2(27) A#4(30,7) A#2(33) A#4(36,C) D#3(39) A#4(42,7) G-3(45) A-4(48,B) F#2(51) F#4(54,6) A-2(57) A-4(60,A) D-3(63) F#4(66,5) F#3(69) A-4(72,9) F#2(75) F#4(78,4) A-2(81) A-4(84,8) F#2(87) F#4(90,3) A-2(93)
+exp5_inst = pluck
+exp5 = D#3(0) . G-3(24) . D-3(48) . F#3(72)
+
+[pattern Pattern 0D]
+sq1 = ---
+exp5_inst = pluck
+exp5 = B-3(0,B) . --- . B-3(12) . --- . B-3(24) . --- . B-3(36) . --- . B-3(48) . --- . A#3(66) . --- . B-3(84)
+
+[pattern Pattern 0E]
+sq1_inst = drums 2
+sq1 = E-4(0,7) E-2(3) E-4(6,5) G#2(9) E-4(12,9) B-2(15) E-4(18,6) E-3(21) E-4(24,B) E-2(27) E-4(30,7) G#2(33) E-4(36,C) B-2(39) E-4(42,7) E-3(45) E-4(48,B) E-2(51) E-4(54,6) G#2(57) E-4(60,A) B-2(63) E-4(66,5) E-3(69) E-4(72,9) E-2(75) E-4(78,4) G#2(81) E-4(84,8) E-2(87) E-4(90,3) G#2(93)
+exp5_inst = pluck
+exp5 = --- . B-3(12) . --- . B-3(24) . --- . B-3(36) . --- . B-3(48) . --- . C#4(66) . --- . D#4(84)
+
+[pattern Pattern 0F]
+sq1_inst = drums 2
+sq1 = E-4(0,7) E-2(3) E-4(6,5) G#2(9) E-4(12,9) B-2(15) E-4(18,6) E-3(21) E-4(24,B) E-2(27) E-4(30,7) G#2(33) E-4(36,C) B-2(39) E-4(42,7) E-3(45) D#4(48,B) D#2(51) D#4(54,6) G-2(57) D#4(60,A) A#2(63) D#4(66,5) D#3(69) D#4(72,9) D#2(75) D#4(78,4) G-2(81) D#4(84,8) D#2(87) D#4(90,3) G-2(93)
+exp5_inst = pluck
+exp5 = --- . D#4(12) . --- . D#4(24) . --- . D#4(36) . --- . D#4(48) . --- . D#4(66) . --- . D#4(84)
+
+[order]
+Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 00 * 1
+Pattern 00:Pattern 00:Pattern 00:Pattern 01:Pattern 01:Pattern 00:Pattern 00:Pattern 00 * 1
+Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 00 * 1
+Pattern 00:Pattern 00:Pattern 00:Pattern 02:Pattern 02:Pattern 00:Pattern 01:Pattern 01 * 1
+Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 02:Pattern 02 * 1
+Pattern 00:Pattern 00:Pattern 00:Pattern 01:Pattern 01:Pattern 00:Pattern 02:Pattern 02 * 1
+Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 02:Pattern 02 * 1
+Pattern 00:Pattern 00:Pattern 00:Pattern 02:Pattern 02:Pattern 00:Pattern 03:Pattern 03 * 1
+Pattern 01:Pattern 01:Pattern 00:Pattern 00:Pattern 00:Pattern 01:Pattern 00:Pattern 00 * 1
+Pattern 00:Pattern 02:Pattern 00:Pattern 01:Pattern 01:Pattern 02:Pattern 00:Pattern 00 * 1
+Pattern 02:Pattern 03:Pattern 00:Pattern 00:Pattern 00:Pattern 03:Pattern 00:Pattern 00 * 1
+Pattern 03:Pattern 04:Pattern 00:Pattern 02:Pattern 02:Pattern 04:Pattern 01:Pattern 01 * 1
+Pattern 04:Pattern 05:Pattern 00:Pattern 00:Pattern 00:Pattern 05:Pattern 02:Pattern 02 * 1
+Pattern 05:Pattern 06:Pattern 00:Pattern 01:Pattern 01:Pattern 06:Pattern 02:Pattern 02 * 1
+Pattern 06:Pattern 03:Pattern 00:Pattern 00:Pattern 00:Pattern 07:Pattern 02:Pattern 02 * 1
+Pattern 07:Pattern 07:Pattern 00:Pattern 02:Pattern 02:Pattern 08:Pattern 03:Pattern 03 * 1
+Pattern 08:Pattern 08:Pattern 00:Pattern 03:Pattern 03:Pattern 09:Pattern 04:Pattern 04 * 1
+Pattern 00:Pattern 00:Pattern 00:Pattern 04:Pattern 04:Pattern 00:Pattern 05:Pattern 05 * 1
+Pattern 00:Pattern 00:Pattern 00:Pattern 03:Pattern 04:Pattern 00:Pattern 05:Pattern 06 * 1
+Pattern 09:Pattern 00:Pattern 00:Pattern 05:Pattern 05:Pattern 00:Pattern 06:Pattern 07 * 1
+Pattern 0A:Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 07:Pattern 04 * 1
+Pattern 0B:Pattern 00:Pattern 00:Pattern 01:Pattern 01:Pattern 00:Pattern 08:Pattern 05 * 1
+Pattern 0B:Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 09:Pattern 06 * 1
+Pattern 0C:Pattern 00:Pattern 00:Pattern 02:Pattern 02:Pattern 00:Pattern 0A:Pattern 07 * 1
+Pattern 0D:Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 0A:Pattern 07:Pattern 04 * 1
+Pattern 00:Pattern 00:Pattern 00:Pattern 01:Pattern 01:Pattern 02:Pattern 08:Pattern 05 * 1
+Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 0B:Pattern 09:Pattern 06 * 1
+Pattern 09:Pattern 00:Pattern 00:Pattern 02:Pattern 02:Pattern 0C:Pattern 0A:Pattern 07 * 1
+Pattern 0A:Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 0D:Pattern 07:Pattern 04 * 1
+Pattern 0B:Pattern 00:Pattern 00:Pattern 01:Pattern 01:Pattern 0E:Pattern 08:Pattern 05 * 1
+Pattern 0B:Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 0F:Pattern 09:Pattern 06 * 1
+Pattern 0C:Pattern 00:Pattern 00:Pattern 02:Pattern 02:10:Pattern 0A:Pattern 07 * 1
+Pattern 0A:Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 0D:Pattern 07:Pattern 04 * 1
+Pattern 0B:Pattern 00:Pattern 00:Pattern 01:Pattern 01:Pattern 0E:Pattern 08:Pattern 05 * 1
+Pattern 0B:Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 0F:Pattern 09:Pattern 06 * 1
+Pattern 0C:Pattern 00:Pattern 00:Pattern 02:Pattern 02:10:Pattern 0A:Pattern 07 * 1
+Pattern 0E:Pattern 00:Pattern 00:Pattern 00:Pattern 00:11:Pattern 02:Pattern 02 * 1
+Pattern 0E:Pattern 09:Pattern 00:Pattern 01:Pattern 01:12:Pattern 02:Pattern 02 * 1
+Pattern 0E:Pattern 0A:Pattern 00:Pattern 00:Pattern 00:13:Pattern 02:Pattern 02 * 1
+Pattern 0F:Pattern 0B:Pattern 01:Pattern 06:Pattern 06:14:Pattern 0B:Pattern 08 * 1
+
+[track "Boss 2"]
+rows = 144
+speed = 1
+tempo = 150
+
+[pattern Pattern 00]
+dpcm_inst = dpcm instrument
+dpcm = D-3(0) . --- . D-3(36) . --- . D-3(72) . --- . D-3(108) . ---
+exp6_inst = instrument 1 clone
+exp6 = C-1(0) . C-1(9) . C-1(18) . C-1(27) . C-1(36) . C-1(45) . C-1(54) . D-1(63) . D#1(72) . D#1(81) . D#1(90) . D#1(99) . D#1(108) . D#1(117) . D#1(126) . D#1(135)
+exp7_inst = bass 2
+exp7 = C-1(0) . C-1(9) . C-1(18) . C-1(27) . C-1(36) . C-1(45) . C-1(54) . D-1(63) . D#1(72) . D#1(81) . D#1(90) . D#1(99) . D#1(108) . D#1(117) . D#1(126) . D#1(135)
+
+[pattern Pattern 01]
+sq1_inst = 
+sq1 = G-2(0) . G-2(36) . G#2(72) . B-1(108)
+sq2_inst = 
+sq2 = C-3(0) . B-2(36) . C-3(72) . G-2(108)
+noise_inst = noise_symbal
+noise = E-#(72) . D-#(90) . C-#(108) . C-#(126)
+dpcm_inst = dpcm instrument
+dpcm = D-3(0) . --- . D-3(18) . --- . D-3(36) . --- . D-3(54) . --- . E-3(72) . D-3(81) . E-3(90) . D-3(99) . E-3(108) . E-3(117) . D#3(126) . D#3(135)
+exp5_inst = vol 10
+exp5 = C-4(0) . === . G-3(36) . B-3(63) . C-4(72) . D#4(90) . D-4(108) . B-3(126)
+exp6_inst = instrument 1 clone
+exp6 = D-1(0) . D-1(9) . D-1(18) . D-1(27) . D-1(36) . D-1(45) . D-1(54) . D-1(63) . G-1(72) . G-1(81) . G-1(90) . G-1(99) . B-1(108) . B-1(117) . B-1(126) . B-1(135)
+exp7_inst = bass 2
+exp7 = D-1(0) . D-1(9) . D-1(18) . D-1(27) . D-1(36) . D-1(45) . D-1(54) . D-1(63) . G-1(72) . G-1(81) . G-1(90) . G-1(99) . B-1(108) . B-1(117) . B-1(126) . B-1(135)
+
+[pattern Pattern 02]
+sq1_inst = 
+sq1 = G-2(0) . D#2(36) . D-2(72) . B-1(108)
+sq2_inst = 
+sq2 = C-3(0) . G#2(36) . F-2(72) . G-2(108)
+noise_inst = drums 1
+noise = E-#(0,8) . D-#(9) . D-#(14) D-#(18) . E-#(27) . E-#(32) E-#(36) . D-#(45) . D-#(50) D-#(54) . E-#(63) . E-#(68) E-#(72) . D-#(81) . D-#(86) D-#(90) . E-#(99) . E-#(104) E-#(108) . D-#(117) . D-#(122) B-#(126,A)
+dpcm_inst = dpcm instrument
+dpcm = D-3(0) . --- . E-3(18) . --- . D-3(45) . E-3(54) . --- . D-3(72) . --- . E-3(90) . --- . D-3(117) . E-3(126) . ---
+exp5_inst = vol 10
+exp5 = C-4(0) . D#3(9) . D#4(18) . D#3(27) . D-4(36) . G#3(45) . F#4(54) . G#3(63) . G-4(72) . D-3(81) . G#4(90) . C-3(99) . G-4(108) . B-2(117) . B-4(126) . B-2(135)
+exp6_inst = instrument 1 clone
+exp6 = C-2(0) . C-0(9) . ---
+exp7_inst = bass 2
+exp7 = C-2(0) . C-0(9) . ---
+
+[pattern Pattern 03]
+sq1_inst = 
+sq1 = G-2(0) . B-1(36) . C-2(72) . C-2(108)
+sq2_inst = 
+sq2 = C-3(0) . G#2(36) . D#2(72) . D#2(108)
+noise_inst = drums 1
+noise = A-#(0,9) . E-#(27,8) . E-#(32) E-#(36) . D-#(45) . D-#(50) D-#(54) . E-#(63) . E-#(68) E-#(72) . D-#(81) . D-#(86) D-#(90) . E-#(99) . E-#(104) E-#(108) . D-#(117) . D-#(122) D-#(126) . E-#(135) . E-#(140)
+dpcm_inst = dpcm instrument
+dpcm = D-3(0) . --- . E-3(18) . --- . D-3(45) . E-3(54) . --- . D-3(72) . --- . E-3(90) . --- . D-3(117) . E-3(126) . E-3(135)
+exp5_inst = vol 10
+exp5 = C-5(0) . C-4(18) . G-3(36) . B-3(63) . C-4(72) . D#4(90) . D-4(108) . B-3(126)
+exp6_inst = instrument 1 clone
+exp6 = C-1(0) . C-2(9) . C-1(18) . C-2(27) . D#1(36) . D#2(45) . D#1(54) . D#2(63) . G#0(72) . G#1(81) . G#0(90) . A#0(99) . B-0(108) . B-1(117) . B-0(126) . B-1(135)
+exp7_inst = bass 2
+exp7 = C-1(0) . C-2(9) . C-1(18) . C-2(27) . D#1(36) . D#2(45) . D#1(54) . D#2(63) . G#0(72) . G#1(81) . G#0(90) . A#0(99) . B-0(108) . B-1(117) . B-0(126) . B-1(135)
+
+[pattern Pattern 04]
+sq1_inst = 
+sq1 = C-4(0) . G-3(9) . C-4(18) . G-3(27) . B-3(36) . F#3(45) . B-3(54) . F#3(63) . C-4(72) . G-3(81) . C-4(90) . G-3(99) . C-4(108) . G#3(117) . C-4(126) . G#3(135)
+sq2_inst = 
+sq2 = G-3(0) . D#3(9) . G-3(18) . D#3(27) . F#3(36) . D-3(45) . F#3(54) . D-3(63) . G-3(72) . D#3(81) . G-3(90) . D#3(99) . G#3(108) . C-3(117) . G#3(126) . C-3(135)
+noise_inst = drums 1
+noise = E-#(0,8) . D-#(9) . D-#(14) D-#(18) . E-#(27) . E-#(32) E-#(36) . D-#(45) . D-#(50) D-#(54) . E-#(63) . E-#(68) E-#(72) . D-#(81) . D-#(86) D-#(90) . E-#(99) . E-#(104) E-#(108) . D-#(117) . D-#(122) D-#(126) . E-#(135) . E-#(140)
+dpcm_inst = dpcm instrument
+dpcm = D-3(0) . --- . E-3(18) . --- . D-3(45) . E-3(54) . --- . D-3(72) . --- . E-3(90) . --- . D-3(117) . E-3(126) . E-3(135) . E-3(140)
+exp5_inst = vol 10
+exp5 = C-4(0) . C-3(9) . B-3(18) . C-3(27) . G#3(36) . G#2(45) . G-3(54) . G#2(63) . G-3(72) . G#3(81) . D-3(90) . D#3(99) . C-3(108) . C-2(126)
+exp6_inst = instrument 1 clone
+exp6 = C-1(0) . C-2(9) . G-1(18) . G-2(27) . G#0(36) . G#1(45) . D#1(54) . D#2(63) . D-1(72) . D-2(81) . C-1(90) . C-2(99) . B-0(108) . B-1(117) . B-0(126) . B-1(135)
+exp7_inst = bass 2
+exp7 = C-1(0) . C-2(9) . G-1(18) . G-2(27) . G#0(36) . G#1(45) . D#1(54) . D#2(63) . D-1(72) . D-2(81) . C-1(90) . C-2(99) . B-0(108) . B-1(117) . B-0(126) . B-1(135)
+
+[pattern Pattern 05]
+sq1_inst = 
+sq1 = C-4(0) . G-3(9) . C-4(18) . G-3(27) . G#3(36) . F-3(45) . C-4(54) . G-3(63) . C-4(72) . G#3(81) . C-4(90) . G-3(99) . B-3(108) . F-3(117) . B-3(126) . D-3(135)
+sq2_inst = 
+sq2 = G-3(0) . C-3(9) . G-3(18) . C-3(27) . F-3(36) . D-3(45) . G-3(54) . C-3(63) . G#3(72) . D#3(81) . G-3(90) . D#3(99) . F-3(108) . B-2(117) . D-3(126) . B-2(135)
+noise_inst = drums 1
+noise = E-#(0,8) . D-#(9) . D-#(14) D-#(18) . E-#(27) . E-#(32) E-#(36) . D-#(45) . D-#(50) D-#(54) . E-#(63) . E-#(68) E-#(72) . D-#(81) . D-#(86) D-#(90) . E-#(99) . E-#(104) C-#(108) . B-#(126)
+dpcm_inst = dpcm instrument
+dpcm = D-3(0) . --- . E-3(18) . --- . D-3(45) . E-3(54) . --- . D-3(72) . --- . E-3(90) . --- . D-3(117) . E-3(126) . E-3(135) . E-3(140)
+exp5 = ---
+exp6_inst = instrument 1 clone
+exp6 = C-1(0) . C-2(9) . G-1(18) . G-2(27) . G#0(36) . G#1(45) . B-0(54) . B-1(63) . C-1(72) . C-2(81) . C-1(90) . C-2(99) . C-0(108) . C-1(117) . C-0(126) . C-1(135)
+exp7_inst = bass 2
+exp7 = C-1(0) . C-2(9) . G-1(18) . G-2(27) . G#0(36) . G#1(45) . B-0(54) . B-1(63) . C-1(72) . C-2(81) . C-1(90) . C-2(99) . C-0(108) . C-1(117) . C-0(126) . C-1(135)
+
+[pattern Pattern 06]
+sq1_inst = 
+sq1 = C-4(0) . G-3(9) . C-4(18) . G-3(27) . B-3(36) . G-3(45) . B-3(54) . G-3(63) . C-4(72) . G#3(81) . C-4(90) . G-3(99) . G-3(108) . C-3(117) . G-3(126) . C-3(135)
+sq2_inst = 
+sq2 = G-3(0) . D-3(9) . G-3(18) . D-3(27) . F-3(36) . D-3(45) . F-3(54) . D-3(63) . G#3(72) . D#3(81) . G-3(90) . D#3(99) . C-3(108) . G-2(117) . C-3(126) . G-2(135)
+noise_inst = noise_symbal
+noise = A-#(0) . D-#(27) . C-#(36) . D-#(45) . B-#(54) . D-#(63) . C-#(72) . D-#(81) . B-#(90) . D-#(99) . C-#(108) . D-#(117) . B-#(126) . D-#(135)
+exp5_inst = vol 10
+exp5 = C-4(0) . B-3(36) . C-4(72) . D-4(99) . D#4(108)
+exp6_inst = bass 2
+exp6 = C-1(0) . B-0(36) . C-1(72) . G-0(99) . G#0(108)
+exp7_inst = bass 2
+exp7 = C-1(0) . B-0(36) . C-1(72) . G-0(99) . G#0(108)
+
+[pattern Pattern 07]
+sq1_inst = 
+sq1 = C-4(0) . G-3(9) . C-4(18) . G-3(27) . B-3(36) . G-3(45) . B-3(54) . G-3(63) . C-4(72) . G#3(81) . C-4(90) . G-3(99) . G-3(108) . C-3(117) . G-3(126) . C-3(135)
+sq2_inst = 
+sq2 = G-3(0) . D-3(9) . G-3(18) . D-3(27) . F-3(36) . D-3(45) . F-3(54) . D-3(63) . G#3(72) . D#3(81) . G-3(90) . D#3(99) . C-3(108) . G-2(117) . C-3(126) . G-2(135)
+noise_inst = noise_symbal
+noise = C-#(0) . D-#(9) . B-#(18) . D-#(27) . C-#(36) . D-#(45) . B-#(54) . D-#(63) . C-#(72) . D-#(81) . B-#(90) . D-#(99) . C-#(108) . D-#(117) . B-#(126) . D-#(135)
+exp5_inst = vol 10
+exp5 = C-4(0) . D#4(18) . D-4(36) . G-4(54) . G#4(72) . G-4(90) . B-3(108) . G-3(126)
+exp6_inst = bass 2
+exp6 = C-1(0) . D#1(18) . D-1(36) . G-1(54) . G#1(72) . G-1(90) . F-1(108) . D-1(126)
+exp7_inst = bass 2
+exp7 = C-1(0) . D#1(18) . D-1(36) . G-1(54) . G#1(72) . G-1(90) . F-1(108) . D-1(126)
+
+[order]
+Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 00 * 1
+Pattern 00:Pattern 00:Pattern 00:Pattern 01:Pattern 01:Pattern 00:Pattern 01:Pattern 01 * 1
+Pattern 00:Pattern 00:Pattern 00:Pattern 02:Pattern 02:Pattern 00:Pattern 02:Pattern 02 * 1
+Pattern 01:Pattern 01:Pattern 00:Pattern 03:Pattern 02:Pattern 00:Pattern 03:Pattern 03 * 1
+Pattern 02:Pattern 02:Pattern 00:Pattern 04:Pattern 03:Pattern 00:Pattern 04:Pattern 04 * 1
+Pattern 01:Pattern 01:Pattern 00:Pattern 04:Pattern 02:Pattern 00:Pattern 03:Pattern 03 * 1
+Pattern 03:Pattern 03:Pattern 00:Pattern 04:Pattern 03:Pattern 00:Pattern 05:Pattern 05 * 1
+Pattern 01:Pattern 01:Pattern 00:Pattern 04:Pattern 02:Pattern 01:Pattern 03:Pattern 03 * 1
+Pattern 02:Pattern 02:Pattern 00:Pattern 04:Pattern 03:Pattern 02:Pattern 04:Pattern 04 * 1
+Pattern 01:Pattern 01:Pattern 00:Pattern 04:Pattern 02:Pattern 03:Pattern 03:Pattern 03 * 1
+Pattern 03:Pattern 03:Pattern 00:Pattern 04:Pattern 03:Pattern 04:Pattern 05:Pattern 05 * 1
+Pattern 01:Pattern 01:Pattern 00:Pattern 04:Pattern 02:Pattern 01:Pattern 03:Pattern 03 * 1
+Pattern 02:Pattern 02:Pattern 00:Pattern 04:Pattern 03:Pattern 02:Pattern 04:Pattern 04 * 1
+Pattern 01:Pattern 01:Pattern 00:Pattern 04:Pattern 02:Pattern 03:Pattern 03:Pattern 03 * 1
+Pattern 03:Pattern 03:Pattern 00:Pattern 04:Pattern 03:Pattern 04:Pattern 05:Pattern 05 * 1
+Pattern 01:Pattern 01:Pattern 00:Pattern 04:Pattern 02:Pattern 05:Pattern 03:Pattern 03 * 1
+Pattern 02:Pattern 02:Pattern 00:Pattern 04:Pattern 03:Pattern 00:Pattern 04:Pattern 04 * 1
+Pattern 01:Pattern 01:Pattern 00:Pattern 04:Pattern 02:Pattern 00:Pattern 03:Pattern 03 * 1
+Pattern 03:Pattern 03:Pattern 00:Pattern 05:Pattern 03:Pattern 00:Pattern 05:Pattern 05 * 1
+Pattern 04:Pattern 04:Pattern 00:Pattern 06:Pattern 02:Pattern 06:Pattern 06:Pattern 06 * 1
+Pattern 05:Pattern 05:Pattern 00:Pattern 07:Pattern 04:Pattern 07:Pattern 07:Pattern 07 * 1
+Pattern 04:Pattern 04:Pattern 00:Pattern 07:Pattern 02:Pattern 06:08:08 * 1
+Pattern 06:Pattern 06:Pattern 00:08:Pattern 04:08:09:09 * 1
+Pattern 04:Pattern 04:Pattern 00:Pattern 06:Pattern 02:Pattern 06:Pattern 06:Pattern 06 * 1
+Pattern 05:Pattern 05:Pattern 00:Pattern 07:Pattern 04:Pattern 07:Pattern 07:Pattern 07 * 1
+Pattern 04:Pattern 04:Pattern 00:Pattern 07:Pattern 02:Pattern 06:08:08 * 1
+Pattern 07:Pattern 07:Pattern 01:09:Pattern 05:09:0A:0A * 1
+
+[track "Neon Towers"]
+rows = 160
+speed = 1
+tempo = 150
+
+[pattern Pattern 00]
+sq1_inst = drums 2
+sq1 = A#3(0) . C-4(10) . C#4(20) . F#3(30) . A-3(40) . A#3(50) . A-2(60) . C-3(70)
+noise_inst = drums 1
+noise = E-#(0,8) . --- . D-#(10) . C-#(15) . C-#(20) . --- . E-#(30) . --- . C-#(40) . --- . E-#(50) . --- . C-#(60) . --- . E-#(70) . ---
+dpcm_inst = dpcm instrument
+dpcm = D-3(0) . E-3(10) . E-3(15) . E-3(20) . D-3(30) . E-3(40) . D-3(50) . E-3(60) . E-3(70)
+exp7_inst = bass 2
+exp7 = A#0(0) . C-1(10) . C#1(20) . D#1(30) . F-1(40) . F#1(50) . A-1(60) . C-2(70)
+
+[pattern Pattern 01]
+sq1_inst = drums 2
+sq1 = C#3(0,8) . C#3(10) . C#3(20) . C#3(30) . C#3(40) . C#3(50) . C#3(60) . C#3(70) . C#3(80) . C#3(90) . C#3(100) . C#3(110) . C#3(120) . C#3(130) . C#3(150)
+sq2_inst = drums 2
+sq2 = A#2(0,6) . A#2(10) . A#2(20) . A#2(30) . A#2(40) . A#2(50) . A#2(60) . A#2(70) . A#2(80) . A#2(90) . A#2(100) . A#2(110) . A#2(120) . A#2(130) . A#2(150)
+noise_inst = drums 1
+noise = E-#(0) . --- . D-#(10) . --- . C-#(20) . D-#(30) . --- . E-#(40) . --- . D-#(50) . --- . C-#(60) . D-#(70) . --- . E-#(80) . --- . D-#(90) . --- . C-#(100) . --- . D-#(120) . --- . D-#(130) . --- . C-#(150)
+dpcm_inst = dpcm instrument
+dpcm = D-3(0) . --- . E-3(20) . --- . D-3(40) . --- . E-3(60) . --- . D-3(80) . --- . E-3(100) . --- . D-3(120) . D-3(130) . --- . E-3(150)
+exp5_inst = vol 4
+exp5 = A#3(0,C) . C-4(10) . C#4(20) . F-3(30) . C#3(40) . C-3(50) . A#2(60) . A-2(70) . A#2(80) . F-1(90) . A-1(100) . A#1(110) . C#2(120) . F-2(130) . A-2(140) . A#2(150)
+exp6_inst = synth
+exp6 = --- . A#3(15) . C-4(25) . C#4(35) . F-3(45) . C#3(55) . C-3(65) . A#2(75) . A-2(85) . A#2(95) . F-1(105) . A-1(115) . A#1(125) . C#2(135) . F-2(145) . A-2(155)
+exp7_inst = bass 2
+exp7 = A#0(0) . A#0(10) . A#0(20) . A#0(30) . A#0(40) . A#0(50) . A#0(60) . A#0(70) . A#0(80) . A#0(90) . A#0(100) . A#0(110) . A#0(120) . A#0(130) . A#0(150)
+
+[pattern Pattern 02]
+sq1_inst = drums 2
+sq1 = C-3(0) . C-3(10) . C-3(20) . C-3(30) . C-3(40) . C-3(50) . C-3(60) . C-3(70) . A-2(80) . A-2(90) . A-2(100) . A-2(110) . A-2(120) . A-2(130) . A-2(150)
+sq2_inst = drums 2
+sq2 = D#3(0) . D#3(10) . D#3(20) . D#3(30) . D#3(40) . D#3(50) . D#3(60) . D#3(70) . C-3(80) . C-3(90) . C-3(100) . C-3(110) . C-3(120) . C-3(130) . C-3(150)
+noise_inst = drums 1
+noise = E-#(0) . --- . D-#(10) . --- . C-#(20) . D-#(30) . --- . E-#(40) . --- . D-#(50) . --- . C-#(60) . D-#(70) . --- . E-#(80) . --- . D-#(90) . --- . C-#(100) . --- . D-#(120) . --- . D-#(130) . --- . C-#(150) . C-#(155)
+dpcm_inst = dpcm instrument
+dpcm = D-3(0) . --- . E-3(20) . --- . D-3(40) . --- . E-3(60) . --- . D-3(80) . --- . E-3(100) . --- . D-3(120) . D-3(130) . --- . E-3(150) . E-3(155)
+exp5_inst = vol 4
+exp5 = C-3(0) . A#2(30) . C-3(40) . A#2(50) . A-2(60) . F-2(70) . F#2(80) . A-2(100) . F#2(120) . D#2(140)
+exp6_inst = synth
+exp6 = A#2(5) . C-3(15) . A#2(45) . C-3(55) . A#2(65) . A-2(75) . F-2(85) . F#2(95) . A-2(115) . F#2(135) . D#2(155)
+exp7_inst = bass 2
+exp7 = C-1(0) . C-1(10) . C-1(20) . C-1(30) . C-1(40) . C-1(50) . C-1(60) . C-1(70) . A-0(80) . A-0(90) . A-0(100) . A-0(110) . A-0(120) . A-0(130) . A-0(150)
+
+[pattern Pattern 03]
+sq1_inst = drums 2
+sq1 = F#3(0) . F#3(10) . F#3(20) . F#3(30) . F#3(40) . F#3(50) . F#3(60) . F#3(70) . F#3(80) . F#3(90) . F#3(100) . F#3(110) . F#3(120) . F#3(130) . F#3(140) . F#3(150)
+sq2_inst = drums 2
+sq2 = C#3(0) . C#3(10) . C#3(20) . C#3(30) . C#3(40) . C#3(50) . C#3(60) . C#3(70) . C#3(80) . C#3(90) . C#3(100) . C#3(110) . C#3(120) . C#3(130) . C#3(140) . C#3(150)
+noise_inst = noise_symbal
+noise = D-#(0) . B-#(20) . D-#(40) . B-#(50) . D-#(70) . D-#(80) . B-#(100) . D-#(120) . B-#(130) . D-#(150)
+dpcm_inst = dpcm instrument
+dpcm = D-3(0) . --- . E-3(20) . --- . D-3(40) . E-3(50) . --- . D-3(70) . D-3(80) . --- . E-3(100) . --- . D-3(120) . E-3(130) . --- . D-3(150)
+exp5_inst = vol 4
+exp5 = F-2(0) . A#2(10) . C#3(20) . E-3(30) . F-3(40) . D#3(60) . G#3(80) . E-3(100) . F-3(120) . A-3(150)
+exp6_inst = synth
+exp6 = F-2(15) . A#2(25) . C#3(35) . E-3(45) . F-3(55) . D#3(75) . G#3(95) . E-3(115) . F-3(135)
+exp7_inst = bass 2
+exp7 = F#0(0) . F#0(10) . F#0(20) . F#0(30) . F#0(40) . F#1(50) . F#0(70) . F#0(80) . F#0(90) . F#0(100) . F#0(110) . F#0(120) . F#1(130) . F#0(150)
+
+[pattern Pattern 04]
+sq1_inst = drums 2
+sq1 = F-3(0) . F-3(10) . F-3(20) . F-3(30) . F-3(40) . F-3(50) . F-3(60) . F-3(70) . F-3(80) . F-3(90) . F-3(100) . F-3(110) . F-3(120) . F-3(130) . F-3(140) . F-3(150)
+sq2_inst = drums 2
+sq2 = C#3(0) . C#3(10) . C#3(20) . C#3(30) . C#3(40) . C#3(50) . C#3(60) . C#3(70) . C-3(80) . C-3(90) . C-3(100) . C-3(110) . C-3(120) . C-3(130) . C-3(140) . C-3(150)
+noise_inst = noise_symbal
+noise = D-#(0) . B-#(20) . D-#(40) . B-#(60) . D-#(80) . B-#(100) . D-#(120) . B-#(140)
+dpcm_inst = dpcm instrument
+dpcm = D-3(0) . --- . E-3(20) . --- . D-3(40) . D-3(50) . E-3(60) . --- . D-3(80) . --- . E-3(100) . --- . D-3(120) . D-3(130) . E-3(140) . ---
+exp5_inst = vol 4
+exp5 = A#3(0) . A-3(10) . C-4(20) . A#3(30) . F-4(40) . D#4(50) . C#4(60) . G#4(70) . A-4(80) . D#4(100) . F-4(120)
+exp6_inst = synth
+exp6 = A-3(5) . A#3(15) . A-3(25) . C-4(35) . A#3(45) . F-4(55) . D#4(65) . C#4(75) . G#4(85) . A-4(95) . D#4(115) . F-4(135)
+exp7_inst = bass 2
+exp7 = A#0(0) . A#0(10) . A#0(20) . A#0(30) . A#0(40) . A#1(50) . A#0(60) . A#0(70) . G#0(80) . G#0(90) . G#0(100) . G#0(110) . G#0(120) . G#1(130) . G#0(140) . G#0(150)
+
+[pattern Pattern 05]
+sq1_inst = guitar
+sq1 = --- . F-4(20) . --- . F-4(60) . --- . F-4(100) . --- . F-4(140)
+sq2_inst = drums 2
+sq2 = A-2(0) . A-2(10) . A-2(20) . A-2(30) . A-2(40) . A-2(50) . A-2(60) . A-2(70) . C-3(80) . C-3(90) . C-3(100) . C-3(110) . C-3(120) . C-3(130) . ---
+noise_inst = noise_symbal
+noise = D-#(0) . B-#(20) . D-#(40) . B-#(60) . D-#(80) . B-#(100) . D-#(120) . B-#(140)
+dpcm_inst = dpcm instrument
+dpcm = D-3(0) . --- . E-3(20) . --- . D-3(40) . D-3(50) . E-3(60) . --- . D-3(80) . --- . E-3(100) . --- . D-3(120) . D-3(130) . E-3(140) . ---
+exp5_inst = vol 4
+exp5 = C-3(0) . A#2(30) . C-3(40) . A#2(50) . A-2(60) . F-2(70) . F#2(80) . F-2(100) . F#2(120) . A-2(140)
+exp6_inst = synth
+exp6 = --- . A#3(15) . C-4(25) . C#4(35) . F-3(45) . C#3(55) . C-3(65) . A#2(75) . A-2(85) . A#2(95) . F-1(105) . A-1(115) . A#1(125) . C#2(135) . F-2(145) . A-2(155)
+exp7_inst = bass 2
+exp7 = C#1(0) . C#1(10) . C#1(20) . C#1(30) . C#1(40) . C#2(50) . C#1(60) . C#1(70) . C-1(80) . C-1(90) . C-1(100) . C-1(110) . C-1(120) . C-2(130) . C-1(140) . C-1(150)
+
+[pattern Pattern 06]
+sq1_inst = pizzicatto echo
+sq1 = F#3(0,6) . C#3(80)
+sq2_inst = pizzicatto echo
+sq2 = C#4(0) . G#3(80)
+exp5_inst = vol 4
+exp5 = A#2(0) . F-2(10) . A#2(20) . C#3(30) . F-3(40) . D#3(60) . G#3(80) . E-3(100) . F-3(120) . A-3(150)
+exp6_inst = synth
+exp6 = A#2(5) . C-3(15) . A#2(45) . C-3(55) . A#2(65) . A-2(75) . F-2(85) . F#2(95) . F-2(115) . F#2(135) . A-2(155)
+exp7_inst = bass 2
+exp7 = F-1(0) . F-1(10) . F-1(20) . F-1(30) . F-1(40) . F-2(50) . F-1(60) . F-1(70) . A-1(80) . A-1(90) . A-1(100) . A-1(110) . A-1(120) . A-2(130) . A-1(140) . A-1(150)
+
+[pattern Pattern 07]
+sq1_inst = pizzicatto echo
+sq1 = D#3(0) . A#2(80)
+sq2_inst = pizzicatto echo
+sq2 = G#3(0) . F-3(80)
+exp5_inst = vol 4
+exp5 = A#3(0) . A-3(10) . C-4(20) . A#3(30) . F-4(40) . D#4(50) . C#4(60) . G#4(70) . A-4(80) . F-4(110) . C-5(120) . A-4(140)
+exp6_inst = synth
+exp6 = A#2(15) . F-2(25) . A#2(35) . C#3(45) . F-3(55) . D#3(75) . G#3(95) . E-3(115) . F-3(135)
+exp7_inst = bass 2
+exp7 = A#0(0) . A#0(10) . A#0(20) . A#0(30) . A#0(40) . A#0(50) . A#0(60) . A#0(70) . A#0(80) . A#0(90) . A#0(100) . A#0(110) . A#0(120) . A#1(130) . A#0(140) . A#0(150)
+
+[pattern Pattern 08]
+sq1_inst = pizzicatto echo
+sq1 = D#3(0) . C-3(80)
+sq2_inst = pizzicatto echo
+sq2 = A#3(0) . A-3(80)
+exp5_inst = vol 4
+exp5 = F#4(0) . G#4(40) . F#4(80) . D#4(120)
+exp6_inst = synth
+exp6 = A-3(5) . A#3(15) . A-3(25) . C-4(35) . A#3(45) . F-4(55) . D#4(65) . C#4(75) . G#4(85) . A-4(95) . F-4(125) . C-5(135) . A-4(155)
+exp7_inst = bass 2
+exp7 = C#1(0) . C#1(10) . C#1(20) . C#1(30) . C#1(40) . C#1(50) . C#1(60) . C#1(70) . C#1(80) . C#1(90) . C#1(100) . C#1(110) . C#1(120) . C#2(130) . C#1(140) . C#1(150)
+
+[pattern Pattern 09]
+sq1_inst = pizzicatto echo
+sq1 = F-3(0)
+sq2_inst = pizzicatto echo
+sq2 = C-4(0) . A-3(80)
+exp5_inst = vol 4
+exp5 = F-4(0) . A#3(30) . G#4(40) . F#4(50) . F-4(70) . D#4(120)
+exp6_inst = vol 4
+exp6 = F#3(10) . A#3(20) . C#4(30) . D#4(40) . F-4(50) . D#4(70) . --- . A#3(90) . C#4(100) . D#4(110) . G#4(120) . A#4(130) . C-5(150)
+exp7_inst = bass 2
+exp7 = F-1(0) . F-1(10) . F-1(20) . F-1(30) . F-1(40) . F-1(50) . F-1(60) . F-1(70) . F-1(80) . F-1(90) . F-1(100) . F-1(110) . F-1(120) . F-2(130) . F-1(140) . F-1(150)
+
+[pattern Pattern 0A]
+sq1_inst = pizzicatto echo
+sq1 = F-3(0)
+exp5_inst = vol 4
+exp5 = F-4(0) . A#3(30) . G#4(40) . F#4(50) . F-4(70) . D#4(120)
+exp6_inst = vol 4
+exp6 = A#4(0) . C#4(40) . D#4(80) . C-4(120)
+exp7_inst = bass 2
+exp7 = F#1(0) . F#1(10) . F#1(20) . F#1(30) . F#1(40) . F#1(50) . F#1(60) . F#1(70) . C#1(80) . C#1(90) . C#1(100) . C#1(110) . C#1(120) . C#1(130) . C#1(140) . C#1(150)
+
+[order]
+Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 00 * 1
+Pattern 01:Pattern 01:Pattern 01:Pattern 01:Pattern 01:18:19:Pattern 01 * 1
+Pattern 01:Pattern 01:Pattern 02:Pattern 01:Pattern 01:19:1A:Pattern 01 * 1
+Pattern 01:Pattern 01:Pattern 03:Pattern 01:Pattern 01:Pattern 01:Pattern 01:Pattern 01 * 1
+Pattern 02:Pattern 02:Pattern 04:Pattern 01:Pattern 01:Pattern 02:Pattern 02:Pattern 02 * 1
+Pattern 01:Pattern 01:Pattern 05:Pattern 01:Pattern 01:Pattern 03:Pattern 03:Pattern 01 * 1
+Pattern 02:Pattern 02:Pattern 06:Pattern 02:Pattern 02:Pattern 04:Pattern 04:Pattern 02 * 1
+Pattern 01:Pattern 01:Pattern 07:Pattern 01:Pattern 01:Pattern 01:Pattern 05:Pattern 01 * 1
+Pattern 02:Pattern 02:Pattern 08:Pattern 01:Pattern 01:Pattern 05:Pattern 06:Pattern 02 * 1
+Pattern 01:Pattern 01:Pattern 09:Pattern 01:Pattern 01:Pattern 06:Pattern 07:Pattern 01 * 1
+Pattern 02:Pattern 02:Pattern 0A:Pattern 02:Pattern 02:Pattern 07:Pattern 08:Pattern 02 * 1
+Pattern 03:Pattern 03:0B:Pattern 03:Pattern 03:Pattern 08:Pattern 09:Pattern 03 * 1
+Pattern 04:Pattern 04:0C:Pattern 04:Pattern 04:Pattern 09:Pattern 0A:Pattern 04 * 1
+Pattern 03:Pattern 03:0D:Pattern 03:Pattern 03:Pattern 08:0B:Pattern 03 * 1
+Pattern 04:Pattern 04:0E:Pattern 04:Pattern 04:Pattern 0A:0C:Pattern 05 * 1
+Pattern 03:Pattern 03:0F:Pattern 03:Pattern 03:Pattern 08:0D:Pattern 03 * 1
+Pattern 04:Pattern 04:10:Pattern 04:Pattern 04:Pattern 09:Pattern 0A:Pattern 04 * 1
+Pattern 03:Pattern 03:11:Pattern 03:Pattern 03:Pattern 08:0E:Pattern 03 * 1
+Pattern 04:Pattern 05:12:Pattern 04:Pattern 04:0B:0F:Pattern 06 * 1
+Pattern 05:Pattern 0A:13:Pattern 01:Pattern 04:0C:10:Pattern 07 * 1
+Pattern 05:0B:14:Pattern 01:Pattern 04:0D:11:Pattern 07 * 1
+Pattern 05:0C:15:Pattern 01:Pattern 04:0E:12:Pattern 08 * 1
+Pattern 05:0D:16:Pattern 02:Pattern 04:0F:13:Pattern 09 * 1
+Pattern 06:Pattern 06:17:Pattern 03:Pattern 03:10:14:Pattern 0A * 1
+Pattern 07:Pattern 07:18:Pattern 04:Pattern 04:11:15:0B * 1
+Pattern 08:Pattern 08:19:Pattern 03:Pattern 03:12:16:0C * 1
+Pattern 09:Pattern 09:1A:Pattern 04:Pattern 04:13:17:0D * 1
+Pattern 06:Pattern 06:1B:Pattern 03:Pattern 03:14:14:Pattern 0A * 1
+Pattern 07:Pattern 07:1C:Pattern 04:Pattern 04:15:15:0B * 1
+Pattern 08:Pattern 08:1D:Pattern 03:Pattern 03:16:18:0C * 1
+Pattern 09:Pattern 09:1E:Pattern 04:Pattern 04:17:17:0D * 1
+Pattern 06:Pattern 06:1F:Pattern 03:Pattern 03:14:14:Pattern 0A * 1
+Pattern 07:Pattern 07:20:Pattern 04:Pattern 04:15:15:0B * 1
+Pattern 08:Pattern 08:21:Pattern 03:Pattern 03:16:18:0C * 1
+Pattern 0A:0E:22:Pattern 05:Pattern 05:1A:1B:0E * 1
+
+[track "Lab 1st Stage"]
+rows = 120
+speed = 1
+tempo = 150
+
+[pattern Pattern 00]
+sq1_inst = drums 2
+sq1 = B-2(0,7) . B-2(30) . B-2(60) . B-2(90)
+sq2_inst = drums 2
+sq2 = G#2(0,7) . G#2(30) . G#2(60) . G#2(90)
+noise_inst = drums 1
+noise = F-#(0,8) . D-#(10) . C-#(20) . B-#(30) . F-#(40) . F-#(50) . F-#(60) . D-#(70) . C-#(80) . B-#(90) . F-#(100) . F-#(110)
+exp7_inst = bass 2
+exp7 = G#0(0) . G#1(10) . G#1(20) . G#0(30) . G#1(50) . G#0(60) . G#1(70) . G#1(80) . G#0(90) . G#1(110)
+
+[pattern Pattern 01]
+sq1_inst = drums 2
+sq1 = B-2(0,9) . B-2(30) . B-2(60) . B-2(90)
+sq2_inst = drums 2
+sq2 = G#2(0,9) . G#2(30) . G#2(60) . G#2(90)
+noise_inst = drums 1
+noise = F-#(0,8) . D-#(10) . C-#(20) . B-#(30) . F-#(40) . F-#(50) . F-#(60) . D-#(70) . C-#(80) . B-#(90) . F-#(100) . B-#(110)
+dpcm_inst = dpcm instrument
+dpcm = D-3(0) . --- . E-3(30) . --- . D-3(50) . D-3(60) . --- . D-3(80) . E-3(90) . ---
+exp5_inst = vol 4
+exp5 = B-2(0,C) . C#3(30) . D#3(60) . F#3(90)
+exp6_inst = vol 4
+exp6 = G#2(0,9) . D#2(30) . G#2(60) . D#2(90)
+exp7_inst = bass 2
+exp7 = E-0(0) . E-1(10) . E-1(20) . E-0(30) . E-1(50) . E-0(60) . E-1(70) . E-1(80) . E-0(90) . E-1(110)
+
+[pattern Pattern 02]
+sq1_inst = pizzicatto echo
+sq1 = D#3(0,F)
+sq2_inst = pizzicatto echo
+sq2 = A#2(0,F)
+noise_inst = noise metal
+noise = C-#(0,8) . C-#(10) . C-#(20) . A-#(30) . C-#(40) . C-#(50) . C-#(60) . C-#(70) . C-#(80) . A-#(90) . C-#(100) . C-#(110)
+dpcm_inst = dpcm instrument
+dpcm = D-3(0) . --- . D-3(20) . E-3(30) . --- . D-3(50) . D-3(55) . D-3(60) . --- . D-3(80) . E-3(90) . --- . D-3(110)
+exp5_inst = vol 4
+exp5 = G#3(0) . A#3(30) . B-3(60) . G#4(90)
+exp6_inst = vol 4
+exp6 = B-2(0) . G#2(30) . B-2(60) . F#3(90)
+exp7_inst = bass 2
+exp7 = E-0(0) . E-1(10) . E-1(20) . E-0(30) . E-1(50) . E-0(60) . E-1(70) . E-1(80) . E-0(90) . E-0(110)
+
+[pattern Pattern 03]
+sq1_inst = pizzicatto echo
+sq1 = F#3(0)
+sq2_inst = pizzicatto echo
+sq2 = C#3(0)
+noise_inst = noise metal
+noise = C-#(0,8) . B-#(10) . B-#(20) . A-#(30) . B-#(40) . B-#(50) . C-#(60) . B-#(70) . B-#(80) . A-#(90) . B-#(100) . B-#(110)
+dpcm_inst = dpcm instrument
+dpcm = D-3(0) . --- . D-3(20) . E-3(30) . --- . D-3(50) . D-3(55) . D-3(60) . --- . D-3(80) . E-3(90) . --- . E-3(110)
+exp5_inst = vol 4
+exp5 = F#4(0,F)
+exp6_inst = vol 4
+exp6 = A#3(0) . B-3(30) . A#3(60) . F#3(90)
+exp7_inst = bass 2
+exp7 = D#0(0) . D#1(10) . D#1(20) . D#0(30) . D#1(40) . D#1(50) . D#0(60) . D#1(70) . D#1(80) . D#0(90) . D#1(100) . D#1(110)
+
+[pattern Pattern 04]
+sq1_inst = pizzicatto echo
+sq1 = G#3(0)
+sq2_inst = pizzicatto echo
+sq2 = D#3(0)
+noise_inst = noise metal
+noise = C-#(0,8) . A-#(10) . A-#(20) . A-#(30) . A-#(40) . A-#(50) . C-#(60) . A-#(70) . A-#(80) . A-#(90) . A-#(100) . A-#(110)
+dpcm_inst = dpcm instrument
+dpcm = D-3(0) . --- . D-3(20) . E-3(30) . D-3(40) . D-3(50) . D-3(60) . --- . D-3(80) . E-3(90) . D-3(100) . D-3(110)
+exp5_inst = vol 4
+exp5 = G#4(0,B)
+exp6_inst = vol 4
+exp6 = --- . D#4(15,5) . C#4(45) . G#4(75) . G-4(105)
+exp7_inst = bass 2
+exp7 = F#0(0) . F#1(10) . F#1(20) . F#0(30) . F#1(40) . F#1(50) . F#0(60) . F#1(70) . F#1(80) . F#0(90) . F#1(100) . F#1(110)
+
+[pattern Pattern 05]
+sq1_inst = pizzicatto echo
+sq1 = G#3(0) . B-3(60)
+sq2_inst = pizzicatto echo
+sq2 = B-2(0) . D#3(60)
+noise_inst = drums 1
+noise = F-#(0,8) . D-#(10) . C-#(20) . B-#(30) . F-#(40) . F-#(50) . F-#(60) . D-#(70) . C-#(80) . B-#(90) . F-#(100) . F-#(110)
+dpcm_inst = dpcm instrument
+dpcm = D-3(0) . --- . D-3(20) . E-3(30) . --- . D-3(50) . D-3(55) . D-3(60) . --- . D-3(80) . E-3(90) . D-3(100) . E-3(110)
+exp5_inst = vol 4
+exp5 = D#4(0,D) . C#4(30) . G#4(60) . G-4(90)
+exp6_inst = vol 4
+exp6 = F#4(15) . G#4(45) . A#4(75) . F#4(105)
+exp7_inst = bass 2
+exp7 = G#0(0) . G#1(10) . G#1(20) . G#0(30) . G#1(40) . G#1(50) . G#0(60) . G#1(70) . G#1(80) . G#0(90) . G#1(100) . G#1(110)
+
+[pattern Pattern 06]
+sq1_inst = pizzicatto echo
+sq1 = E-3(0)
+sq2_inst = pizzicatto echo
+sq2 = B-2(0)
+dpcm_inst = dpcm instrument
+dpcm = D-3(0) . --- . D-3(20) . E-3(30) . --- . D-3(50) . D-3(55) . D-3(60) . --- . D-3(80) . E-3(90) . --- . D-3(110)
+exp5_inst = vol 4
+exp5 = F#4(0) . G#4(30) . A#4(60) . F#4(90)
+exp6_inst = vol 4
+exp6 = G#4(15) . D#4(75) . C#4(105)
+exp7_inst = bass 2
+exp7 = G#0(0) . G#1(10) . G#1(20) . G#0(30) . G#1(40) . G#1(50) . B-0(60) . B-1(70) . B-1(80) . B-0(90) . B-1(100) . B-1(110)
+
+[pattern Pattern 07]
+sq1_inst = pizzicatto echo
+sq1 = G-3(0)
+sq2_inst = pizzicatto echo
+sq2 = B-2(0) . A#2(60)
+exp5_inst = vol 4
+exp5 = G#4(0) . D#4(60) . C#4(90)
+exp6_inst = vol 4
+exp6 = D#4(15) . G-4(105)
+exp7_inst = bass 2
+exp7 = E-0(0) . E-1(10) . E-1(20) . E-0(30) . E-1(40) . E-1(50) . E-0(60) . E-1(70) . E-1(80) . E-0(90) . E-1(100) . E-1(110)
+
+[pattern Pattern 08]
+sq1_inst = pizzicatto echo
+sq1 = G#3(0) . D#3(60)
+sq2_inst = pizzicatto echo
+sq2 = B-2(0,F) . D#3(60) . E-3(90)
+exp5_inst = vol 4
+exp5 = D#4(0) . G-4(90)
+exp6_inst = vol 4
+exp6 = G#4(15,5) . C#4(45) . D#4(75) . F#4(105)
+exp7_inst = bass 2
+exp7 = G-0(0) . G-1(10) . G-1(20) . G-0(30) . G-1(40) . G-1(50) . G-0(60) . G-1(70) . G-1(80) . G-0(90) . G-1(100) . G-1(110)
+
+[pattern Pattern 09]
+sq1_inst = pizzicatto echo
+sq1 = E-3(0,F) . F#3(60) . A#3(90)
+sq2_inst = pizzicatto echo
+sq2 = D#3(0) . G#3(60) . G-3(90)
+exp5_inst = vol 4
+exp5 = G#4(0,D) . C#4(30) . D#4(60) . F#4(90)
+exp6_inst = vol 4
+exp6 = G-4(15) . C#4(45) . A#4(75) . G-4(105)
+exp7_inst = bass 2
+exp7 = G#1(0) . G#0(10) . G#0(20) . G#1(30) . G#0(40) . G#0(50) . G#1(60) . G#0(70) . G#0(80) . G#1(90) . G#0(100) . G#0(110)
+
+[pattern Pattern 0A]
+sq1_inst = pizzicatto echo
+sq1 = G#3(0) . C#4(60) . D#4(90)
+sq2_inst = pizzicatto echo
+sq2 = G-3(0) . A#3(60)
+exp5_inst = vol 4
+exp5 = G-4(0) . C#4(30) . A#4(60) . G-4(90)
+exp6_inst = vol 4
+exp6 = B-3(15) . A#3(75)
+exp7_inst = bass 2
+exp7 = G#0(0) . G#1(10) . G#1(20) . G#0(30) . G#1(40) . G#1(50) . D#0(60) . D#1(70) . D#1(80) . D#0(90) . D#1(100) . D#1(110)
+
+[pattern Pattern 0B]
+sq1_inst = pizzicatto echo
+sq1 = A#3(0) . D#3(30) . G-3(60)
+sq2_inst = pizzicatto echo
+sq2 = B-3(0) . F#3(90)
+exp5_inst = vol 4
+exp5 = B-3(0) . A#3(60)
+exp6_inst = vol 4
+exp6 = B-2(15) . C#3(45) . D#3(75) . A#3(105)
+exp7_inst = bass 2
+exp7 = E-0(0) . E-1(10) . E-1(20) . E-0(30) . E-1(40) . E-1(50) . F#0(60) . F#1(70) . F#1(80) . A#0(90) . A#1(100) . A#1(110)
+
+[pattern Pattern 0C]
+sq1_inst = pizzicatto echo
+sq1 = G#3(0) . D#3(90)
+sq2_inst = pizzicatto echo
+sq2 = G#3(0) . A#3(60)
+exp5_inst = vol 4
+exp5 = B-2(0) . C#3(30) . D#3(60) . A#3(90)
+exp6_inst = vol 4
+exp6 = B-3(15) . C#4(45) . D#4(75) . G#4(105)
+exp7_inst = bass 2
+exp7 = G#0(0) . G#1(10) . G#1(20) . G#0(30) . G#1(40) . G#1(50) . C#1(60) . C#2(70) . C#2(80) . D#1(90) . D#2(100) . D#2(110)
+
+[pattern Pattern 0D]
+sq1_inst = pizzicatto echo
+sq1 = E-4(0) . E-3(30) . G-3(60)
+sq2_inst = pizzicatto echo
+sq2 = B-3(0) . B-3(90)
+exp5_inst = vol 4
+exp5 = B-3(0) . C#4(30) . D#4(60) . G#4(90)
+exp6_inst = vol 4
+exp6 = G-4(15) . G#4(75) . A#4(105)
+exp7_inst = bass 2
+exp7 = A#0(0) . A#1(10) . A#1(20) . A#0(30) . A#1(40) . A#1(50) . G-0(60) . G-1(70) . G-1(80) . G-0(90) . G-1(100) . G-1(110)
+
+[pattern Pattern 0E]
+sq1_inst = pizzicatto echo
+sq1 = G#3(0) . G#3(90)
+sq2_inst = pizzicatto echo
+sq2 = G-2(0)
+exp5_inst = vol 4
+exp5 = G-4(0) . G#4(60) . A#4(90)
+exp6_inst = vol 4
+exp6 = G#4(15) . C#4(75) . D#4(105)
+exp7_inst = bass 2
+exp7 = G#0(0) . G#1(10) . G#1(20) . G#0(30) . G#1(40) . G#1(50) . G#0(60) . G#1(70) . G#1(80) . D#0(90) . D#1(100) . D#1(110)
+
+[pattern Pattern 0F]
+sq1_inst = pizzicatto echo
+sq1 = A#2(0)
+sq2_inst = pizzicatto echo
+sq2 = G#2(0)
+exp5_inst = vol 4
+exp5 = G#4(0) . C#4(60) . D#4(90)
+exp6_inst = vol 4
+exp6 = E-4(15) . B-3(45) . C#4(75) . E-4(105)
+exp7_inst = bass 2
+exp7 = E-1(0) . E-2(10) . E-2(20) . E-1(30) . E-2(40) . E-2(50) . D#1(60) . D#2(70) . D#2(80) . D#1(90) . D#2(100) . D#2(110)
+
+[pattern Pattern 10]
+sq1_inst = pizzicatto echo
+sq1 = B-2(0)
+sq2_inst = pizzicatto echo
+sq2 = E-2(0)
+exp5_inst = vol 4
+exp5 = E-4(0) . B-3(30) . C#4(60) . E-4(90)
+exp6_inst = vol 4
+exp6 = D#4(15) . C#4(45) . D#4(75) . G-4(105)
+exp7_inst = bass 2
+exp7 = B-0(0) . B-1(10) . B-1(20) . B-0(30) . B-1(40) . B-1(50) . B-0(60) . B-1(70) . B-1(80) . B-0(90) . B-1(100) . B-1(110)
+
+[pattern Pattern 11]
+sq1_inst = pizzicatto echo
+sq1 = B-2(0) . A#2(60)
+sq2_inst = pizzicatto echo
+sq2 = D#2(0)
+exp5_inst = vol 4
+exp5 = D#4(0) . C#4(30) . D#4(60) . G-4(90)
+exp6_inst = vol 4
+exp6 = G#4(15) . E-4(45) . G-4(75) . A#4(105)
+exp7_inst = bass 2
+exp7 = E-0(0) . E-1(10) . E-1(20) . E-0(30) . E-1(40) . E-1(50) . D#0(60) . D#1(70) . D#1(80) . D#0(90) . D#1(100) . D#1(110)
+
+[order]
+Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 00 * 2
+Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 01:Pattern 00:Pattern 00:Pattern 00 * 1
+Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 02:Pattern 00:Pattern 00:Pattern 00 * 1
+Pattern 01:Pattern 01:Pattern 00:Pattern 00:Pattern 01:Pattern 01:Pattern 01:Pattern 00 * 1
+Pattern 01:Pattern 01:Pattern 00:Pattern 00:Pattern 02:Pattern 02:Pattern 02:Pattern 00 * 1
+Pattern 01:Pattern 01:Pattern 00:Pattern 00:Pattern 01:Pattern 03:Pattern 03:Pattern 01 * 1
+Pattern 01:Pattern 01:Pattern 00:Pattern 01:Pattern 03:Pattern 04:Pattern 03:Pattern 01 * 1
+Pattern 01:Pattern 01:Pattern 00:Pattern 00:Pattern 01:Pattern 01:Pattern 01:Pattern 00 * 1
+Pattern 01:Pattern 01:Pattern 00:Pattern 00:Pattern 02:Pattern 02:Pattern 02:Pattern 00 * 1
+Pattern 01:Pattern 01:Pattern 00:Pattern 00:Pattern 01:Pattern 03:Pattern 03:Pattern 01 * 1
+Pattern 01:Pattern 01:Pattern 00:Pattern 01:Pattern 03:Pattern 04:Pattern 03:Pattern 02 * 1
+Pattern 02:Pattern 02:Pattern 00:Pattern 02:Pattern 04:Pattern 05:Pattern 04:Pattern 03 * 1
+Pattern 03:Pattern 03:Pattern 00:Pattern 03:Pattern 05:Pattern 06:Pattern 05:Pattern 04 * 1
+Pattern 04:Pattern 04:Pattern 00:Pattern 04:Pattern 04:Pattern 07:Pattern 06:Pattern 05 * 1
+Pattern 05:Pattern 05:Pattern 00:Pattern 04:Pattern 05:Pattern 08:Pattern 07:Pattern 06 * 1
+Pattern 06:Pattern 06:Pattern 00:Pattern 02:Pattern 04:Pattern 09:Pattern 08:Pattern 07 * 1
+Pattern 07:Pattern 04:Pattern 00:Pattern 03:Pattern 05:Pattern 0A:Pattern 09:Pattern 08 * 1
+Pattern 04:Pattern 04:Pattern 00:Pattern 04:Pattern 04:Pattern 07:Pattern 06:Pattern 09 * 1
+Pattern 08:Pattern 07:Pattern 00:Pattern 04:Pattern 05:Pattern 0B:Pattern 0A:Pattern 0A * 1
+Pattern 09:Pattern 08:Pattern 00:Pattern 02:Pattern 04:Pattern 0C:Pattern 0B:Pattern 0B * 1
+Pattern 0A:Pattern 09:Pattern 00:Pattern 03:Pattern 05:Pattern 0D:Pattern 0C:Pattern 0C * 1
+Pattern 0B:Pattern 0A:Pattern 00:Pattern 04:Pattern 04:Pattern 0E:Pattern 0D:Pattern 0D * 1
+Pattern 0C:Pattern 0B:Pattern 00:Pattern 04:Pattern 05:Pattern 0F:Pattern 0E:Pattern 0E * 1
+Pattern 09:Pattern 08:Pattern 00:Pattern 02:Pattern 04:Pattern 10:Pattern 0F:Pattern 0B * 1
+Pattern 0A:Pattern 09:Pattern 00:Pattern 03:Pattern 05:Pattern 11:Pattern 10:Pattern 0C * 1
+Pattern 0D:Pattern 0C:Pattern 00:Pattern 04:Pattern 04:12:Pattern 11:Pattern 0F * 1
+Pattern 0E:Pattern 0D:Pattern 00:Pattern 04:Pattern 05:13:12:Pattern 05 * 1
+Pattern 0F:Pattern 0E:Pattern 00:Pattern 00:Pattern 01:14:13:Pattern 03 * 1
+Pattern 0F:Pattern 0E:Pattern 00:Pattern 00:Pattern 02:15:14:Pattern 03 * 1
+Pattern 10:Pattern 0F:Pattern 00:Pattern 00:Pattern 01:16:15:Pattern 05 * 1
+Pattern 10:Pattern 0F:Pattern 00:Pattern 00:Pattern 02:17:16:Pattern 05 * 1
+Pattern 10:Pattern 10:Pattern 00:Pattern 00:Pattern 01:18:17:Pattern 07 * 1
+Pattern 10:Pattern 10:Pattern 00:Pattern 00:Pattern 02:15:18:Pattern 07 * 1
+Pattern 10:Pattern 11:Pattern 00:Pattern 00:Pattern 01:16:15:Pattern 10 * 1
+Pattern 11:12:Pattern 01:Pattern 05:Pattern 06:19:19:Pattern 11 * 1
+
+[track "Lab 2nd Stage"]
+rows = 120
+speed = 1
+tempo = 150
+
+[pattern Pattern 00]
+sq1_inst = pizzicatto echo
+sq1 = G#2(0,F)
+sq2_inst = pizzicatto echo
+sq2 = C-3(0,F)
+noise_inst = drums 1
+noise = 0-#(0,8) . E-#(10) . D-#(20) . C-#(30) . E-#(40) . E-#(50) . 0-#(60) . E-#(70) . D-#(80) . C-#(90) . E-#(100) . F-#(110)
+dpcm_inst = dpcm instrument
+dpcm = D-3(0) . --- . D-3(20) . E-3(30) . --- . D-3(50) . D-3(60) . --- . D-3(80) . E-3(90) . --- . D-3(110)
+exp5 = ---
+exp7_inst = bass 2
+exp7 = F-0(0) . F-0(10) . F-1(20) . F-0(30) . F-0(40) . F-1(50) . F-0(60) . F-0(70) . F-1(80) . F-0(90) . F-1(110)
+
+[pattern Pattern 01]
+sq1_inst = pizzicatto echo
+sq1 = G-2(0)
+sq2_inst = pizzicatto echo
+sq2 = A#2(0)
+noise_inst = drums 1
+noise = D-#(0,8) . E-#(10) . D-#(20) . C-#(30) . E-#(40) . F-#(50) . D-#(60) . E-#(70) . D-#(80) . C-#(90) . E-#(100) . F-#(110)
+dpcm_inst = dpcm instrument
+dpcm = D-3(0) . --- . D-3(20) . E-3(30) . --- . D-3(50) . D-3(60) . --- . D-3(80) . E-3(90) . --- . D-3(110)
+exp6_inst = vol 4
+exp6 = F-4(15) . C-4(45) . C#4(75) . G#3(105)
+exp7_inst = bass 2
+exp7 = F-0(0) . F-0(10) . F-1(20) . F-0(30) . F-0(40) . F-1(50) . F-0(60) . F-0(70) . F-1(80) . F-0(90) . F-2(110)
+
+[pattern Pattern 02]
+sq1_inst = pizzicatto echo
+sq1 = F-2(0)
+sq2_inst = pizzicatto echo
+sq2 = C#3(0)
+noise_inst = drums 1
+noise = D-#(0,8) . E-#(10) . D-#(20) . C-#(30) . E-#(40) . F-#(50) . D-#(60) . E-#(70) . D-#(80) . C-#(90) . E-#(100) . F-#(110)
+exp5_inst = vol 4
+exp5 = C-2(0,C)
+exp6_inst = vol 4
+exp6 = C-4(15) . C#4(35) . C-4(55) . A#3(75) . G#3(95) . E-3(115)
+exp7_inst = bass 2
+exp7 = C#0(0) . C#0(10) . C#1(20) . C#0(30) . C#0(40) . C#1(50) . C#0(60) . C#0(70) . C#1(80) . C#0(90) . C#1(110)
+
+[pattern Pattern 03]
+sq1_inst = pizzicatto echo
+sq1 = G-2(0) . E-2(80)
+sq2_inst = pizzicatto echo
+sq2 = C-3(0)
+exp5_inst = vol 4
+exp5 = F-2(0) . G#2(30) . C-3(60) . E-3(90)
+exp6_inst = vol 4
+exp6 = F-3(15) . G#3(45) . E-3(75) . G-3(105)
+exp7_inst = bass 2
+exp7 = C#0(0) . C#0(10) . C#1(20) . C#0(30) . C#0(40) . C#1(50) . C#0(60) . C#0(70) . C#1(80) . C#0(90) . C#2(110)
+
+[pattern Pattern 04]
+sq1_inst = pizzicatto echo
+sq1 = G#2(0)
+sq2_inst = pizzicatto echo
+sq2 = C-3(0) . A#2(60)
+exp5_inst = vol 4
+exp5 = F-3(0)
+exp6_inst = vol 4
+exp6 = G#3(15) . G-3(45) . G#3(75) . A#3(105)
+exp7_inst = bass 2
+exp7 = F-0(0) . F-0(10) . F-1(20) . F-0(30) . F-0(40) . F-1(50) . F-0(60) . F-0(70) . F-1(80) . F-0(90) . F-0(100) . F-1(110)
+
+[pattern Pattern 05]
+sq1_inst = pizzicatto echo
+sq1 = A#2(0) . E-2(80)
+sq2_inst = pizzicatto echo
+sq2 = G#2(0) . G-2(60)
+exp5_inst = vol 4
+exp5 = F-3(0) . D#3(30) . G#3(60) . E-3(90)
+exp6_inst = vol 4
+exp6 = C-4(15) . F-4(45) . D#4(75) . C-4(105)
+exp7_inst = bass 2
+exp7 = C#0(0) . C#0(10) . C#1(20) . C#0(30) . C#0(40) . C#1(50) . C#0(60) . C#0(70) . C#1(80) . C#0(90) . C#0(100) . C#1(110)
+
+[pattern Pattern 06]
+sq1_inst = pizzicatto echo
+sq1 = G#2(0) . F-2(60)
+sq2_inst = pizzicatto echo
+sq2 = G#2(0) . E-2(60)
+exp5_inst = vol 4
+exp5 = F-3(0) . G-3(30) . G#3(60) . C-4(90)
+exp6_inst = vol 4
+exp6 = C#4(15) . C-4(45) . A#3(75) . G-3(105)
+exp7_inst = 
+exp7 = F-1(0) . F-0(10) . F-0(20) . F-1(30) . F-0(40) . F-0(50) . A#1(60) . A#0(70) . A#0(80) . A#1(90) . A#0(100) . A#0(110)
+
+[pattern Pattern 07]
+sq1_inst = pizzicatto echo
+sq1 = C-3(0) . A#2(60)
+sq2_inst = pizzicatto echo
+sq2 = C-2(0) . D-2(30) . F-2(60) . G-2(90)
+exp5_inst = vol 4
+exp5 = C#4(0)
+exp6_inst = vol 4
+exp6 = G#3(15) . A#3(35) . C-4(55) . G-3(75) . E-3(105)
+exp7_inst = 
+exp7 = G#1(0) . G#0(10) . G#0(20) . G#1(30) . G#0(40) . G#0(50) . G-1(60) . G-0(70) . G-0(80) . G-1(90) . G-0(100) . G-0(110)
+
+[pattern Pattern 08]
+sq1_inst = pizzicatto echo
+sq1 = C-3(0) . G#2(60)
+sq2_inst = pizzicatto echo
+sq2 = G-2(0) . C-3(60)
+exp5_inst = vol 4
+exp5 = F-3(0) . G-3(30) . F-3(60) . F-3(90,B) . G#3(100,D) . E-4(110,E)
+exp6_inst = vol 4
+exp6 = G#3(15) . E-3(45) . F-3(75) . ===
+exp7_inst = 
+exp7 = F-1(0) . F-0(10) . F-0(20) . F-1(30) . F-0(40) . F-0(50) . E-1(60) . E-0(70) . E-0(80) . E-1(90) . E-0(100) . E-0(110)
+
+[pattern Pattern 09]
+sq1_inst = pizzicatto echo
+sq1 = F-2(0) . G-2(30) . G#2(60) . A#2(90)
+sq2_inst = pizzicatto echo
+sq2 = A#2(0) . D#3(60)
+exp5_inst = vol 4
+exp5 = F-4(0,F) . C-4(30) . C#4(60) . G#3(90)
+exp6_inst = vol 4
+exp6 = G#3(15) . E-3(45) . F-3(75) . ===
+exp7_inst = 
+exp7 = F-0(0) . F-1(10) . F-0(20) . G-0(30) . G-1(40) . G-0(50) . G#0(60) . G#1(70) . G#0(80) . A#0(90) . A#1(100) . A#0(110)
+
+[pattern Pattern 0A]
+sq1_inst = pizzicatto echo
+sq1 = C-3(0) . D#3(60)
+sq2_inst = pizzicatto echo
+sq2 = F-2(0) . F-2(60)
+exp5_inst = vol 4
+exp5 = C-4(0) . C#4(20) . C-4(40) . A#3(60) . G#3(80) . E-3(100)
+exp7_inst = 
+exp7 = C-2(0) . C-1(10) . C-1(20) . C-2(30) . C-1(40) . C-1(50) . G#1(60) . G#0(70) . G#0(80) . G#1(90) . G#0(100) . G#0(110)
+
+[pattern Pattern 0B]
+sq1_inst = pizzicatto echo
+sq1 = F-3(0) . G-3(60)
+sq2_inst = guitar solo
+sq2 = C-4(0,9) . G#3(30) . A#3(60) . F-3(90)
+exp5_inst = vol 4
+exp5 = F-3(0) . G#3(30) . E-3(60) . G-3(90)
+exp7_inst = 
+exp7 = A#1(0) . A#0(10) . A#0(20) . A#1(30) . A#0(40) . A#0(50) . G-1(60) . G-0(70) . G-0(80) . G-1(90) . G-0(100) . G-0(110)
+
+[pattern Pattern 0C]
+sq1_inst = pizzicatto echo
+sq1 = C-3(0) . G-2(60)
+sq2_inst = guitar solo
+sq2 = G#3(0) . A#3(20) . G#3(40) . G-3(60) . F-3(80) . A#2(100)
+exp5_inst = vol 4
+exp5 = G#3(0) . G-3(30) . G#3(60) . A#3(90)
+exp7_inst = 
+exp7 = G#1(0) . G#0(10) . G#0(20) . G#1(30) . G#0(40) . G#0(50) . E-1(60) . E-0(70) . E-0(80) . E-1(90) . E-0(100) . E-0(110)
+
+[pattern Pattern 0D]
+sq1_inst = pizzicatto echo
+sq1 = C-3(0) . G#2(60)
+sq2_inst = guitar solo
+sq2 = C-3(0) . F-3(30) . C-3(60) . E-3(90)
+exp5_inst = vol 4
+exp5 = C-4(0) . F-4(30) . D#4(60) . C-4(90)
+exp7_inst = 
+exp7 = F-0(0) . F-1(10) . F-0(20) . F-0(30) . F-0(40) . F-0(50) . F-1(60) . F-0(70) . F-0(80) . F-1(90) . F-0(100) . F-0(110)
+
+[order]
+Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 00 * 1
+Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 01:Pattern 00:Pattern 00 * 1
+Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 01:Pattern 00:Pattern 01 * 1
+Pattern 01:Pattern 01:Pattern 00:Pattern 00:Pattern 00:Pattern 01:Pattern 00:Pattern 00 * 1
+Pattern 02:Pattern 02:Pattern 00:Pattern 00:Pattern 00:Pattern 01:Pattern 00:Pattern 02 * 2
+Pattern 02:Pattern 02:Pattern 00:Pattern 00:Pattern 00:Pattern 01:Pattern 00:Pattern 03 * 1
+Pattern 03:Pattern 01:Pattern 00:Pattern 00:Pattern 00:Pattern 01:Pattern 00:Pattern 02 * 1
+Pattern 04:Pattern 03:Pattern 00:Pattern 00:Pattern 00:Pattern 02:Pattern 00:Pattern 04 * 1
+Pattern 04:Pattern 03:Pattern 00:Pattern 00:Pattern 00:Pattern 03:Pattern 00:Pattern 04 * 1
+Pattern 04:Pattern 03:Pattern 00:Pattern 00:Pattern 00:Pattern 04:Pattern 00:Pattern 04 * 1
+Pattern 01:Pattern 01:Pattern 00:Pattern 00:Pattern 00:Pattern 05:Pattern 00:Pattern 04 * 1
+Pattern 02:Pattern 02:Pattern 00:Pattern 00:Pattern 00:Pattern 04:Pattern 00:Pattern 05 * 1
+Pattern 02:Pattern 02:Pattern 00:Pattern 00:Pattern 00:Pattern 06:Pattern 00:Pattern 05 * 1
+Pattern 02:Pattern 02:Pattern 00:Pattern 00:Pattern 00:Pattern 07:Pattern 00:Pattern 05 * 1
+Pattern 05:Pattern 02:Pattern 00:Pattern 00:Pattern 00:Pattern 08:Pattern 00:Pattern 05 * 1
+Pattern 06:Pattern 04:Pattern 00:Pattern 01:Pattern 00:Pattern 09:Pattern 01:Pattern 06 * 1
+Pattern 07:Pattern 05:Pattern 00:Pattern 01:Pattern 00:Pattern 0A:Pattern 02:Pattern 07 * 1
+Pattern 08:Pattern 06:Pattern 00:Pattern 01:Pattern 00:Pattern 0B:Pattern 03:Pattern 08 * 1
+Pattern 09:Pattern 07:Pattern 00:Pattern 01:Pattern 00:Pattern 0C:Pattern 04:Pattern 09 * 1
+Pattern 0A:Pattern 08:Pattern 00:Pattern 01:Pattern 00:Pattern 0D:Pattern 05:Pattern 0A * 1
+Pattern 0B:Pattern 09:Pattern 00:Pattern 01:Pattern 00:0E:Pattern 06:Pattern 0B * 1
+Pattern 0C:Pattern 06:Pattern 00:Pattern 01:Pattern 00:0F:Pattern 07:Pattern 0C * 1
+Pattern 08:Pattern 0A:Pattern 00:Pattern 01:Pattern 00:10:Pattern 08:Pattern 0D * 1
+Pattern 06:Pattern 0B:Pattern 00:Pattern 01:Pattern 00:Pattern 09:Pattern 01:Pattern 06 * 1
+Pattern 07:Pattern 0C:Pattern 00:Pattern 01:Pattern 00:Pattern 0A:Pattern 02:Pattern 07 * 1
+Pattern 08:Pattern 0D:Pattern 00:Pattern 01:Pattern 00:Pattern 0B:Pattern 03:Pattern 08 * 1
+Pattern 09:0E:Pattern 00:Pattern 01:Pattern 00:Pattern 0C:Pattern 04:Pattern 09 * 1
+Pattern 0A:0F:Pattern 00:Pattern 01:Pattern 00:Pattern 0D:Pattern 05:Pattern 0A * 1
+Pattern 0B:10:Pattern 00:Pattern 01:Pattern 00:0E:Pattern 06:Pattern 0B * 1
+Pattern 0C:11:Pattern 00:Pattern 01:Pattern 00:0F:Pattern 07:Pattern 0C * 1
+Pattern 0D:12:Pattern 01:Pattern 02:Pattern 01:11:Pattern 09:0E * 1
+
+[track "Boss 3"]
+rows = 144
+speed = 1
+tempo = 150
+
+[pattern Pattern 00]
+sq1_inst = drums 2
+sq1 = A#2(0,B) . C#3(9) . E-3(18) . F#3(27) . A#3(36) . C#4(45) . E-4(54) . F#4(63)
+noise_inst = noise_symbal
+noise = F-#(0,8) . E-#(18) . D-#(36) . C-#(54)
+dpcm_inst = dpcm instrument
+dpcm = D-3(0) . --- . E-3(18) . --- . D#3(36) . D-3(45) . D#3(54) . D-3(63)
+exp5_inst = vol 4
+exp5 = C#4(36,1) . C#4(45,5) . C#4(54,8) . C#4(63,C)
+exp6_inst = synth
+exp6 = C#4(50,1) . C#4(59,2) . C#4(68,3)
+exp7_inst = 
+exp7 = F#0(0) . F#0(9) . F#0(18) . F#0(27) . F#1(36) . F#1(45) . F#1(54) . F#1(63)
+
+[pattern Pattern 01]
+sq1_inst = drums 2
+sq1 = F#3(0,B) . B-2(9) . D-3(18) . B-2(27) . F#3(36) . B-2(45) . D-3(54) . B-2(63) . F#3(72) . A#2(81) . D-3(90) . A#2(99) . F#3(108) . A#2(117) . D-3(126) . A#2(135)
+sq2 = ---
+noise_inst = drums 1
+noise = A-#(0) . D-#(27) . E-#(36) . D-#(45) . C-#(54) . D-#(63) . E-#(72) . D-#(81) . C-#(90) . D-#(99) . E-#(108) . D-#(117) . C-#(126) . D-#(135)
+dpcm_inst = dpcm instrument
+dpcm = D-3(0) . --- . E-3(18) . --- . D-3(36) . D-3(45) . E-3(54) . --- . D-3(72) . --- . E-3(90) . --- . D-3(108) . D-3(117) . E-3(126) . ---
+exp5_inst = vol 4
+exp5 = A#3(0,F) . B-3(36) . === . D-4(117)
+exp6_inst = synth
+exp6 = A#3(0,5) . B-3(50) . === . D-4(131)
+exp7_inst = 
+exp7 = B-1(0) . B-1(9) . B-1(18) . B-1(27) . B-1(36) . B-1(45) . B-1(54) . B-1(63) . A#1(72) . A#1(81) . A#1(90) . A#1(99) . A#1(108) . A#1(117) . A#1(126) . A#1(135)
+
+[pattern Pattern 02]
+sq1_inst = drums 2
+sq1 = F#3(0) . B-2(9) . D-3(18) . B-2(27) . F#3(36) . B-2(45) . D-3(54) . B-2(63) . F#3(72) . G#2(81) . C#3(90) . G#2(99) . F#3(108) . G#2(117) . C#3(126) . G#2(135)
+sq2_inst = drums 2
+sq2 = D-3(0,A) . F#2(9) . F#2(18) . F#2(27) . D-3(36) . F#2(45) . F#2(54) . F#2(63) . D-3(72) . F#2(81) . F#2(90) . F#2(99) . D-3(108) . F#2(117) . F#2(126) . F#2(135)
+noise_inst = drums 2
+noise = E-#(0) . D-#(9) . C-#(18) . D-#(27) . E-#(36) . D-#(45) . C-#(54) . D-#(63) . E-#(72) . D-#(81) . C-#(90) . D-#(99) . E-#(108) . D-#(117) . C-#(126) . D-#(135)
+dpcm_inst = dpcm instrument
+dpcm = D-3(9) . E-3(18) . D-3(27) . --- . D-3(45) . E-3(54) . --- . D-3(72) . --- . E-3(90) . --- . D-3(108) . D-3(117) . E-3(126) . ---
+exp5_inst = vol 4
+exp5 = A#3(0) . B-3(36) . === . F#3(117)
+exp6_inst = synth
+exp6 = A#3(14) . B-3(50) . === . F#3(131)
+exp7_inst = 
+exp7 = --- . B-0(9) . B-0(18) . B-0(27) . B-0(36) . B-0(45) . B-0(54) . B-0(63) . C#1(72) . C#1(81) . C#1(90) . C#1(99) . C#1(108) . C#1(117) . C#1(126) . C#1(135)
+
+[pattern Pattern 03]
+sq1_inst = drums 2
+sq1 = F#3(0) . B-2(9) . D-3(18) . B-2(27) . F#3(36) . B-2(45) . D-3(54) . B-2(63) . G-3(72) . A#2(81) . D-3(90) . A#2(99) . G-3(108) . A#2(117) . D-3(126) . A#2(135)
+sq2_inst = drums 2
+sq2 = D-3(0) . F#2(9) . F#2(18) . F#2(27) . D-3(36) . F#2(45) . F#2(54) . F#2(63) . C#3(72) . C#2(81) . C#2(90) . C#2(99) . C#3(108) . C#2(117) . C#2(126) . C#2(135)
+noise_inst = drums 2
+noise = E-#(0) . D-#(9) . C-#(18) . D-#(27) . E-#(36) . D-#(45) . C-#(54) . D-#(63) . E-#(72) . D-#(81) . C-#(90) . D-#(99) . E-#(108) . A-#(117) . ---
+dpcm_inst = dpcm instrument
+dpcm = D-3(0) . --- . E-3(18) . --- . D-3(36) . D-3(45) . E-3(54) . --- . D-3(72) . --- . E-3(90) . --- . D-3(108) . E-3(117) . ---
+exp5_inst = vol 4
+exp5 = B-3(0) . A#3(36) . G-3(72) . D-3(108)
+exp6_inst = synth
+exp6 = B-3(14) . A#3(50) . G-3(86) . D-3(122)
+exp7_inst = 
+exp7 = B-0(0) . B-0(9) . B-0(18) . B-0(27) . B-0(36) . B-0(45) . B-0(54) . B-0(63) . A#0(72) . A#0(81) . A#0(90) . A#0(99) . A#0(108) . A#0(117) . A#0(126) . A#0(135)
+
+[pattern Pattern 04]
+sq1_inst = drums 2
+sq1 = F#3(0) . B-2(9) . D-3(18) . B-2(27) . F#3(36) . B-2(45) . D-3(54) . B-2(63) . F#3(72) . F#2(81) . C#3(90) . F#2(99) . F#3(108) . F#2(117) . C#3(126) . F#2(135)
+sq2_inst = drums 2
+sq2 = D-3(0) . F#2(9) . F#2(18) . F#2(27) . D-3(36) . F#2(45) . F#2(54) . F#2(63) . D-3(72) . G-2(81) . G-2(90) . G-2(99) . D-3(108) . G-2(117) . G-2(126) . G-2(135)
+noise_inst = drums 1
+noise = B-#(0,8) . C-#(18) . E-#(27) . E-#(36) . E-#(45) . C-#(54) . E-#(63) . E-#(72) . E-#(81) . C-#(90) . E-#(99) . E-#(108) . E-#(117) . C-#(126) . E-#(135)
+dpcm_inst = dpcm instrument
+dpcm = D#3(0) . --- . E-3(18) . --- . D-3(36) . D-3(45) . E-3(54) . --- . D-3(72) . --- . E-3(90) . --- . D-3(108) . D-3(117) . E-3(126) . ---
+exp5_inst = vol 4
+exp5 = B-2(0) . B-2(72)
+exp6_inst = synth
+exp6 = B-2(14) . B-2(86)
+exp7_inst = 
+exp7 = B-0(0) . B-0(9) . B-0(18) . B-0(27) . B-0(36) . B-0(45) . B-0(54) . B-0(63) . F#1(72) . F#1(81) . F#1(90) . F#1(99) . F#1(108) . F#1(117) . F#1(126) . F#1(135)
+
+[pattern Pattern 05]
+sq1_inst = drums 2
+sq1 = G-3(0,F) . D-3(18) . E-3(36) . C#3(54) . D-3(72) . B-2(81) . D-3(90) . E-3(99) . F#3(108) . E-3(117) . D-3(126) . C#3(135)
+sq2_inst = drums 2
+sq2 = B-2(0) . G-2(18) . G-2(36) . E-2(54) . B-2(72) . F#2(81) . B-2(90) . C#3(99) . D-3(108) . C#3(117) . B-2(126) . F#2(135)
+noise_inst = drums 1
+noise = E-#(0) . E-#(9) . C-#(18) . E-#(27) . E-#(36) . E-#(45) . C-#(54) . E-#(63) . E-#(72) . E-#(81) . C-#(90) . E-#(99) . E-#(108) . E-#(117) . C-#(126) . E-#(135)
+dpcm_inst = dpcm instrument
+dpcm = D-3(0) . --- . E-3(18) . --- . D-3(45) . E-3(54) . --- . D-3(72) . --- . E-3(90) . --- . D-3(117) . E-3(126) . ---
+exp5_inst = vol 4
+exp5 = --- . B-2(18) . D-3(36) . F#3(54) . G-3(72) . F#3(90) . B-3(108) . C#4(126)
+exp6_inst = synth
+exp6 = --- . B-2(32) . D-3(50) . F#3(68) . G-3(86) . F#3(104) . B-3(122) . C#4(140)
+exp7_inst = 
+exp7 = G-1(0) . G-1(9) . --- . G-2(27) . E-1(36) . E-1(45) . --- . E-2(63) . B-0(72) . B-0(81) . B-1(90) . B-0(99) . B-0(108) . B-0(117) . --- . B-1(135)
+
+[pattern Pattern 06]
+sq1_inst = drums 2
+sq1 = F#3(0) . C#4(18) . A#3(36) . F#3(54) . B-3(72) . F#3(90) . B-2(108) . D-3(117) . F#3(126) . D-3(135)
+sq2_inst = drums 2
+sq2 = C#3(0) . A#2(9) . A#3(18) . A#2(27) . F#3(36) . A#2(45) . C#3(54) . A#2(63) . F#3(72) . A#3(81) . B-3(90) . C#4(99) . D-4(108) . E-4(117) . F#4(126) . G-4(135)
+noise_inst = drums 1
+noise = E-#(0) . E-#(9) . C-#(18) . E-#(27) . E-#(36) . E-#(45) . C-#(54) . E-#(63) . E-#(72) . E-#(81) . C-#(90) . E-#(99) . F-#(108) . B-#(117) . --- . D-#(135) . D-#(140)
+dpcm_inst = dpcm instrument
+dpcm = D-3(0) . --- . E-3(18) . --- . D-3(45) . E-3(54) . --- . D-3(72) . --- . E-3(90) . --- . D-3(108) . E-3(117) . ---
+exp5_inst = vol 4
+exp5 = D-4(0) . B-3(36) . C#4(72) . G#3(108)
+exp6_inst = synth
+exp6 = D-4(14) . B-3(50) . C#4(86) . G#3(122)
+exp7_inst = 
+exp7 = C#1(0) . C#1(9) . --- . C#2(27) . A#0(36) . A#0(45) . --- . A#1(63) . B-0(72) . F#0(81) . B-0(90) . C#1(99) . D-1(108) . B-0(117) . F#1(126) . D-1(135)
+
+[pattern Pattern 07]
+sq1_inst = drums 2
+sq1 = E-3(0) . G-3(18) . C#3(36) . F#3(54) . B-2(72) . C#3(81) . D-3(90) . E-3(99) . D-3(108) . C#3(117) . B-2(126) . C#3(135)
+sq2_inst = drums 2
+sq2 = F#4(0) . E-4(36) . F#4(72) . E-4(126) . F#4(135)
+noise_inst = drums 2
+noise = E-#(0) . D-#(9) . C-#(18) . D-#(27) . E-#(36) . D-#(45) . C-#(54) . D-#(63) . E-#(72) . D-#(81) . C-#(90) . D-#(99) . E-#(108) . A-#(117) . ---
+dpcm_inst = dpcm instrument
+dpcm = D-3(0) . --- . E-3(18) . --- . D-3(36) . D-3(45) . E-3(54) . --- . D-3(72) . --- . E-3(90) . --- . D-3(108) . E-3(117) . ---
+exp5_inst = vol 4
+exp5 = F#3(0) . F#2(18) . B-2(36) . D-3(54) . F#3(72) . G-3(90) . F#3(108) . D-3(126)
+exp6_inst = synth
+exp6 = F#3(14) . F#2(32) . B-2(50) . D-3(68) . F#3(86) . G-3(104) . F#3(122) . D-3(140)
+exp7_inst = 
+exp7 = E-1(0) . E-1(9) . --- . E-2(27) . F#1(36) . F#1(45) . --- . F#2(63) . B-0(72) . B-0(81) . B-1(90) . B-0(99) . B-0(108) . B-0(117) . --- . B-1(135)
+
+[pattern Pattern 08]
+sq1_inst = drums 2
+sq1 = E-3(0) . C#3(18) . F#3(36) . A#2(54) . B-2(72) . C#3(90) . D-3(108) . B-2(117) . F#2(126) . B-1(135)
+sq2_inst = 
+sq2 = C#4(0) . C#4(18) . C#4(36,C) . C#4(54,C) . B-3(72,C) . C#4(126,F)
+exp5_inst = vol 4
+exp5 = F#3(0) . B-3(36) . D-4(72) . C#4(108) . ===
+exp6_inst = synth
+exp6 = F#3(14) . B-3(50) . D-4(86) . C#4(122)
+exp7_inst = 
+exp7 = C#1(0) . C#1(9) . --- . C#2(27) . A#0(36) . A#0(45) . --- . A#1(63) . B-0(72) . B-1(81) . F#0(90) . F#1(99) . B-0(108) . B-0(117) . --- . B-1(135)
+
+[pattern Pattern 09]
+sq1_inst = drums 2
+sq1 = G-3(0) . D-3(18) . E-3(36) . C#3(54) . D-3(72) . B-2(81) . D-3(90) . E-3(99) . F#3(108) . E-3(117) . D-3(126) . C#3(135)
+sq2_inst = guitar solo
+sq2 = D-3(0) . B-3(18) . C#4(63) . B-3(72) . C#4(90) . D-4(108) . F-4(126)
+exp5_inst = vol 4
+exp5 = F#3(0) . B-3(36) . D-4(72) . F#4(108) . ===
+exp6_inst = synth
+exp6 = === . --- . B-2(32) . D-3(50) . F#3(68) . G-3(86) . F#3(104) . B-3(122) . C#4(140)
+exp7_inst = 
+exp7 = G-1(0) . G-1(9) . G-2(18) . G-1(27) . E-1(36) . E-1(45) . E-2(54) . E-1(63) . B-0(72) . B-0(81) . B-1(90) . B-0(99) . B-0(108) . B-0(117) . B-1(126) . B-0(135)
+
+[pattern Pattern 0A]
+sq1_inst = drums 2
+sq1 = E-3(0) . C#3(18) . F#3(36) . A#2(54) . B-2(72) . A#2(90) . B-2(108)
+sq2_inst = guitar solo
+sq2 = F#4(0) . C#5(18) . A#4(36) . F#4(54) . B-4(72) . A#4(81) . B-4(90) . C#5(99) . D-5(108) . C#5(117) . B-4(126) . A#4(135)
+exp5 = ---
+exp6_inst = synth
+exp6 = F#3(14) . B-3(50) . D-4(86) . F#4(122)
+exp7_inst = 
+exp7 = C#1(0) . C#1(9) . C#2(18) . E-2(27) . A#0(36) . A#0(45) . A#1(54) . A#0(63) . B-0(72) . F#0(81) . B-0(90) . C#1(99) . D-1(108) . B-0(117) . F#1(126) . D-1(135)
+
+[pattern Pattern 0B]
+sq1_inst = drums 2
+sq1 = E-3(0) . C#3(18) . F#3(36) . A#2(54) . B-2(72) . A#2(90) . B-2(108)
+sq2_inst = guitar solo
+sq2 = B-4(0) . D-4(18) . E-4(63) . B-3(72) . C#4(90) . D-4(108) . A#3(126)
+exp6_inst = instrument 1 clone
+exp6 = G-1(0,F) . G-1(9) . --- . G-2(27) . E-1(36) . E-1(45) . --- . E-2(63) . B-0(72) . B-0(81) . B-1(90) . B-0(99) . B-0(108) . B-0(117) . --- . B-1(135)
+exp7_inst = 
+exp7 = E-1(0) . E-1(9) . E-2(18) . E-1(27) . F#1(36) . F#1(45) . F#2(54) . F#1(63) . B-0(72) . B-0(81) . B-1(90) . B-0(99) . B-0(108) . B-0(117) . B-1(126) . B-0(135)
+
+[order]
+Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 00 * 1
+Pattern 01:Pattern 01:Pattern 01:Pattern 01:Pattern 01:Pattern 01:Pattern 01:Pattern 01 * 1
+Pattern 02:15:Pattern 02:Pattern 02:Pattern 02:Pattern 02:Pattern 02:Pattern 02 * 1
+Pattern 03:16:Pattern 03:Pattern 02:Pattern 01:Pattern 03:Pattern 03:Pattern 03 * 1
+Pattern 04:17:Pattern 04:Pattern 03:Pattern 03:Pattern 04:Pattern 04:Pattern 04 * 1
+Pattern 01:Pattern 02:Pattern 05:Pattern 01:Pattern 04:Pattern 05:Pattern 05:Pattern 01 * 1
+Pattern 02:Pattern 03:Pattern 06:Pattern 02:Pattern 02:Pattern 06:Pattern 06:Pattern 02 * 1
+Pattern 03:Pattern 04:Pattern 07:Pattern 02:Pattern 01:Pattern 07:Pattern 07:Pattern 03 * 1
+Pattern 04:Pattern 02:Pattern 08:Pattern 03:Pattern 03:Pattern 08:Pattern 08:Pattern 04 * 1
+Pattern 01:Pattern 02:Pattern 09:Pattern 01:Pattern 04:Pattern 05:Pattern 09:Pattern 01 * 1
+Pattern 02:Pattern 03:Pattern 0A:Pattern 02:Pattern 02:Pattern 06:Pattern 06:Pattern 02 * 1
+Pattern 03:Pattern 04:Pattern 0B:Pattern 02:Pattern 01:Pattern 07:Pattern 07:Pattern 03 * 1
+Pattern 04:Pattern 02:0C:Pattern 03:Pattern 03:Pattern 09:Pattern 0A:Pattern 04 * 1
+Pattern 05:Pattern 05:0D:Pattern 04:Pattern 05:Pattern 0A:Pattern 0B:Pattern 05 * 1
+Pattern 06:Pattern 06:0E:Pattern 05:Pattern 05:Pattern 0B:0C:Pattern 06 * 1
+Pattern 07:Pattern 07:0F:Pattern 05:Pattern 05:Pattern 0B:0D:Pattern 07 * 1
+Pattern 08:Pattern 08:10:Pattern 06:Pattern 06:Pattern 0B:0E:Pattern 08 * 1
+Pattern 09:Pattern 09:11:Pattern 01:Pattern 04:Pattern 0B:Pattern 0B:Pattern 05 * 1
+Pattern 06:Pattern 0A:12:Pattern 02:Pattern 02:Pattern 0B:0C:Pattern 06 * 1
+Pattern 07:Pattern 0B:13:Pattern 02:Pattern 01:Pattern 0B:0D:Pattern 07 * 1
+Pattern 0A:0C:14:Pattern 03:Pattern 03:Pattern 0B:0E:Pattern 08 * 1
+Pattern 05:0D:15:Pattern 01:Pattern 04:0C:0F:Pattern 09 * 1
+Pattern 06:0E:16:Pattern 02:Pattern 02:0D:10:Pattern 0A * 1
+Pattern 07:0F:17:Pattern 02:Pattern 01:0E:11:Pattern 0B * 1
+Pattern 08:10:18:Pattern 03:Pattern 03:0F:12:0C * 1
+Pattern 09:11:19:Pattern 01:Pattern 04:10:0F:Pattern 09 * 1
+Pattern 06:12:1A:Pattern 02:Pattern 02:11:10:Pattern 0A * 1
+Pattern 07:13:1B:Pattern 02:Pattern 01:12:11:Pattern 0B * 1
+Pattern 0B:14:1C:Pattern 07:Pattern 07:13:13:0D * 1
+
+[track "Level Complete!"]
+rows = 128
+speed = 1
+tempo = 150
+
+[pattern Pattern 00]
+sq1_inst = drums 2
+sq1 = B-2(0,B) . G#2(16) . A#2(32) . G-2(48) . G#2(64) . A#2(80) . B-2(96) . D#3(112)
+sq2_inst = drums 2
+sq2 = G#3(0,B) . D#3(16) . G-3(32) . D#3(48) . B-2(64) . C#3(80) . D#3(96) . G-3(112)
+dpcm_inst = dpcm instrument
+dpcm = D-3(0) . --- . E-3(16) . --- . D-3(32) . D-3(40) . E-3(48) . --- . D-3(64) . D-3(72) . E-3(80) . D-3(88) . --- . D-3(104) . E-3(112) . D-3(120)
+exp5_inst = pluck
+exp5 = G#4(0,A) . G-4(8) . G#4(16) . B-4(24) . A#4(32) . G#4(40) . A#4(48) . B-4(56) . B-4(64) . C#5(72) . D#5(80) . E-5(88) . D#5(96) . E-5(104) . D#5(112) . E-5(120)
+exp6_inst = pluck
+exp6 = G#3(0) . A#3(8) . B-3(16) . C#4(24) . A#3(32) . B-3(40) . C#4(48) . D#4(56) . C#4(64) . D#4(72) . E-4(80) . G-4(88) . G#4(96) . G-4(104) . G#4(112) . A#4(120)
+exp7_inst = 
+exp7 = G#0(0,D) . G#1(8) . G#1(16) . G#0(24) . A#0(32) . A#1(40) . A#1(48) . A#0(56) . B-0(64) . B-1(72) . B-1(80) . B-0(88) . D#1(96) . D#2(104) . D#2(112) . D#1(120)
+
+[pattern Pattern 01]
+sq1_inst = drums 2
+sq1 = E-3(0) . A#2(24) . B-2(48) . ---
+sq2_inst = drums 2
+sq2 = G#3(0) . C#3(24) . D#3(48) . ---
+dpcm_inst = dpcm instrument
+dpcm = E-3(0) . D-3(8) . D-3(16) . E-3(24) . --- . D-3(40) . E-3(48) . --- . D-3(88) D-3(92) E-3(96) . ---
+exp5_inst = pluck
+exp5 = D#5(0) . A#4(24) . B-4(48) . ---
+exp6_inst = pluck
+exp6 = B-4(0) . G-4(24) . G#4(48) . ---
+exp7_inst = 
+exp7 = E-2(0) . E-1(8) . E-2(16) . D#1(24) . D#2(40) . G#0(48) . ---
+
+[order]
+Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 00:Pattern 00 * 1
+Pattern 01:Pattern 01:Pattern 01:Pattern 01:Pattern 01:Pattern 01:Pattern 01:Pattern 01 * 1

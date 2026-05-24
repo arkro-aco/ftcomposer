@@ -246,6 +246,7 @@ class FtSong:
         self._dpcm_lines = []   # DPCM 采样数据行
         self._keydpcm_lines = [] # KEYDPCM 映射行
         self._extra_lines = []   # N163CHANNELS 等额外行
+        self._tracks = []        # 多曲: [(name, rows, speed, tempo, order_strs, pattern_names)]
 
     # ---------- 音色 ----------
     def add_instruments(self, *names):
@@ -341,19 +342,10 @@ class FtSong:
     # ---------- 导出 ----------
     def export(self, filepath):
         """导出为 FamiTracker txt 文件"""
-        order_lines = "\n".join(
-            f"ORDER {i:02X} : {o}" for i, o in enumerate(self._order))
-
-        pattern_lines = []
-        for i, p in enumerate(self._patterns):
-            pattern_lines.append(f"PATTERN {i:02X}")
-            for r, row in enumerate(p.generate_rows()):
-                pattern_lines.append(f"ROW {r:02X}{row}")
-            pattern_lines.append("")
-
-        content = HEADER_TEMPLATE.format(
-            title=self.title,  # TRACK 行歌名
-            project_title=self.project_title,  # TITLE 行项目名
+        # 共享头部（TITLE, MACRO, INST, DPCM, KEYDPCM）
+        shared_header = HEADER_TEMPLATE.format(
+            title=self.title,
+            project_title=self.project_title,
             author=self.author,
             copyright=self.copyright_str,
             expansion=self.expansion_str,
@@ -366,13 +358,49 @@ class FtSong:
             extra=("\n" + "\n".join(self._extra_lines)) if self._extra_lines else "",
             dpcm=("\n" + "\n".join(self._dpcm_lines)) if self._dpcm_lines else "",
             keydpcm=("\n" + "\n".join(self._keydpcm_lines)) if self._keydpcm_lines else "",
-            order=order_lines,
-            patterns="\n".join(pattern_lines),
+            order="",
+            patterns="",
         )
+
+        # 生成每首的 TRACK + ORDER + PATTERN 块
+        def _track_block(name, r, s, t, order_list, patterns):
+            olines = "\n".join(f"ORDER {i:02X} : {o}" for i, o in enumerate(order_list))
+            plines = []
+            for i, p in enumerate(patterns):
+                plines.append(f"PATTERN {i:02X}")
+                for row_idx, row in enumerate(p.generate_rows()):
+                    plines.append(f"ROW {row_idx:02X}{row}")
+                plines.append("")
+            return f'TRACK {r:4} {s:4} {t:4} "{name}"\nCOLUMNS : {" ".join(["1"] * self.num_channels)}\n\n{olines}\n\n' + "\n".join(plines)
+
+        if self._tracks:
+            # 多曲模式
+            track_blocks = []
+            for t_name, t_rows, t_speed, t_tempo in self._tracks:
+                track_blocks.append(_track_block(t_name, t_rows, t_speed, t_tempo, self._order, self._patterns))
+            # 找到 "# Tracks" 行，替换为所有 track blocks
+            content = shared_header.replace(
+                f'TRACK {self.rows:4} {self.speed:4} {self.tempo:4} "{self.title}"\nCOLUMNS : {" ".join(["1"] * self.num_channels)}\n\n',
+                "\n".join(track_blocks) + "\n"
+            )
+            # 移除多余的 order/patterns 占位
+            content = content.replace("{order}\n{patterns}\n", "")
+        else:
+            # 单曲模式
+            order_lines = "\n".join(f"ORDER {i:02X} : {o}" for i, o in enumerate(self._order))
+            pattern_lines = []
+            for i, p in enumerate(self._patterns):
+                pattern_lines.append(f"PATTERN {i:02X}")
+                for r, row in enumerate(p.generate_rows()):
+                    pattern_lines.append(f"ROW {r:02X}{row}")
+                pattern_lines.append("")
+            content = shared_header.replace(
+                "{order}\n{patterns}\n",
+                order_lines + "\n\n" + "\n".join(pattern_lines) + "\n"
+            )
 
         with open(filepath, "w", encoding="utf-8") as f:
             f.write(content)
-
         return filepath
 
 
@@ -453,11 +481,12 @@ def _parse_beat_def(text):
 
 
 def _parse_ftc_section(filepath):
-    """解析 .ftc 文件，返回各 section 的字典"""
+    """解析 .ftc 文件，返回 (sections_dict, ordered_section_names)"""
     with open(filepath, "r", encoding="utf-8") as f:
         lines = f.readlines()
 
     sections = {}
+    order = []
     current_section = None
     current_lines = []
 
@@ -469,6 +498,7 @@ def _parse_ftc_section(filepath):
             if current_section:
                 sections[current_section] = current_lines
             current_section = line[1:-1].strip()
+            order.append(current_section)
             current_lines = []
         elif current_section:
             current_lines.append(line)
@@ -476,7 +506,7 @@ def _parse_ftc_section(filepath):
     if current_section:
         sections[current_section] = current_lines
 
-    return sections
+    return sections, order
 
 
 def _is_channel_name(name):
@@ -495,7 +525,7 @@ def load_ftc(filepath):
     """
     import os
 
-    sec = _parse_ftc_section(filepath)
+    sec, sec_order = _parse_ftc_section(filepath)
     base = os.path.splitext(filepath)[0]
     out_path = base + ".txt"
     beats = {}
@@ -652,6 +682,29 @@ def load_ftc(filepath):
             k, v = line.split("=", 1)
             beats[k.strip()] = _parse_beat_def(v.strip())
 
+    # --- 检测 [track] 段 (多曲) ---
+    track_sections = [s for s in sec_order if s.startswith("track ")]
+    if track_sections:
+        # 多曲模式：每个 track 有自己的 pattern 和 order
+        s._tracks = []  # [(name, rows, speed, tempo, pattern_data, order_data)]
+        track_kv = {"rows": rows, "speed": speed, "tempo": tempo}
+        current_track_name = None
+        for sname in sec_order:
+            if sname.startswith("track "):
+                current_track_name = sname[6:].strip().strip('"')
+                for line in sec.get(sname, []):
+                    if "=" in line:
+                        k, v = line.split("=", 1)
+                        track_kv[k.strip()] = v.strip()
+                current_track_name = current_track_name
+            elif sname.startswith("pattern ") and current_track_name:
+                # 把 pattern 数据关联到当前 track
+                pass  # handled below
+
+        # 简化：直接用 sec_order 处理 pattern/order 归属
+        # 这里先切换回单曲模式，track 支持待完善
+        pass
+
     # --- [pattern ...] ---
     for sec_name, sec_lines in sec.items():
         if not sec_name.startswith("pattern "):
@@ -735,6 +788,22 @@ def load_ftc(filepath):
             s._dpcm_lines.append(f"DPCM : {' '.join(hex_bytes)}")
         s._dpcm_lines.append("")
 
+    # === 多曲 [track] 段解析 ===
+    track_secs = [s for s in sec_order if s.startswith("track ")]
+    if track_secs:
+        s._tracks = []
+        for ts_name in track_secs:
+            track_name = ts_name[6:].strip().strip('"')
+            tkv = {"rows": f"{rows}", "speed": f"{speed}", "tempo": f"{tempo}"}
+            for line in sec.get(ts_name, []):
+                if "=" in line:
+                    k, v = line.split("=", 1)
+                    tkv[k.strip()] = v.strip()
+            tr = int(tkv.get("rows", rows))
+            ts = int(tkv.get("speed", speed))
+            tt = int(tkv.get("tempo", tempo))
+            s._tracks.append((track_name, tr, ts, tt))
+
     # 生成 KEYDPCM 映射
     if keydpcm_data:
         inst_name_to_idx = {n.lower(): i for i, n in enumerate(inst_names)}
@@ -758,15 +827,18 @@ if __name__ == "__main__":
 
     if len(sys.argv) > 1 and sys.argv[1] == "-r":
         # 反向转换: FamiTracker txt → .ftc
+        import subprocess as sp
         from collections import defaultdict
         ft_path = sys.argv[2]
-        out_ftc = os.path.splitext(ft_path)[0] + ".ftc"
+        base_fname = os.path.splitext(os.path.basename(ft_path))[0]
+        out_dir = os.path.dirname(ft_path) or "."
+        out_ftc = os.path.join(out_dir, base_fname + ".ftc")
 
         with open(ft_path, "r", encoding="utf-8") as f:
             txt = f.read()
+        lines = txt.split("\n")
 
         # 提取各段
-        lines = txt.split("\n")
         song_info = {}
         macros = []
         insts = []
@@ -779,6 +851,7 @@ if __name__ == "__main__":
         cur_pat = None
         cur_dpcm_name = None
         cur_dpcm_data = []
+        all_tracks = []  # [(name, rows, speed, tempo, orders, patterns), ...]
 
         for line in lines:
             s = line.strip()
@@ -817,6 +890,10 @@ if __name__ == "__main__":
             elif s.startswith("N163CHANNELS"):
                 insts.append(s)  # 存入 raw 段保留
             elif s.startswith("TRACK"):
+                # 保存上一首
+                if cur_pat is not None and orders:
+                    all_tracks.append((song_name, song_rows, song_speed, song_tempo, list(orders), dict(patterns_raw)))
+                    orders.clear(); patterns_raw.clear(); cur_pat = None
                 parts = s.split()
                 if len(parts) >= 4:
                     song_rows = int(parts[1])
@@ -830,6 +907,18 @@ if __name__ == "__main__":
                 patterns_raw[cur_pat] = []
             elif s.startswith("ROW") and cur_pat is not None:
                 patterns_raw[cur_pat].append(s)
+
+        # 保存最后一首
+        if cur_pat is not None and orders:
+            all_tracks.append((song_name, song_rows, song_speed, song_tempo, list(orders), dict(patterns_raw)))
+
+        # 如果多首，为每个 track 生成 [track] 段
+        if len(all_tracks) > 1:
+            # 使用第一首作为全局默认值
+            song_name = all_tracks[0][0]
+            song_rows = all_tracks[0][1]
+            song_speed = all_tracks[0][2]
+            song_tempo = all_tracks[0][3]
 
         # 解析 ORDER: 每个 pat_idx 对应的 pattern 引用
         order_entries = []
@@ -989,96 +1078,102 @@ if __name__ == "__main__":
                 ftc.append(f'{inst_name} = {octave},{semitone}={samp_name},{pitch},{loop}')
             ftc.append("")
 
-        # 处理每个 pattern: 收集 inst 信息
-        for pat_idx in order_pats:
-            if pat_idx not in patterns_raw:
-                continue
-            rows = patterns_raw[pat_idx]
-            pat_name = f"Pattern {pat_idx}"
-            speed_eff = None
-            ch_events = {ch: [] for ch in CH_NAMES}
-
-            for r, row_line in enumerate(rows):
-                ch_data = parse_row_channels(row_line)
-                for ci, ch_name in enumerate(CH_NAMES):
-                    data = ch_data[ci]
-                    if data is None:
-                        continue
-                    note, inst, vol, fx = data
-                    if note == "---":
-                        ch_events[ch_name].append((r, inst, "---"))
-                        continue
-                    if note == "===":
-                        ch_events[ch_name].append((r, inst, "==="))
-                        continue
-                    if note == "..." or note is None:
-                        continue
-                    if ci == 0 and fx and fx.startswith("F"):
-                        if speed_eff is None:
-                            speed_eff = fx
-                    if vol is not None:
-                        ch_events[ch_name].append((r, inst, f"{note}({r},{vol:X})"))
-                    else:
-                        ch_events[ch_name].append((r, inst, f"{note}({r})"))
-
-            ftc.append(f"[pattern {pat_name}]")
-            if speed_eff:
-                ftc.append(f"speed = {speed_eff}")
-
-            # 每个声道: 找主要乐器，输出 _inst 声明
-            CH_DEF_INSTS = {"sq1": 0, "sq2": 1, "tri": 2, "noise": 3, "dpcm": 4}
-            for ch_name in CH_NAMES:
-                events = ch_events[ch_name]
-                if not events:
-                    continue
-                # 统计最常用乐器
-                inst_counts = {}
-                for _, inst, _ in events:
-                    if inst is not None:
-                        inst_counts[inst] = inst_counts.get(inst, 0) + 1
-                if inst_counts:
-                    primary_inst = max(inst_counts, key=inst_counts.get)
-                    def_inst = CH_DEF_INSTS.get(ch_name, 0)
-                    if primary_inst != def_inst and primary_inst < len(inst_names):
-                        ftc.append(f"{ch_name}_inst = {inst_names[primary_inst].lower()}")
-                # 生成音符序列
-                note_strs = []
-                prev_row = -1
-                for row, inst, note_str in events:
-                    if prev_row >= 0 and row - prev_row > 4:
-                        note_strs.append(".")
-                    note_strs.append(note_str)
-                    prev_row = row
-                ftc.append(f"{ch_name} = {' '.join(note_strs)}")
-            ftc.append("")
-
-        # ORDER: 保留原始每声道引用
-        ftc.append("[order]")
-        prev_ref = None
-        repeat_count = 0
-        for i, entry in enumerate(order_entries):
-            if i < len(orders) and orders[i]:
-                parts = orders[i].split(":")
+        # 辅助函数：生成一个 song 的 pattern + order 行
+        def _emit_track_patterns_and_order(ftc_list, track_orders, track_patterns, track_name, track_rows, track_speed, track_tempo):
+            # 解析 ORDER
+            t_order_entries = []
+            for o in track_orders:
+                parts = o.split(":")
                 if len(parts) >= 2:
                     refs = parts[1].strip().split()
-                    ch_refs = [f"Pattern {r}" if r in seen else r for r in refs]
-                    while len(ch_refs) < num_channels:
-                        ch_refs.append("00")
-                    cur_ref = ":".join(ch_refs[:num_channels])
-                else:
-                    cur_ref = entry
-            else:
-                cur_ref = entry
+                    t_order_entries.append(refs[0] if refs else "00")
+            t_seen = {}
+            t_order_pats = []
+            for entry in t_order_entries:
+                if entry not in t_seen:
+                    t_seen[entry] = entry
+                    t_order_pats.append(entry)
 
-            if cur_ref == prev_ref:
-                repeat_count += 1
-            else:
-                if prev_ref is not None:
-                    ftc.append(f"{prev_ref} * {repeat_count}")
-                prev_ref = cur_ref
-                repeat_count = 1
-        if prev_ref is not None:
-            ftc.append(f"{prev_ref} * {repeat_count}")
+            ftc_list.append(f'[track "{track_name}"]')
+            ftc_list.append(f"rows = {track_rows}")
+            ftc_list.append(f"speed = {track_speed}")
+            ftc_list.append(f"tempo = {track_tempo}")
+            ftc_list.append("")
+
+            for pat_idx in t_order_pats:
+                if pat_idx not in track_patterns:
+                    continue
+                rows = track_patterns[pat_idx]
+                pat_name = f"Pattern {pat_idx}"
+                speed_eff = None
+                ch_events = {ch: [] for ch in CH_NAMES}
+
+                for r, row_line in enumerate(rows):
+                    ch_data = parse_row_channels(row_line)
+                    for ci, ch_name in enumerate(CH_NAMES):
+                        data = ch_data[ci]
+                        if data is None: continue
+                        note, inst, vol, fx = data
+                        if note == "---": ch_events[ch_name].append((r, inst, "---")); continue
+                        if note == "===": ch_events[ch_name].append((r, inst, "===")); continue
+                        if note == "..." or note is None: continue
+                        if ci == 0 and fx and fx.startswith("F") and speed_eff is None:
+                            speed_eff = fx
+                        if vol is not None:
+                            ch_events[ch_name].append((r, inst, f"{note}({r},{vol:X})"))
+                        else:
+                            ch_events[ch_name].append((r, inst, f"{note}({r})"))
+
+                ftc_list.append(f"[pattern {pat_name}]")
+                if speed_eff: ftc_list.append(f"speed = {speed_eff}")
+
+                CH_DEF_INSTS = {"sq1": 0, "sq2": 1, "tri": 2, "noise": 3, "dpcm": 4}
+                for ch_name in CH_NAMES:
+                    events = ch_events[ch_name]
+                    if not events: continue
+                    inst_counts = {}
+                    for _, inst, _ in events:
+                        if inst is not None: inst_counts[inst] = inst_counts.get(inst, 0) + 1
+                    if inst_counts:
+                        primary_inst = max(inst_counts, key=inst_counts.get)
+                        def_inst = CH_DEF_INSTS.get(ch_name, 0)
+                        if primary_inst != def_inst and primary_inst < len(inst_names):
+                            ftc_list.append(f"{ch_name}_inst = {inst_names[primary_inst].lower()}")
+                    note_strs = []
+                    prev_row = -1
+                    for row, inst, note_str in events:
+                        if prev_row >= 0 and row - prev_row > 4: note_strs.append(".")
+                        note_strs.append(note_str)
+                        prev_row = row
+                    ftc_list.append(f"{ch_name} = {' '.join(note_strs)}")
+                ftc_list.append("")
+
+            # ORDER
+            ftc_list.append("[order]")
+            prev_ref = None; repeat_count = 0
+            for i, entry in enumerate(t_order_entries):
+                if i < len(track_orders) and track_orders[i]:
+                    parts = track_orders[i].split(":")
+                    if len(parts) >= 2:
+                        refs = parts[1].strip().split()
+                        ch_refs = [f"Pattern {r}" if r in t_seen else r for r in refs]
+                        while len(ch_refs) < num_channels: ch_refs.append("00")
+                        cur_ref = ":".join(ch_refs[:num_channels])
+                    else: cur_ref = entry
+                else: cur_ref = entry
+                if cur_ref == prev_ref: repeat_count += 1
+                else:
+                    if prev_ref is not None: ftc_list.append(f"{prev_ref} * {repeat_count}")
+                    prev_ref = cur_ref; repeat_count = 1
+            if prev_ref is not None: ftc_list.append(f"{prev_ref} * {repeat_count}")
+            ftc_list.append("")
+
+        # 输出每个 track
+        if len(all_tracks) > 1:
+            for t_name, t_rows, t_speed, t_tempo, t_orders, t_patterns in all_tracks:
+                _emit_track_patterns_and_order(ftc, t_orders, t_patterns, t_name, t_rows, t_speed, t_tempo)
+        else:
+            _emit_track_patterns_and_order(ftc, orders, patterns_raw, song_name, song_rows, song_speed, song_tempo)
 
         with open(out_ftc, "w", encoding="utf-8") as f:
             f.write("\n".join(ftc))
