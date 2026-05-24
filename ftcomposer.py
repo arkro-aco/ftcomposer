@@ -454,8 +454,13 @@ def _parse_note_seq(text, default_vol=None):
                 beat_step = 4
             cursor += beat_step
             continue
-        if t in ("---", "==="):
-            result.append((cursor, f"{t} .. . ..."))
+        if t.startswith("---") or t.startswith("==="):
+            if "(" in t:
+                name, rest = t.split("(", 1)
+                row = int(rest.rstrip(")"))
+            else:
+                name, row = t, cursor
+            result.append((row, f"{name} .. . ..."))
             continue
         if "(" not in t:
             continue
@@ -1265,8 +1270,8 @@ if __name__ == "__main__":
                         data = ch_data[ci]
                         if data is None: continue
                         note, inst, vol, fx_list = data
-                        if note == "---": ch_events[ch_name].append((r, inst, "---")); continue
-                        if note == "===": ch_events[ch_name].append((r, inst, "===")); continue
+                        if note == "---": ch_events[ch_name].append((r, inst, f"---({r})")); continue
+                        if note == "===": ch_events[ch_name].append((r, inst, f"===({r})")); continue
                         if note == "..." or note is None: continue
                         if ci == 0 and fx_list and fx_list[0].startswith("F") and speed_eff is None:
                             speed_eff = fx_list[0]
@@ -1297,15 +1302,12 @@ if __name__ == "__main__":
                         ftc_list.append(f"{ch_name}_inst = {inst_names[primary_inst].lower()}")
                     # 生成音符，不同乐器加 i= 覆写
                     note_strs = []
-                    prev_row = -1
                     for row, inst, note_str in events:
-                        if prev_row >= 0 and row - prev_row > 4: note_strs.append(".")
-                        if primary_inst is not None and inst is not None and inst != primary_inst:
-                            # 在 ) 前插入 ,i=XX
+                        if primary_inst is not None and inst is not None and inst != primary_inst \
+                           and not note_str.startswith("---") and not note_str.startswith("==="):
                             if note_str.endswith(")"):
                                 note_str = note_str[:-1] + f",i={inst:02X})"
                         note_strs.append(note_str)
-                        prev_row = row
                     ftc_list.append(f"{ch_name} = {' '.join(note_strs)}")
                 ftc_list.append("")
 
